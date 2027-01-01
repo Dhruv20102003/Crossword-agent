@@ -47,9 +47,9 @@ run.py         # Resumable training loop (--rounds, --reset, --estimate) + impro
 evaluate.py    # First (v001) vs final (best.json) on unseen dates, 2 repeats each
 final.py       # Frozen best.json on 3 dates -> puzzles/final-1..3.json + check_puzzle.py
 check_puzzle.py / sample_puzzle.json  # Reference checker & format sample (unmodified)
-tests/         # 53 offline unit tests (no live API calls)
+tests/         # 55 offline unit tests (no live API calls)
 playbooks/     # v001.json..v006.json, playbook.json, best.json (v004)
-puzzles/       # train-1..5.json, eval-first/final-*.json, final-1..3.json
+puzzles/       # train-1..5.json, eval-first/final-*.json (final-1..3.json after final.py)
 logs/          # improvement_log.{json,md}, evaluation_results.{json,md}, player_hash_log.jsonl
 ```
 
@@ -60,7 +60,7 @@ python -m pytest -v
 python check_puzzle.py sample_puzzle.json
 ```
 
-Last recorded offline suite: `53 passed in 3.90s`.
+Last recorded offline suite: `55 passed`.
 
 ## Run Commands
 
