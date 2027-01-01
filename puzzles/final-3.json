@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2027-01-01",
+  "grid": [
+    "#M##T###F",
+    "POSER#L#O",
+    "#R##U#O#S",
+    "#T##M#B#T",
+    "#I#IPHONE",
+    "#C####S#R",
+    "BILES####",
+    "#A#######",
+    "ANTONELLI"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "MORTICIAN",
+      "clue": "Name given to the speedboat owned by the late AFL player Jarman Impey.",
+      "topic": "sports",
+      "source": {
+        "title": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
+        "url": "https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "TRUMP",
+      "clue": "US president who assumed the G7 presidency at the start of 2027.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Friday briefing: Here is what might make 2027 a year to remember",
+        "url": "https://www.theguardian.com/world/2027/jan/01/friday-briefing-here-is-what-might-make-2027-a-year-to-remember",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "FOSTER",
+      "clue": "Suranne Jones returns as a vengeful GP in this BBC drama.",
+      "topic": "entertainment",
+      "source": {
+        "title": "New Year’s Day TV: Suranne Jones returns as vengeful Doctor Foster – and she’s getting married",
+        "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/new-years-day-tv-suranne-jones-returns-as-vengeful-doctor-foster-and-shes-getting-married",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "POSER",
+      "clue": "Netflix teen thriller starring Annie Murphy about former best friends.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Pitt to The Wanted Man: the seven best shows to stream this week",
+        "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/the-seven-best-shows-to-stream-this-week",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "LOBOS",
+      "clue": "Band that achieved chart success with a cover of La Bamba.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Louie Pérez, co-founder of La Bamba hit makers Los Lobos, dies aged 73",
+        "url": "https://www.theguardian.com/music/2027/jan/01/louie-perez-la-bamba-los-lobos-dies",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "IPHONE",
+      "clue": "Device unveiled by Steve Jobs in 2007 that has sold billions of units.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The iPhone is turning 20: share your memories",
+        "url": "https://www.theguardian.com/technology/2027/jan/01/the-iphone-is-turning-20-share-your-memories",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "BILES",
+      "clue": "Gymnast predicted to return to competition in 2027 at age 30.",
+      "topic": "sports",
+      "source": {
+        "title": "Biles comes back, Stephen A checks out and Taylor buys in: our bold sports predictions for 2027",
+        "url": "https://www.theguardian.com/sport/2027/jan/01/bold-sports-predictions-2027",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "ANTONELLI",
+      "clue": "Youngest champion in Formula One history who begins his title defense in Bahrain.",
+      "topic": "sports",
+      "source": {
+        "title": "27 for 2027: unmissable sporting events over the next 12 months",
+        "url": "https://www.theguardian.com/sport/2027/jan/01/27-for-2027-unmissable-sporting-events-over-the-next-12-months",
+        "published_date": "2027-01-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "BILES"
+        },
+        {
+          "word": "8A",
+          "guess": "ANTONELLI"
+        },
+        {
+          "word": "1D",
+          "guess": "MORTICIAN"
+        },
+        {
+          "word": "6A",
+          "guess": "IPHONE"
+        },
+        {
+          "word": "4A",
+          "guess": "BEAST"
+        },
+        {
+          "word": "2D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "3D",
+          "guess": "FOSTER"
+        },
+        {
+          "word": "5D",
+          "guess": "BABOS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "POSER"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "IPHONE"
+        },
+        {
+          "word": "5D",
+          "guess": "BABMA"
+        },
+        {
+          "word": "2D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "7A",
+          "guess": "BILES"
+        },
+        {
+          "word": "1D",
+          "guess": "POWERBOAT"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "3D",
+          "guess": "DOCTOR"
+        },
+        {
+          "word": "6A",
+          "guess": "IPHONE"
+        },
+        {
+          "word": "4A",
+          "guess": "GINNY"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "BILES"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

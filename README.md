@@ -100,7 +100,7 @@ python final.py --estimate
 
    Observed in the logged evaluation run: `402` requests (`0` cache hits, `436` live calls including `35` retries: `97` `gemini-3.1-flash-lite`, `339` `gemini-3.5-flash-lite`).
 
-3. **3 final puzzles (`2026-12-31`, `2027-01-01`, `2027-01-02`; run on or after `2027-01-03`)**
+3. **3 final puzzles (`2026-12-27`, `2026-12-31`, `2027-01-01`)**
 
    ```powershell
    python final.py

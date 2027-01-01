@@ -29,6 +29,8 @@ On 3 unseen dates (`2026-12-28` to `2026-12-30`, 2 repeats each, 18 persona play
 
 It did **not** improve reliably: average score rose `+0.0222`, but the on-target share stayed flat at `5/18`, with more too-hard plays (`4` vs `0`) and give-ups (`2` vs `0`).
 
+**Final puzzles (`v004`, S/E/CA, all PASS):** `2026-12-27`: `7/4/5` (0 gave up); `2026-12-31`: `7/6/7` (0 gave up); `2027-01-01`: `6/4/3` (0 gave up) — 3/9 on target. (Early archived trial `2026-12-21`: `2/0/4`, sports and entertainment gave up.)
+
 ## 5. Why, and next step
 
 One puzzle per round is noisy. Headline/body (`H/B`) targets were often missed (3 of 5 training rounds relaxed the mix; 3 of 12 evaluation puzzles missed total `H/B` counts), and `H/B` is a rough difficulty measure. **Next step:** test several puzzles per playbook before changing it.

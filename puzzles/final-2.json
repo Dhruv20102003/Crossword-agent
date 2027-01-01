@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-31",
+  "grid": [
+    "KUBRICK##",
+    "A###B####",
+    "S#MURRAY#",
+    "H###O###K",
+    "M###X#S#A",
+    "I#####T#N",
+    "RIGHTMOVE",
+    "######K##",
+    "##VOXLEY#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "KUBRICK",
+      "clue": "Director who clashed with Gustav Hasford over the screenplay credit for a Vietnam war film.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Letters reveal feud between Stanley Kubrick and Full Metal Jacket writer",
+        "url": "https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "KASHMIR",
+      "clue": "Region where heavy snowfall triggered a deadly avalanche burying a village.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+        "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "IBROX",
+      "clue": "Stadium where Willie Johnston played in a 1972 European Cup Winners' Cup semi-final victory.",
+      "topic": "sports",
+      "source": {
+        "title": "Letter: Willie Johnston obituary",
+        "url": "https://www.theguardian.com/football/2026/dec/31/letter-willie-johnston-obituary",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "MURRAY",
+      "clue": "Songwriter who penned the hit How Do You Do It? which was famously rejected by the Beatles.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mitch Murray obituary",
+        "url": "https://www.theguardian.com/music/2026/dec/31/mitch-murray-obituary",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "KANE",
+      "clue": "Striker who converted a crucial penalty in England's 2026 World Cup match against Mexico.",
+      "topic": "sports",
+      "source": {
+        "title": "From the Azteca to AI: football delivered again in 2026, if only I could remember it",
+        "url": "https://www.theguardian.com/football/2026/dec/31/football-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "STOKE",
+      "clue": "English club that decided against applying for a promotion to the second tier of women's football.",
+      "topic": "sports",
+      "source": {
+        "title": "Title-chasing Stoke City rule out promotion to WSL2 under billionaire owner",
+        "url": "https://www.theguardian.com/football/2026/dec/31/stoke-rule-out-promotion-womens-team-wsl2-billionaire-owner",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "RIGHTMOVE",
+      "clue": "Property platform reporting the largest monthly fall in UK seller asking prices since 2012.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘There are just no buyers out there’: the homeowners trapped by the stagnant UK housing market",
+        "url": "https://www.theguardian.com/business/2026/dec/31/buyers-uk-housing-market-interest-rates",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "VOXLEY",
+      "clue": "Negotiator played by Minnie Driver in the heist thriller series The Day.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Day review – Minnie Driver’s heist thriller is utterly mesmerising … and will leave you agog",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/31/the-day-review-paramount-minnie-driver",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "STOKE"
+        },
+        {
+          "word": "4D",
+          "guess": "KANE"
+        },
+        {
+          "word": "7A",
+          "guess": "LINDEN"
+        },
+        {
+          "word": "3A",
+          "guess": "MURRAY"
+        },
+        {
+          "word": "2D",
+          "guess": "IBROX"
+        },
+        {
+          "word": "1A",
+          "guess": "KUBRICK"
+        },
+        {
+          "word": "1D",
+          "guess": "KASHMIR"
+        },
+        {
+          "word": "6A",
+          "guess": "RIGHTMOVE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KUBRICK"
+        },
+        {
+          "word": "7A",
+          "guess": "SYLVIA"
+        },
+        {
+          "word": "3A",
+          "guess": "MURRAY"
+        },
+        {
+          "word": "1D",
+          "guess": "KASHMIR"
+        },
+        {
+          "word": "6A",
+          "guess": "RIGHTMOVE"
+        },
+        {
+          "word": "2D",
+          "guess": "IBROX"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "STOKE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "KASHMIR"
+        },
+        {
+          "word": "6A",
+          "guess": "RIGHTMOVE"
+        },
+        {
+          "word": "3A",
+          "guess": "MURRAY"
+        },
+        {
+          "word": "1A",
+          "guess": "KUBRICK"
+        },
+        {
+          "word": "7A",
+          "guess": "DRIVER"
+        },
+        {
+          "word": "2D",
+          "guess": "IBROX"
+        },
+        {
+          "word": "4D",
+          "guess": "KANE"
+        },
+        {
+          "word": "5D",
+          "guess": "STOKE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

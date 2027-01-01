@@ -1,0 +1,332 @@
+{
+  "playbook_version": 4,
+  "dates": [
+    "2026-12-27",
+    "2026-12-31",
+    "2027-01-01"
+  ],
+  "puzzles": [
+    {
+      "puzzle_id": "final-1",
+      "news_date": "2026-12-27",
+      "path": "C:\\Users\\dhruv\\OneDrive\\Desktop\\crossword_agent\\puzzles\\final-1.json",
+      "playbook_version": 4,
+      "metrics": {
+        "score": 0.8667,
+        "total_distance": 2,
+        "in_band_count": 1,
+        "total_personas": 3,
+        "by_persona": {
+          "sports_fan": {
+            "words_solved": 7,
+            "gave_up": false,
+            "distance": 1,
+            "in_band": false,
+            "direction": "too_easy"
+          },
+          "entertainment_fan": {
+            "words_solved": 4,
+            "gave_up": false,
+            "distance": 1,
+            "in_band": false,
+            "direction": "too_hard"
+          },
+          "current_affairs_fan": {
+            "words_solved": 5,
+            "gave_up": false,
+            "distance": 0,
+            "in_band": true,
+            "direction": "on_target"
+          }
+        },
+        "solve_rates_by_topic": {
+          "current_affairs": {
+            "solved": 6,
+            "attempts": 6,
+            "rate": 1.0
+          },
+          "entertainment": {
+            "solved": 5,
+            "attempts": 9,
+            "rate": 0.556
+          },
+          "sports": {
+            "solved": 5,
+            "attempts": 9,
+            "rate": 0.556
+          }
+        },
+        "solve_rates_by_hb": {
+          "B": {
+            "solved": 5,
+            "attempts": 12,
+            "rate": 0.417
+          },
+          "H": {
+            "solved": 11,
+            "attempts": 12,
+            "rate": 0.917
+          }
+        },
+        "solve_rates_by_topic_hb": {
+          "current_affairs:B": {
+            "solved": 3,
+            "attempts": 3,
+            "rate": 1.0
+          },
+          "current_affairs:H": {
+            "solved": 3,
+            "attempts": 3,
+            "rate": 1.0
+          },
+          "entertainment:B": {
+            "solved": 0,
+            "attempts": 3,
+            "rate": 0.0
+          },
+          "entertainment:H": {
+            "solved": 5,
+            "attempts": 6,
+            "rate": 0.833
+          },
+          "sports:B": {
+            "solved": 2,
+            "attempts": 6,
+            "rate": 0.333
+          },
+          "sports:H": {
+            "solved": 3,
+            "attempts": 3,
+            "rate": 1.0
+          }
+        }
+      },
+      "internal_validation_ok": true,
+      "internal_errors": [],
+      "external_checker": {
+        "ran": true,
+        "ok": true,
+        "returncode": 0,
+        "output": "PASS C:\\Users\\dhruv\\OneDrive\\Desktop\\crossword_agent\\puzzles\\final-1.json"
+      }
+    },
+    {
+      "puzzle_id": "final-2",
+      "news_date": "2026-12-31",
+      "path": "C:\\Users\\dhruv\\OneDrive\\Desktop\\crossword_agent\\puzzles\\final-2.json",
+      "playbook_version": 4,
+      "metrics": {
+        "score": 0.8667,
+        "total_distance": 2,
+        "in_band_count": 1,
+        "total_personas": 3,
+        "by_persona": {
+          "sports_fan": {
+            "words_solved": 7,
+            "gave_up": false,
+            "distance": 1,
+            "in_band": false,
+            "direction": "too_easy"
+          },
+          "entertainment_fan": {
+            "words_solved": 6,
+            "gave_up": false,
+            "distance": 0,
+            "in_band": true,
+            "direction": "on_target"
+          },
+          "current_affairs_fan": {
+            "words_solved": 7,
+            "gave_up": false,
+            "distance": 1,
+            "in_band": false,
+            "direction": "too_easy"
+          }
+        },
+        "solve_rates_by_topic": {
+          "current_affairs": {
+            "solved": 6,
+            "attempts": 6,
+            "rate": 1.0
+          },
+          "entertainment": {
+            "solved": 6,
+            "attempts": 9,
+            "rate": 0.667
+          },
+          "sports": {
+            "solved": 8,
+            "attempts": 9,
+            "rate": 0.889
+          }
+        },
+        "solve_rates_by_hb": {
+          "B": {
+            "solved": 8,
+            "attempts": 12,
+            "rate": 0.667
+          },
+          "H": {
+            "solved": 12,
+            "attempts": 12,
+            "rate": 1.0
+          }
+        },
+        "solve_rates_by_topic_hb": {
+          "current_affairs:B": {
+            "solved": 3,
+            "attempts": 3,
+            "rate": 1.0
+          },
+          "current_affairs:H": {
+            "solved": 3,
+            "attempts": 3,
+            "rate": 1.0
+          },
+          "entertainment:B": {
+            "solved": 0,
+            "attempts": 3,
+            "rate": 0.0
+          },
+          "entertainment:H": {
+            "solved": 6,
+            "attempts": 6,
+            "rate": 1.0
+          },
+          "sports:B": {
+            "solved": 5,
+            "attempts": 6,
+            "rate": 0.833
+          },
+          "sports:H": {
+            "solved": 3,
+            "attempts": 3,
+            "rate": 1.0
+          }
+        }
+      },
+      "internal_validation_ok": true,
+      "internal_errors": [],
+      "external_checker": {
+        "ran": true,
+        "ok": true,
+        "returncode": 0,
+        "output": "PASS C:\\Users\\dhruv\\OneDrive\\Desktop\\crossword_agent\\puzzles\\final-2.json"
+      }
+    },
+    {
+      "puzzle_id": "final-3",
+      "news_date": "2027-01-01",
+      "path": "C:\\Users\\dhruv\\OneDrive\\Desktop\\crossword_agent\\puzzles\\final-3.json",
+      "playbook_version": 4,
+      "metrics": {
+        "score": 0.8,
+        "total_distance": 3,
+        "in_band_count": 1,
+        "total_personas": 3,
+        "by_persona": {
+          "sports_fan": {
+            "words_solved": 6,
+            "gave_up": false,
+            "distance": 0,
+            "in_band": true,
+            "direction": "on_target"
+          },
+          "entertainment_fan": {
+            "words_solved": 4,
+            "gave_up": false,
+            "distance": 1,
+            "in_band": false,
+            "direction": "too_hard"
+          },
+          "current_affairs_fan": {
+            "words_solved": 3,
+            "gave_up": false,
+            "distance": 2,
+            "in_band": false,
+            "direction": "too_hard"
+          }
+        },
+        "solve_rates_by_topic": {
+          "current_affairs": {
+            "solved": 6,
+            "attempts": 6,
+            "rate": 1.0
+          },
+          "entertainment": {
+            "solved": 2,
+            "attempts": 9,
+            "rate": 0.222
+          },
+          "sports": {
+            "solved": 5,
+            "attempts": 9,
+            "rate": 0.556
+          }
+        },
+        "solve_rates_by_hb": {
+          "B": {
+            "solved": 6,
+            "attempts": 12,
+            "rate": 0.5
+          },
+          "H": {
+            "solved": 7,
+            "attempts": 12,
+            "rate": 0.583
+          }
+        },
+        "solve_rates_by_topic_hb": {
+          "current_affairs:B": {
+            "solved": 3,
+            "attempts": 3,
+            "rate": 1.0
+          },
+          "current_affairs:H": {
+            "solved": 3,
+            "attempts": 3,
+            "rate": 1.0
+          },
+          "entertainment:B": {
+            "solved": 1,
+            "attempts": 3,
+            "rate": 0.333
+          },
+          "entertainment:H": {
+            "solved": 1,
+            "attempts": 6,
+            "rate": 0.167
+          },
+          "sports:B": {
+            "solved": 2,
+            "attempts": 6,
+            "rate": 0.333
+          },
+          "sports:H": {
+            "solved": 3,
+            "attempts": 3,
+            "rate": 1.0
+          }
+        }
+      },
+      "internal_validation_ok": true,
+      "internal_errors": [],
+      "external_checker": {
+        "ran": true,
+        "ok": true,
+        "returncode": 0,
+        "output": "PASS C:\\Users\\dhruv\\OneDrive\\Desktop\\crossword_agent\\puzzles\\final-3.json"
+      }
+    }
+  ],
+  "llm_stats": {
+    "total_requests": 105,
+    "cache_hits": 48,
+    "live_calls": 57,
+    "retries": 0,
+    "calls_by_model": {
+      "gemini-3.5-flash-lite": 47,
+      "gemini-3.1-flash-lite": 10
+    }
+  }
+}
