@@ -1,4 +1,4 @@
-# Crossword Engine That Learns
+# Crossword Engine 
 
 Two-agent Python system that turns one day's Guardian news into a 9×9, 8-word crossword and evolves its creator playbook using only how three fixed player personas perform.
 
