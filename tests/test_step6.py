@@ -98,7 +98,7 @@ def test_evaluate_reports_improvement_and_no_improvement(tmp_path: Path, monkeyp
         puzzles_dir=tmp_path / "puzzles1",
         today=date(2026, 12, 31),
     )
-    assert res_same["outcome"] == "no_improvement"
+    assert res_same["outcome"] == "no reliable improvement"
     assert res_same["delta"]["avg_score"] == 0.0
     assert res_same["delta"]["in_band_share"] == 0.0
     assert res_same["summary"]["first"]["num_puzzles"] == 4
@@ -148,8 +148,8 @@ def test_evaluate_outcome_requires_higher_on_target_share():
     assert evaluate.classify_outcome(delta_score=0.0222, delta_share=0.0) == "no reliable improvement"
     assert evaluate.classify_outcome(delta_score=0.05, delta_share=-0.05) == "no reliable improvement"
     assert evaluate.classify_outcome(delta_score=-0.01, delta_share=0.05) == "improved"
-    assert evaluate.classify_outcome(delta_score=0.0, delta_share=0.0) == "no_improvement"
-    assert evaluate.classify_outcome(delta_score=-0.05, delta_share=0.0) == "regressed"
+    assert evaluate.classify_outcome(delta_score=0.0, delta_share=0.0) == "no reliable improvement"
+    assert evaluate.classify_outcome(delta_score=-0.05, delta_share=0.0) == "no reliable improvement"
 
 
 def test_final_rejects_future_date(tmp_path: Path):

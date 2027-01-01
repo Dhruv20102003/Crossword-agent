@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-27",
+  "grid": [
+    "A###CROSS",
+    "L#P#####W",
+    "B#I#DURGA",
+    "A#R#I###N",
+    "N#A#C###W",
+    "E#T#K###I",
+    "SKENES##C",
+    "E###N###K",
+    "##HASINA#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "ALBANESE",
+      "clue": "Prime minister who faced criticism for failing to deliver on comprehensive gambling advertising reforms.",
+      "topic": "sports",
+      "source": {
+        "title": "From sandpapergate to the Sydney Swans saga: 2026 was the year of the sporting scandal",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/from-sandpapergate-to-sydney-swans-saga-year-of-australia-sporting-scandal-ntwnfb",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "CROSS",
+      "clue": "Former champion who faces a historic last-16 opponent in the PDC World Darts Championship.",
+      "topic": "sports",
+      "source": {
+        "title": "Beau Greaves makes history as first woman to reach PDC World Championship last 16",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/beau-graves-jack-drayton-luke-littler-pdc-world-championship-darts-history",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "SWANWICK",
+      "clue": "UK air traffic control centre where a coding error caused a major flight disruption.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’",
+        "url": "https://www.theguardian.com/world/2026/dec/27/uk-air-traffic-control-nats-bosscalls-to-quit-martin-rolfe-caa",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "PIRATE",
+      "clue": "Subculture of unlicensed broadcasters that historically used chimneys and trees to conceal their equipment.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I made it look like a tree’: pirate radio buffs want urgent action to save London’s hidden transmitters",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/radio-buffs-call-for-urgent-action-to-save-london-hidden-transmittors",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "DURGA",
+      "clue": "Hindu deity whose depiction in a combat scene caused a Bollywood film to be edited following protests.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+        "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "DICKENS",
+      "clue": "Author whose classic novel is the source material for a new four-part TV thriller.",
+      "topic": "entertainment",
+      "source": {
+        "title": "A Tale of Two Cities review – there are no best of times in this dire Dickens adaptation",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/a-tale-of-two-cities-review-bbc-kit-harrington-dickens-adaptation",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "SKENES",
+      "clue": "Pittsburgh Pirates pitcher who proposed to Livvy Dunne on a New York rooftop.",
+      "topic": "sports",
+      "source": {
+        "title": "LSU to ‘I do’: Livvy Dunne and MLB star Paul Skenes announce engagement",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/livvy-dunne-paul-skenes-engagement",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "HASINA",
+      "clue": "Ousted prime minister of Bangladesh who faces arrest if she returns from exile.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+        "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "SKENES"
+        },
+        {
+          "word": "1D",
+          "guess": "ALBANESE"
+        },
+        {
+          "word": "2A",
+          "guess": "CROSS"
+        },
+        {
+          "word": "7A",
+          "guess": "HASINA"
+        },
+        {
+          "word": "5A",
+          "guess": "SHIVA"
+        },
+        {
+          "word": "3D",
+          "guess": "SWANWICK"
+        },
+        {
+          "word": "5D",
+          "guess": "DICKENS"
+        },
+        {
+          "word": "4D",
+          "guess": "PIRATE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "SKENES"
+        },
+        {
+          "word": "2A",
+          "guess": "GREAV"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "SHIVA"
+        },
+        {
+          "word": "7A",
+          "guess": "HASINA"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "PIRATE"
+        },
+        {
+          "word": "3D",
+          "guess": "SWANWICK"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "SWANWICK"
+        },
+        {
+          "word": "7A",
+          "guess": "HASINA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": "GREAV"
+        },
+        {
+          "word": "5A",
+          "guess": "HANUM"
+        },
+        {
+          "word": "5D",
+          "guess": "DICKENS"
+        },
+        {
+          "word": "6A",
+          "guess": "SKENES"
+        },
+        {
+          "word": "4D",
+          "guess": "PIRATE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

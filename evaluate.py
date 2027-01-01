@@ -117,14 +117,10 @@ def _write_eval_markdown(results: dict[str, Any], md_path: Path) -> None:
 
 
 def classify_outcome(delta_score: float, delta_share: float) -> str:
-    """Report 'improved' only if the on-target share (5-6 solved) rises."""
+    """Report 'improved' only if the on-target share (5-6 solved) rises, else 'no reliable improvement'."""
     if delta_share > 0:
         return "improved"
-    if delta_score > 0:
-        return "no reliable improvement"
-    if delta_score == 0 and delta_share == 0:
-        return "no_improvement"
-    return "regressed"
+    return "no reliable improvement"
 
 
 def regenerate_eval_outputs(logs_dir: Path = config.LOGS_DIR) -> dict[str, Any]:

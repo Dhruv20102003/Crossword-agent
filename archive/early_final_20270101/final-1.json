@@ -1,0 +1,224 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-21",
+  "grid": [
+    "S###MORPH",
+    "L##S####E",
+    "O#JACKSON",
+    "V##W####R",
+    "I#BERRY#I",
+    "A#######K",
+    "N##THAMES",
+    "S#######E",
+    "KUHNEMANN"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "SLOVIANSK",
+      "clue": "Besieged Ukrainian city whose mayor appealed for families to evacuate during a ceasefire.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ukraine war briefing: Families urged to flee besieged city during brief Christmas truce",
+        "url": "https://www.theguardian.com/world/2026/dec/21/ukraine-war-briefing-families-evacuate-sloviansk-christmas-truce",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "MORPH",
+      "clue": "A classic claymation character created by Aardman, featured in their 50th-anniversary retrospective.",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: a lovely time celebrating Aardman’s wonderful characters",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/tv-tonight-a-lovely-time-celebrating-aardmans-wonderful-characters",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "HENRIKSEN",
+      "clue": "Actor who played the android Bishop in the Alien film franchise.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Lance Henriksen, actor who starred in Aliens, Millennium and The Terminator, dies aged 86",
+        "url": "https://www.theguardian.com/culture/2026/dec/21/lance-henriksen-dies-actor-aliens-terminator-dead-aged-86",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "SAWE",
+      "clue": "Kenyan athlete who set a sub-two-hour marathon record on the streets of London.",
+      "topic": "sports",
+      "source": {
+        "title": "My sporting moment of the year took place on the streets of London",
+        "url": "https://www.theguardian.com/sport/2026/dec/21/sabastian-sawe-conquered-two-hour-barrier-london-marathon-sport-2026-highlight",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "JACKSON",
+      "clue": "Striker who faces his former club at Stamford Bridge after a hat-trick against Coventry.",
+      "topic": "sports",
+      "source": {
+        "title": "Revitalised Nicolas Jackson ready for Stamford Bridge return with Aston Villa",
+        "url": "https://www.theguardian.com/football/2026/dec/21/premier-league-aston-villa-nicolas-jackson-unai-emery-chelsea",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "BERRY",
+      "clue": "TV chef known for her festive specials and saintly tolerance of celebrity guests.",
+      "topic": "entertainment",
+      "source": {
+        "title": "From Anthony Bourdain to Mary Berry: the seven greatest ever TV chefs",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/the-greatest-ever-tv-chefs",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "THAMES",
+      "clue": "Utility company whose creditors spent over £100k on social media ads to improve their public image.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Thames Water’s creditors spend more than £100k on social media ads in PR effort",
+        "url": "https://www.theguardian.com/business/2026/dec/21/thames-water-creditors-social-media-ads-pr-effort-to-avoid-temporary-nationalisation",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "KUHNEMANN",
+      "clue": "Spinner who was released to BBL duty but later ruled out of the Test series due to a hamstring complaint.",
+      "topic": "sports",
+      "source": {
+        "title": "Matthew Hayden blames Green for Starc injury amid Australia’s mounting crisis",
+        "url": "https://www.theguardian.com/sport/2026/dec/21/australia-cricket-injury-crisis-matthew-hayden-blames-starc-injury-on-green",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "JACKSON"
+        },
+        {
+          "word": "8A",
+          "guess": "KIPLINGER"
+        },
+        {
+          "word": "4D",
+          "guess": "SAWE"
+        },
+        {
+          "word": "1D",
+          "guess": "MARIUPOLK"
+        },
+        {
+          "word": "2A",
+          "guess": "WALLA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "MARYB"
+        },
+        {
+          "word": "3D",
+          "guess": "LANCEHENR"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 0
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SLOVIANSK"
+        },
+        {
+          "word": "7A",
+          "guess": "THAMES"
+        },
+        {
+          "word": "4D",
+          "guess": "KIPG"
+        },
+        {
+          "word": "5A",
+          "guess": "JACKSON"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "LANCEHENS"
+        },
+        {
+          "word": "6A",
+          "guess": "BERRY"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}
