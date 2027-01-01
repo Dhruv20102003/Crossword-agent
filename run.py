@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 from datetime import date
 from pathlib import Path
 from typing import Any
@@ -39,6 +40,73 @@ def estimate_training_calls(num_rounds: int = len(config.TRAINING_DATES)) -> dic
     }
 
 
+_ROLLBACK_BASE_RE = re.compile(r"reverted to best playbook v(\d+)")
+
+
+def _load_playbook_if_exists(playbooks_dir: Path | None, version: int) -> dict[str, Any] | None:
+    if playbooks_dir is None:
+        return None
+    path = playbooks_dir / f"v{version:03d}.json"
+    if not path.exists():
+        return None
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def _format_hb_bucket(bucket: dict[str, Any] | None) -> str:
+    if not isinstance(bucket, dict):
+        return "?"
+    return f"{bucket.get('H', '?')}H/{bucket.get('B', '?')}B"
+
+
+def _format_applied_change(
+    ch: dict[str, Any],
+    old_pb: dict[str, Any] | None,
+    new_pb: dict[str, Any] | None,
+) -> str:
+    """Format one applied change with its old and new values, including full lesson text."""
+    field = ch.get("field", "?")
+    reason = ch.get("reason", "")
+
+    if field == "clue_directness":
+        old_val = old_pb.get("clue_directness", "?") if old_pb else "?"
+        new_val = ch.get("clue_directness", new_pb.get("clue_directness", "?") if new_pb else "?")
+        detail = f"`{old_val}` -> `{new_val}`"
+    elif field == "hb_by_topic":
+        proposed = ch.get("hb_by_topic") or {}
+        old_hb = (old_pb or {}).get("hb_by_topic") or {}
+        new_hb = (new_pb or {}).get("hb_by_topic") or {}
+        parts = []
+        for topic in proposed:
+            o_str = _format_hb_bucket(old_hb.get(topic))
+            n_str = _format_hb_bucket(new_hb.get(topic) or proposed.get(topic))
+            parts.append(f"{topic}: `{o_str}` -> `{n_str}`")
+        detail = "; ".join(parts) if parts else f"`{proposed}`"
+    elif field == "add_lesson":
+        new_text = str(ch.get("text") or "").strip()
+        if ch.get("replaced_index") is not None:
+            idx = ch["replaced_index"]
+            old_text = str(ch.get("replaced_text") or "")
+            detail = f"replaced lesson[{idx}]: \"{old_text}\" -> \"{new_text}\""
+        else:
+            old_cnt = len((old_pb or {}).get("lessons") or []) if old_pb else None
+            new_cnt = len((new_pb or {}).get("lessons") or []) if new_pb else None
+            if old_cnt is not None and new_cnt is not None:
+                detail = f"lessons `{old_cnt}` -> `{new_cnt}`; added: \"{new_text}\""
+            else:
+                detail = f"added: \"{new_text}\""
+    elif field == "remove_lesson":
+        idx = ch.get("lesson_index")
+        old_lessons = (old_pb or {}).get("lessons") or []
+        old_text = old_lessons[idx] if isinstance(idx, int) and 0 <= idx < len(old_lessons) else "?"
+        detail = f"removed lesson[{idx}]: \"{old_text}\""
+    elif field in {"add_good_example", "add_bad_example"}:
+        detail = f"added: \"{ch.get('text', '')}\""
+    else:
+        detail = json.dumps({k: v for k, v in ch.items() if k not in {"field", "reason", "signature"}}, ensure_ascii=False)
+
+    return f"- **Change ({field}):** {detail} — *Reason:* {reason}"
+
+
 def write_improvement_logs(
     rounds: list[dict[str, Any]],
     *,
@@ -46,6 +114,7 @@ def write_improvement_logs(
     md_path: Path,
     best_version: int,
     best_score: float,
+    playbooks_dir: Path | None = config.PLAYBOOKS_DIR,
 ) -> None:
     """Write logs/improvement_log.json and a human-readable logs/improvement_log.md."""
     payload = {
@@ -89,10 +158,21 @@ def write_improvement_logs(
             md_lines.append(f"- **Diagnosis:** {r['diagnosis']}")
         if r.get("rollback_note"):
             md_lines.append(f"- **Rollback:** {r['rollback_note']}")
+
+        base_ver = int(r["playbook_version_used"])
+        rb_match = _ROLLBACK_BASE_RE.search(str(r.get("rollback_note") or ""))
+        if r.get("rolled_back") and rb_match:
+            base_ver = int(rb_match.group(1))
+        old_pb = _load_playbook_if_exists(playbooks_dir, base_ver)
+        new_pb = _load_playbook_if_exists(playbooks_dir, int(r["next_playbook_version"]))
+
         changes = r.get("applied_changes", [])
         if changes:
             for ch in changes:
-                md_lines.append(f"- **Change ({ch['field']}):** {ch['reason']}")
+                md_lines.append(_format_applied_change(ch, old_pb, new_pb))
+                # Track sequential changes within the same round using the updated value
+                if old_pb is not None and ch.get("field") == "clue_directness" and ch.get("clue_directness") is not None:
+                    old_pb = dict(old_pb, clue_directness=ch["clue_directness"])
         else:
             md_lines.append("- **Change:** None applied.")
         if r.get("rejected_changes"):
@@ -101,6 +181,25 @@ def write_improvement_logs(
 
     md_path.parent.mkdir(parents=True, exist_ok=True)
     md_path.write_text("\n".join(md_lines), encoding="utf-8")
+
+
+def regenerate_improvement_markdown(
+    *,
+    logs_dir: Path = config.LOGS_DIR,
+    playbooks_dir: Path = config.PLAYBOOKS_DIR,
+) -> None:
+    """Regenerate logs/improvement_log.md directly from the saved improvement_log.json."""
+    json_path = logs_dir / "improvement_log.json"
+    md_path = logs_dir / "improvement_log.md"
+    data = json.loads(json_path.read_text(encoding="utf-8"))
+    write_improvement_logs(
+        data["rounds"],
+        json_path=json_path,
+        md_path=md_path,
+        best_version=int(data["best_playbook_version"]),
+        best_score=float(data["best_score"]),
+        playbooks_dir=playbooks_dir,
+    )
 
 
 def run_training(
@@ -238,6 +337,7 @@ def run_training(
             md_path=log_md_path,
             best_version=int(decision.best_playbook["version"]),
             best_score=float(decision.best_score),
+            playbooks_dir=playbooks_dir,
         )
 
     return {

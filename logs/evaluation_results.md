@@ -4,7 +4,7 @@
 - **Repeats per playbook per date:** 2
 - **First playbook:** v1
 - **Final playbook:** v4
-- **Outcome:** improved
+- **Outcome:** no reliable improvement
 
 | Playbook | Puzzles | Avg Score | Avg Dist | Persona Plays in 5-6 | Share in 5-6 |
 |---|---:|---:|---:|---:|---:|

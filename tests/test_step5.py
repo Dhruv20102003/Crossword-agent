@@ -409,3 +409,55 @@ def test_update_examples_from_round_keeps_latest_three():
     assert "OLDB2" in updated["bad_examples"][0]
     assert "SENATE" in updated["bad_examples"][1]
     assert "CHIPSET" in updated["bad_examples"][2]
+
+
+def test_improvement_log_markdown_shows_old_new_values_and_full_lesson(tmp_path: Path):
+    pb_dir = tmp_path / "playbooks"
+    v1 = learner.initial_playbook()
+    v2 = dict(v1, version=2, clue_directness="indirect")
+    v2["hb_by_topic"] = {
+        "sports": {"H": 1, "B": 2},
+        "entertainment": {"H": 2, "B": 1},
+        "current_affairs": {"H": 1, "B": 1},
+    }
+    lesson_text = "Use specific verifiable details for body-only clues rather than vague phrases."
+    v2["lessons"] = list(v1["lessons"]) + [lesson_text]
+    learner.save_playbook(v1, pb_dir / "v001.json")
+    learner.save_playbook(v2, pb_dir / "v002.json")
+
+    rounds = [{
+        "round": 1,
+        "news_date": "2026-12-22",
+        "playbook_version_used": 1,
+        "next_playbook_version": 2,
+        "target_mix": {"hb_totals": {"H": 5, "B": 3}},
+        "actual_mix": {"hb_totals": {"H": 5, "B": 3}},
+        "metrics": {
+            "score": 0.8667,
+            "total_distance": 2,
+            "by_persona": {
+                "sports_fan": {"words_solved": 6},
+                "entertainment_fan": {"words_solved": 7},
+                "current_affairs_fan": {"words_solved": 7},
+            },
+        },
+        "rolled_back": False,
+        "rollback_note": "",
+        "diagnosis": "Slightly too easy.",
+        "applied_changes": [
+            {"field": "hb_by_topic", "hb_by_topic": {"sports": {"H": 1, "B": 2}}, "reason": "Shift sports to B."},
+            {"field": "clue_directness", "clue_directness": "indirect", "reason": "Raise difficulty."},
+            {"field": "add_lesson", "text": lesson_text, "reason": "Add specificity."},
+        ],
+        "rejected_changes": [],
+    }]
+    md_path = tmp_path / "logs" / "improvement_log.md"
+    json_path = tmp_path / "logs" / "improvement_log.json"
+    run_mod.write_improvement_logs(
+        rounds, json_path=json_path, md_path=md_path, best_version=2, best_score=0.8667, playbooks_dir=pb_dir
+    )
+    md = md_path.read_text(encoding="utf-8")
+    assert "sports: `2H/1B` -> `1H/2B`" in md
+    assert "`balanced` -> `indirect`" in md
+    assert "lessons `3` -> `4`" in md
+    assert lesson_text in md

@@ -116,6 +116,30 @@ def _write_eval_markdown(results: dict[str, Any], md_path: Path) -> None:
     md_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
+def classify_outcome(delta_score: float, delta_share: float) -> str:
+    """Report 'improved' only if the on-target share (5-6 solved) rises."""
+    if delta_share > 0:
+        return "improved"
+    if delta_score > 0:
+        return "no reliable improvement"
+    if delta_score == 0 and delta_share == 0:
+        return "no_improvement"
+    return "regressed"
+
+
+def regenerate_eval_outputs(logs_dir: Path = config.LOGS_DIR) -> dict[str, Any]:
+    """Recompute outcome and regenerate evaluation_results.md from the saved JSON."""
+    json_path = logs_dir / "evaluation_results.json"
+    md_path = logs_dir / "evaluation_results.md"
+    results = json.loads(json_path.read_text(encoding="utf-8"))
+    delta_score = float(results["delta"]["avg_score"])
+    delta_share = float(results["delta"]["in_band_share"])
+    results["outcome"] = classify_outcome(delta_score, delta_share)
+    _atomic_write_json(json_path, results)
+    _write_eval_markdown(results, md_path)
+    return results
+
+
 def run_evaluation(
     *,
     dates: tuple[str, ...] = config.EVAL_DATES,
@@ -188,12 +212,7 @@ def run_evaluation(
     delta_score = round(sum_final["avg_score"] - sum_first["avg_score"], 4)
     delta_share = round(sum_final["in_band_share"] - sum_first["in_band_share"], 4)
 
-    if delta_score > 0 or (delta_score == 0 and delta_share > 0):
-        outcome = "improved"
-    elif delta_score == 0 and delta_share == 0:
-        outcome = "no_improvement"
-    else:
-        outcome = "regressed"
+    outcome = classify_outcome(delta_score, delta_share)
 
     results = {
         "dates": validated_dates,
