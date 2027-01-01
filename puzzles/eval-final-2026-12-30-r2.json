@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "eval-final-2026-12-30-r2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "POLICY###",
+    "####A####",
+    "JONES####",
+    "####I####",
+    "SPRINTER#",
+    "M#U#O##O#",
+    "I#B##DOGS",
+    "T#I####E#",
+    "H#O####N#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "POLICY",
+      "clue": "The official approach or strategy adopted by a club regarding its recruitment.",
+      "topic": "sports",
+      "source": {
+        "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
+        "url": "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "CASINO",
+      "clue": "Famous Wigan nightclub that served as a global centre for soul music fans.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Share your memories of northern soul and all-nighters at the Wigan Casino",
+        "url": "https://www.theguardian.com/music/2026/dec/30/share-your-memories-of-northern-soul-and-all-nighters-at-the-wigan-casino",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "JONES",
+      "clue": "The owner and general manager whose reality distortion field is blamed for the Cowboys' poor performance.",
+      "topic": "sports",
+      "source": {
+        "title": "Who is to blame for the Cowboys’ disastrous season? All roads lead to Jerry Jones",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/dallas-cowboys-disaster-season-blame-jerry-jones-dak-prescott",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "SPRINTER",
+      "clue": "Athletic role held by Russ Winstanley representing his country before he became a famous DJ.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Russ Winstanley, pioneering northern soul DJ, dies aged 74",
+        "url": "https://www.theguardian.com/music/2026/dec/30/russ-winstanley-pioneering-northern-soul-dj-wigan-casino-dies",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "SMITH",
+      "clue": "Veteran Australian batter who nearly saved the game for his side in both Adelaide and Melbourne.",
+      "topic": "sports",
+      "source": {
+        "title": "There is a sense of Australian cricket falling apart after miserable year to forget",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/australia-new-zealand-cricket-analysis",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "RUBIO",
+      "clue": "US official dispatched to Havana to deliver terms to the communist government following a military strike.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pope Leo urges US and Cuba to open ‘sincere dialogue’ after Havana strike",
+        "url": "https://www.theguardian.com/world/2026/dec/30/pope-concern-welfare-cuba-us-attack",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "ROGEN",
+      "clue": "Actor whose portrayal in The Invite drew a harsh critique from a prominent novelist.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+        "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 6,
+      "answer": "DOGS",
+      "clue": "Animals that were the subject of a rescue operation in Tickhill after being kept in filth.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Yorkshire family sentenced for keeping 84 dogs in ‘filth and squalor’",
+        "url": "https://www.theguardian.com/world/2026/dec/30/yorkshire-family-sentenced-for-keeping-84-dogs-in-filth-and-squalor",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "POLICY"
+        },
+        {
+          "word": "3A",
+          "guess": "JONES"
+        },
+        {
+          "word": "4D",
+          "guess": "SMITH"
+        },
+        {
+          "word": "2D",
+          "guess": "CASINO"
+        },
+        {
+          "word": "4A",
+          "guess": "SPINNERM"
+        },
+        {
+          "word": "5D",
+          "guess": "ICYMS"
+        },
+        {
+          "word": "6D",
+          "guess": "MURPH"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "SPRINTER"
+        },
+        {
+          "word": "2D",
+          "guess": "CASINO"
+        },
+        {
+          "word": "6D",
+          "guess": "ROGEN"
+        },
+        {
+          "word": "1A",
+          "guess": "POLICY"
+        },
+        {
+          "word": "3A",
+          "guess": "JONES"
+        },
+        {
+          "word": "7A",
+          "guess": "DOGS"
+        },
+        {
+          "word": "4D",
+          "guess": "SMITH"
+        },
+        {
+          "word": "5D",
+          "guess": "RIDGE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "DOGS"
+        },
+        {
+          "word": "5D",
+          "guess": "RUBIO"
+        },
+        {
+          "word": "1A",
+          "guess": "POLICY"
+        },
+        {
+          "word": "2D",
+          "guess": "CASINO"
+        },
+        {
+          "word": "3A",
+          "guess": "JONES"
+        },
+        {
+          "word": "4A",
+          "guess": "FOOTBALL"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "LOGAN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

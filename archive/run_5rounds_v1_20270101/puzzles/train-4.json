@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-4",
+  "news_date": "2026-12-25",
+  "grid": [
+    "###D##C#G",
+    "##BUMBA#L",
+    "#P#D##L#A",
+    "SEALS#L#S",
+    "#A#E#RAMS",
+    "#N#Y##S#E",
+    "#U######S",
+    "#T#######",
+    "#STAMFORD"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "DUDLEY",
+      "clue": "Spoilt cousin of the boy wizard in the new series",
+      "topic": "entertainment",
+      "source": {
+        "title": "Harry Potter and the Philosopher’s Stone review – the most magical TV imaginable",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "CALLAS",
+      "clue": "Opera star portrayed by Angelina Jolie in a recent biopic",
+      "topic": "entertainment",
+      "source": {
+        "title": "Fatherland to Obsession: the seven best films to watch on TV this week",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/the-seven-best-films-to-watch-on-tv-this-week",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "GLASSES",
+      "clue": "Tech-enabled spectacles that make a majority of Britons uncomfortable.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
+        "url": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "BUMBA",
+      "clue": "First part of the name of a Brazilian bloco honoring David Bowie",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Queen, Bowie and the Beatles: British invasion sweeps Brazil’s carnival groups",
+        "url": "https://www.theguardian.com/world/2026/dec/25/brazil-carnival-groups-british-invasion-queen-bowie-beatles-blocos",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "PEANUTS",
+      "clue": "Dismissive term used by a Premier League manager to describe insufficient transfer spending",
+      "topic": "sports",
+      "source": {
+        "title": "De Zerbi says Tottenham must spend in January to keep up with competition",
+        "url": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "SEALS",
+      "clue": "Marine mammals described as angry blancmanges in a nature film",
+      "topic": "entertainment",
+      "source": {
+        "title": "Love Naturally review – Richard Curtis’s animal documentary is tawdry and irritating",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/love-naturally-review-richard-curtis-bill-nighy-animal-documentary-bbc",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "RAMS",
+      "clue": "NFL team facing a crucial Christmas Day game in Seattle.",
+      "topic": "sports",
+      "source": {
+        "title": "NFL playoff race: Rams put their season on the line in Seattle on Christmas Day",
+        "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-playoff-race-rams-seahawks-broncos-chiefs-dolphins",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "STAMFORD",
+      "clue": "London bridge where a 1937 football match was affected by fog.",
+      "topic": "sports",
+      "source": {
+        "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
+        "url": "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "RAMS"
+        },
+        {
+          "word": "8A",
+          "guess": "STAMFORD"
+        },
+        {
+          "word": "6A",
+          "guess": "SEALS"
+        },
+        {
+          "word": "4A",
+          "guess": "BLOCO"
+        },
+        {
+          "word": "5D",
+          "guess": "CANDIES"
+        },
+        {
+          "word": "1D",
+          "guess": "DUDLEY"
+        },
+        {
+          "word": "3D",
+          "guess": "HEADSET"
+        },
+        {
+          "word": "2D",
+          "guess": "CALLAS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "DUDLEY"
+        },
+        {
+          "word": "6A",
+          "guess": "SEALS"
+        },
+        {
+          "word": "2D",
+          "guess": "CALLAS"
+        },
+        {
+          "word": "4A",
+          "guess": "BLOCA"
+        },
+        {
+          "word": "7A",
+          "guess": "RAMS"
+        },
+        {
+          "word": "3D",
+          "guess": "GLASSES"
+        },
+        {
+          "word": "5D",
+          "guess": "PEANUTS"
+        },
+        {
+          "word": "8A",
+          "guess": "STAMFORD"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "GLASSES"
+        },
+        {
+          "word": "7A",
+          "guess": "RAMS"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "JOLIEZ"
+        },
+        {
+          "word": "6A",
+          "guess": "SEALS"
+        },
+        {
+          "word": "4A",
+          "guess": "BLOQU"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "STAMFORD"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

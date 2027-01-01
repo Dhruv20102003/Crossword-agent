@@ -1,0 +1,144 @@
+{
+  "best_playbook_version": 1,
+  "best_score": 0.9333,
+  "rounds": [
+    {
+      "round": 1,
+      "puzzle_id": "train-1",
+      "news_date": "2026-12-22",
+      "playbook_version_used": 1,
+      "next_playbook_version": 2,
+      "metrics": {
+        "score": 0.9333,
+        "total_distance": 1,
+        "in_band_count": 2,
+        "total_personas": 3,
+        "by_persona": {
+          "sports_fan": {
+            "words_solved": 4,
+            "gave_up": false,
+            "distance": 1,
+            "in_band": false,
+            "direction": "too_hard"
+          },
+          "entertainment_fan": {
+            "words_solved": 5,
+            "gave_up": false,
+            "distance": 0,
+            "in_band": true,
+            "direction": "on_target"
+          },
+          "current_affairs_fan": {
+            "words_solved": 5,
+            "gave_up": false,
+            "distance": 0,
+            "in_band": true,
+            "direction": "on_target"
+          }
+        },
+        "solve_rates_by_topic": {
+          "current_affairs": {
+            "solved": 3,
+            "attempts": 6,
+            "rate": 0.5
+          },
+          "entertainment": {
+            "solved": 4,
+            "attempts": 9,
+            "rate": 0.444
+          },
+          "sports": {
+            "solved": 7,
+            "attempts": 9,
+            "rate": 0.778
+          }
+        },
+        "solve_rates_by_hb": {
+          "B": {
+            "solved": 4,
+            "attempts": 9,
+            "rate": 0.444
+          },
+          "H": {
+            "solved": 10,
+            "attempts": 15,
+            "rate": 0.667
+          }
+        },
+        "solve_rates_by_topic_hb": {
+          "current_affairs:B": {
+            "solved": 2,
+            "attempts": 3,
+            "rate": 0.667
+          },
+          "current_affairs:H": {
+            "solved": 1,
+            "attempts": 3,
+            "rate": 0.333
+          },
+          "entertainment:B": {
+            "solved": 1,
+            "attempts": 3,
+            "rate": 0.333
+          },
+          "entertainment:H": {
+            "solved": 3,
+            "attempts": 6,
+            "rate": 0.5
+          },
+          "sports:B": {
+            "solved": 1,
+            "attempts": 3,
+            "rate": 0.333
+          },
+          "sports:H": {
+            "solved": 6,
+            "attempts": 6,
+            "rate": 1.0
+          }
+        }
+      },
+      "rolled_back": false,
+      "rollback_note": "",
+      "diagnosis": "sports_fan was slightly below target at 4/8 solves due to missing the sports body clue (7A), where guessing 'DUAN' instead of 'TWIN' caused a failure. Sports headline clues (H) had a 100% solve rate across all personas. Converting the 1 sports body word to a sports headline word will raise sports_fan's score to 5 while keeping entertainment_fan and current_affairs_fan within the target range of 5-6 solves.",
+      "applied_changes": [
+        {
+          "field": "hb_by_topic",
+          "reason": "Shift sports count from 2 Headline / 1 Body to 3 Headline / 0 Body to increase sports_fan's solve count by 1 without over-simplifying the puzzle for other personas.",
+          "hb_by_topic": {
+            "sports": {
+              "H": 3,
+              "B": 0
+            }
+          },
+          "signature": "f94402f8308743b9ec59de95dd37748a7fbf256556be904361cc8a26cca11943"
+        }
+      ],
+      "rejected_changes": [],
+      "creator_stats": {
+        "attempts": 3,
+        "targeted_retries": 2,
+        "candidates_generated": 56,
+        "rejected_in_code": {
+          "answer_not_in_article": 1
+        },
+        "duplicate_answers_dropped": 0,
+        "quality_dropped": 16,
+        "same_story_dropped": 13,
+        "surviving_pool_size": 24,
+        "topic_counts": {
+          "entertainment": 3,
+          "sports": 3,
+          "current_affairs": 2
+        },
+        "hb_counts": {
+          "H": 5,
+          "B": 3
+        },
+        "mix_penalty": 0.0,
+        "relaxed_mix": false,
+        "intersections": 7
+      }
+    }
+  ]
+}

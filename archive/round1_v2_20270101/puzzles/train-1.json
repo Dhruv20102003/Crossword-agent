@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-1",
+  "news_date": "2026-12-22",
+  "grid": [
+    "CORENSWET",
+    "A#######Y",
+    "M#####J#N",
+    "B#D#ABUSE",
+    "R#U###M#R",
+    "I#D###A##",
+    "DELI##N##",
+    "G#E###J##",
+    "E#Y#TWIN#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "CORENSWET",
+      "clue": "Actor David who stars as John Tuggle in the 2026 sports drama Mr Irrelevant.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mr Irrelevant review – David Corenswet sports drama has heft and heart",
+        "url": "https://www.theguardian.com/film/2026/dec/22/mr-irrelevant-movie-review-david-corenswet",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "CAMBRIDGE",
+      "clue": "University city where Irish Olympic cyclist Alice Sharpe had her competition medals stolen from her vehicle.",
+      "topic": "sports",
+      "source": {
+        "title": "Irish Olympian ‘heartbroken’ after medals stolen from her car in Cambridge",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/alice-sharpe-irish-olympian-medals-stolen-cambridge",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "TYNER",
+      "clue": "Jazz pianist McCoy whose 1962 album Inception was bought on vinyl during an annual Foyles visit.",
+      "topic": "entertainment",
+      "source": {
+        "title": "My Christmas ritual at this little London jazz shop has brought so much to my life",
+        "url": "https://www.theguardian.com/music/2026/dec/22/my-christmas-ritual-at-this-little-london-jazz-shop-has-brought-so-much-to-my-life",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "JUMANJI",
+      "clue": "Fantasy adventure franchise whose Open World film marks Dwayne Johnson's final outing as Smolder Bravestone.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jumanji: Open World review – final time around the block for Dwayne Johnson’s rumble in the jungle",
+        "url": "https://www.theguardian.com/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "DUDLEY",
+      "clue": "West Midlands borough that granted footballer Jude Bellingham its freedom in December 2026.",
+      "topic": "sports",
+      "source": {
+        "title": "Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony",
+        "url": "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "ABUSE",
+      "clue": "Misconduct category at the center of an internal investigation into former MP Jeffrey Donaldson's time in the UUP.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "No evidence UUP was aware of Jeffrey Donaldson’s child sexual abuse, internal investigation finds",
+        "url": "https://www.theguardian.com/society/2026/dec/22/uup-jeffrey-donaldson-child-sexual-abuse-internal-investigation",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "DELI",
+      "clue": "Local food store on a Semley industrial estate that would be overshadowed by a proposed 7,448 sq metre drone factory.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘We know the Russian threats’: how plans for a military drone factory divided an English village",
+        "url": "https://www.theguardian.com/business/2026/dec/22/semley-wiltshire-village-drone-factory-rotron",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "TWIN",
+      "clue": "Type of brother, Duan, with whom South African cricketer Marco Jansen trained for up to eight hours a day in high school.",
+      "topic": "sports",
+      "source": {
+        "title": "‘People ask me, do I play basketball?’ South Africa’s Marco Jansen on his towering presence and tough upbringing",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/south-africa-marco-jansen-cricket-england-test-series",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "DUAN"
+        },
+        {
+          "word": "1D",
+          "guess": "CAMBRIDGE"
+        },
+        {
+          "word": "1A",
+          "guess": "CORENSWET"
+        },
+        {
+          "word": "2D",
+          "guess": "TYLER"
+        },
+        {
+          "word": "4D",
+          "guess": "DUDLEY"
+        },
+        {
+          "word": "3D",
+          "guess": "AVATARA"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "DELI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CORENSWEF"
+        },
+        {
+          "word": "2D",
+          "guess": "FOYLE"
+        },
+        {
+          "word": "3D",
+          "guess": "JUMANJI"
+        },
+        {
+          "word": "7A",
+          "guess": "TWIN"
+        },
+        {
+          "word": "4D",
+          "guess": "DUDLEY"
+        },
+        {
+          "word": "1D",
+          "guess": "CAMBRIDGE"
+        },
+        {
+          "word": "5A",
+          "guess": "UNULL"
+        },
+        {
+          "word": "6A",
+          "guess": "DELI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CORENSWET"
+        },
+        {
+          "word": "1D",
+          "guess": "CAMBRIDGE"
+        },
+        {
+          "word": "4D",
+          "guess": "DUDLEY"
+        },
+        {
+          "word": "5A",
+          "guess": "ABUSE"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "TYNER"
+        },
+        {
+          "word": "7A",
+          "guess": "DUAN"
+        },
+        {
+          "word": "3D",
+          "guess": "SURVIVA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

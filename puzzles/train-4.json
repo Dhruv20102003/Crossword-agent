@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-4",
+  "news_date": "2026-12-25",
+  "grid": [
+    "##RAMSEY#",
+    "####E####",
+    "##BURNHAM",
+    "R#A#C####",
+    "I#L#U#M##",
+    "P#DARNOLD",
+    "P#I#Y#G##",
+    "O#N######",
+    "NIGHY####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "RAMSEY",
+      "clue": "Former Wales captain who is the leading candidate to succeed Michael Skubala at Bristol City.",
+      "topic": "sports",
+      "source": {
+        "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
+        "url": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "MERCURY",
+      "clue": "Late rock star whose band inspired the Brazilian carnival group BloQueen.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Queen, Bowie and the Beatles: British invasion sweeps Brazil’s carnival groups",
+        "url": "https://www.theguardian.com/world/2026/dec/25/brazil-carnival-groups-british-invasion-queen-bowie-beatles-blocos",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "BURNHAM",
+      "clue": "Politician who proposed plans to abolish the House of Lords.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Replacing the House of Lords has to be done the right way",
+        "url": "https://www.theguardian.com/politics/2026/dec/25/replacing-the-house-of-lords-has-to-be-done-the-right-way",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "BALDING",
+      "clue": "New host of the long-running radio programme Desert Island Discs.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Clare Balding will give a new lease of life to Desert Island Discs",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/clare-balding-will-give-a-new-lease-of-life-to-desert-island-discs",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "RIPPON",
+      "clue": "Strictly contestant whose 1976 dance with Morecambe and Wise is referenced in the Christmas special.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Strictly Come Dancing Christmas Special 2026 – join in the cha-cha-chat",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/strictly-come-dancing-christmas-special-2026-join-in-the-cha-cha-chat",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "MOG",
+      "clue": "Fictional tabby cat who faces a potential absence from a feline exhibition after a bathroom mishap.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Christmas Day TV: Richard Curtis returns with a new romcom – and the leading lady is a penguin",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/christmas-day-tv-richard-curtis-new-romcom",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "DARNOLD",
+      "clue": "Quarterback whose recent resurgence has helped the Seahawks' offense improve significantly.",
+      "topic": "sports",
+      "source": {
+        "title": "NFL playoff race: Rams put their season on the line in Seattle on Christmas Day",
+        "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-playoff-race-rams-seahawks-broncos-chiefs-dolphins",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "NIGHY",
+      "clue": "Actor who narrates the wildlife documentary Love Naturally.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Love Naturally review – Richard Curtis’s animal documentary is tawdry and irritating",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/love-naturally-review-richard-curtis-bill-nighy-animal-documentary-bbc",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "RAMSEY"
+        },
+        {
+          "word": "6A",
+          "guess": "DARNOLD"
+        },
+        {
+          "word": "7A",
+          "guess": "HARDY"
+        },
+        {
+          "word": "5D",
+          "guess": "TOM"
+        },
+        {
+          "word": "2D",
+          "guess": "MERCURY"
+        },
+        {
+          "word": "3A",
+          "guess": "BALFOUR"
+        },
+        {
+          "word": "3D",
+          "guess": "BALDING"
+        },
+        {
+          "word": "4D",
+          "guess": "HEWETT"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "NIGHY"
+        },
+        {
+          "word": "3D",
+          "guess": "BALDING"
+        },
+        {
+          "word": "4D",
+          "guess": "RIPPER"
+        },
+        {
+          "word": "6A",
+          "guess": "DARNOLD"
+        },
+        {
+          "word": "1A",
+          "guess": "RAMSEY"
+        },
+        {
+          "word": "3A",
+          "guess": "BEVANDE"
+        },
+        {
+          "word": "5D",
+          "guess": "MOG"
+        },
+        {
+          "word": "2D",
+          "guess": "MAURICE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "RAMSEY"
+        },
+        {
+          "word": "2D",
+          "guess": "MERCURY"
+        },
+        {
+          "word": "3A",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "3D",
+          "guess": "BALDING"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "MOG"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "BALDI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

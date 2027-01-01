@@ -1,0 +1,3088 @@
+{
+  "best_playbook_version": 4,
+  "best_score": 0.9333,
+  "rounds": [
+    {
+      "round": 1,
+      "puzzle_id": "train-1",
+      "news_date": "2026-12-22",
+      "playbook_version_used": 1,
+      "next_playbook_version": 2,
+      "target_mix": {
+        "hb_by_topic": {
+          "sports": {
+            "H": 2,
+            "B": 1
+          },
+          "entertainment": {
+            "H": 2,
+            "B": 1
+          },
+          "current_affairs": {
+            "H": 1,
+            "B": 1
+          }
+        },
+        "topic_counts": {
+          "sports": 3,
+          "entertainment": 3,
+          "current_affairs": 2
+        },
+        "hb_totals": {
+          "H": 5,
+          "B": 3
+        }
+      },
+      "actual_mix": {
+        "hb_by_topic": {
+          "sports": {
+            "H": 2,
+            "B": 1
+          },
+          "entertainment": {
+            "H": 2,
+            "B": 1
+          },
+          "current_affairs": {
+            "H": 1,
+            "B": 1
+          }
+        },
+        "topic_counts": {
+          "sports": 3,
+          "entertainment": 3,
+          "current_affairs": 2
+        },
+        "hb_totals": {
+          "H": 5,
+          "B": 3
+        }
+      },
+      "metrics": {
+        "score": 0.8667,
+        "total_distance": 2,
+        "in_band_count": 1,
+        "total_personas": 3,
+        "by_persona": {
+          "sports_fan": {
+            "words_solved": 6,
+            "gave_up": false,
+            "distance": 0,
+            "in_band": true,
+            "direction": "on_target"
+          },
+          "entertainment_fan": {
+            "words_solved": 7,
+            "gave_up": false,
+            "distance": 1,
+            "in_band": false,
+            "direction": "too_easy"
+          },
+          "current_affairs_fan": {
+            "words_solved": 7,
+            "gave_up": false,
+            "distance": 1,
+            "in_band": false,
+            "direction": "too_easy"
+          }
+        },
+        "solve_rates_by_topic": {
+          "current_affairs": {
+            "solved": 5,
+            "attempts": 6,
+            "rate": 0.833
+          },
+          "entertainment": {
+            "solved": 7,
+            "attempts": 9,
+            "rate": 0.778
+          },
+          "sports": {
+            "solved": 8,
+            "attempts": 9,
+            "rate": 0.889
+          }
+        },
+        "solve_rates_by_hb": {
+          "B": {
+            "solved": 8,
+            "attempts": 9,
+            "rate": 0.889
+          },
+          "H": {
+            "solved": 12,
+            "attempts": 15,
+            "rate": 0.8
+          }
+        },
+        "solve_rates_by_topic_hb": {
+          "current_affairs:B": {
+            "solved": 3,
+            "attempts": 3,
+            "rate": 1.0
+          },
+          "current_affairs:H": {
+            "solved": 2,
+            "attempts": 3,
+            "rate": 0.667
+          },
+          "entertainment:B": {
+            "solved": 3,
+            "attempts": 3,
+            "rate": 1.0
+          },
+          "entertainment:H": {
+            "solved": 4,
+            "attempts": 6,
+            "rate": 0.667
+          },
+          "sports:B": {
+            "solved": 2,
+            "attempts": 3,
+            "rate": 0.667
+          },
+          "sports:H": {
+            "solved": 6,
+            "attempts": 6,
+            "rate": 1.0
+          }
+        }
+      },
+      "rolled_back": false,
+      "rollback_note": "",
+      "diagnosis": "The puzzle is currently too easy for entertainment and current affairs fans, who are solving 7/8 clues. The sports fan is on target at 6/8. I need to increase the difficulty by shifting the balance toward more challenging 'B' (Body/Background) clues, which require more specific knowledge, and away from 'H' (Headline) clues, which are often easier to guess from general context.",
+      "applied_changes": [
+        {
+          "field": "hb_by_topic",
+          "reason": "Increasing the proportion of background (B) clues relative to headline (H) clues to raise the difficulty level for entertainment and current affairs fans.",
+          "hb_by_topic": {
+            "sports": {
+              "H": 1,
+              "B": 2
+            }
+          },
+          "signature": "f7e9503c51d2128eee926f398f5d73d4629d2dbefd3e7184f469b87276f2e299"
+        },
+        {
+          "field": "clue_directness",
+          "reason": "Shifting from balanced to indirect to make the clues less straightforward and harder to solve for casual readers.",
+          "clue_directness": "indirect",
+          "signature": "4a208f40a2aa6ef0b9b9567f4f4935ffd273dfffc28cf9a38f873d71da08e8d0"
+        },
+        {
+          "field": "add_lesson",
+          "text": "For background-focused clues, prioritize specific, verifiable details over general descriptions to increase the cognitive load for the solver.",
+          "reason": "The current 'B' clues are being solved too easily; adding more specific, granular detail will make them more challenging for non-experts.",
+          "signature": "c26cdd35a8ec280945dfd2bd4161220a8f77c02a501cdc8526ab9da84f66d7ab"
+        }
+      ],
+      "rejected_changes": [],
+      "creator_stats": {
+        "attempts": 2,
+        "targeted_retries": 1,
+        "candidates_generated": 30,
+        "rejected_in_code": {
+          "invalid_answer_format": 2,
+          "sentence_not_in_article": 2
+        },
+        "duplicate_answers_dropped": 0,
+        "quality_dropped": 16,
+        "same_story_dropped": 0,
+        "drop_reasons_by_hb": {
+          "H": {
+            "sentence_not_in_article": 2,
+            "obscure_name": 1
+          },
+          "B": {
+            "invalid_answer_format": 2,
+            "not_enjoyable": 14,
+            "obscure_person": 6,
+            "not_factual": 1,
+            "low_quality_score": 5,
+            "obscure_name": 2,
+            "ambiguous": 2,
+            "vague_clue": 2,
+            "dull_answer": 1
+          }
+        },
+        "dropped_candidates_sample": [
+          {
+            "answer": "STOURBRIDGE",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A01",
+            "stage": "code_verify",
+            "reasons": [
+              "invalid_answer_format"
+            ]
+          },
+          {
+            "answer": "CORENSWET",
+            "topic": "entertainment",
+            "hb_label": "H",
+            "article_id": "A11",
+            "stage": "code_verify",
+            "reasons": [
+              "sentence_not_in_article"
+            ]
+          },
+          {
+            "answer": "JUMANJI",
+            "topic": "entertainment",
+            "hb_label": "H",
+            "article_id": "A12",
+            "stage": "code_verify",
+            "reasons": [
+              "sentence_not_in_article"
+            ]
+          },
+          {
+            "answer": "BRAVESTONE",
+            "topic": "entertainment",
+            "hb_label": "B",
+            "article_id": "A12",
+            "stage": "code_verify",
+            "reasons": [
+              "invalid_answer_format"
+            ]
+          },
+          {
+            "answer": "ANTONELLI",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A03",
+            "stage": "quality_review",
+            "reasons": [
+              "not_enjoyable",
+              "obscure_person"
+            ],
+            "detail": "The answer is a specific sports figure that requires knowledge of the article body."
+          },
+          {
+            "answer": "FLAGG",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A03",
+            "stage": "quality_review",
+            "reasons": [
+              "not_enjoyable",
+              "obscure_person"
+            ],
+            "detail": "The clue relies on specific details from the body text about a niche athlete."
+          },
+          {
+            "answer": "YAMAL",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A03",
+            "stage": "quality_review",
+            "reasons": [
+              "not_factual",
+              "not_enjoyable",
+              "low_quality_score"
+            ],
+            "detail": "The clue is factually incorrect as the support text does not state he won the World Cup."
+          },
+          {
+            "answer": "ROBERTSON",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A04",
+            "stage": "quality_review",
+            "reasons": [
+              "not_enjoyable",
+              "obscure_person"
+            ],
+            "detail": "The clue is accurate but relies on specific body text regarding a sports coach."
+          },
+          {
+            "answer": "AZZURRI",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A04",
+            "stage": "quality_review",
+            "reasons": [
+              "not_enjoyable"
+            ],
+            "detail": "A solid clue that uses a well-known nickname for the Italian team."
+          },
+          {
+            "answer": "STAMINA",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A05",
+            "stage": "quality_review",
+            "reasons": [
+              "not_enjoyable"
+            ],
+            "detail": "The clue is well-phrased and directly derived from the article's analysis."
+          },
+          {
+            "answer": "TUGGLE",
+            "topic": "entertainment",
+            "hb_label": "B",
+            "article_id": "A11",
+            "stage": "quality_review",
+            "reasons": [
+              "not_enjoyable",
+              "obscure_person",
+              "low_quality_score"
+            ],
+            "detail": "The answer is a very obscure person mentioned only in passing in the body text."
+          },
+          {
+            "answer": "HEALEY",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A23",
+            "stage": "quality_review",
+            "reasons": [
+              "not_enjoyable",
+              "obscure_person"
+            ],
+            "detail": "The clue is accurate but relies on specific political knowledge from the body text."
+          },
+          {
+            "answer": "FARAGE",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A24",
+            "stage": "quality_review",
+            "reasons": [
+              "not_enjoyable"
+            ],
+            "detail": "A clear clue that is easily solvable from the article."
+          },
+          {
+            "answer": "SEMLEY",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A25",
+            "stage": "quality_review",
+            "reasons": [
+              "not_enjoyable",
+              "obscure_name",
+              "low_quality_score"
+            ],
+            "detail": "The answer is a very obscure village name that is difficult to guess without the text."
+          },
+          {
+            "answer": "VIVALDI",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A26",
+            "stage": "quality_review",
+            "reasons": [
+              "not_enjoyable"
+            ],
+            "detail": "The clue is accurate but refers to a very specific, niche military operation name."
+          },
+          {
+            "answer": "YOTPO",
+            "topic": "current_affairs",
+            "hb_label": "H",
+            "article_id": "A27",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_name"
+            ],
+            "detail": "The answer is a niche company name that is not widely known."
+          },
+          {
+            "answer": "TIMPANI",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A28",
+            "stage": "quality_review",
+            "reasons": [
+              "not_enjoyable",
+              "obscure_name"
+            ],
+            "detail": "The answer is a specific software name that is quite obscure."
+          },
+          {
+            "answer": "STAMINA",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A05",
+            "stage": "quality_review",
+            "reasons": [
+              "ambiguous",
+              "not_enjoyable",
+              "vague_clue",
+              "low_quality_score"
+            ],
+            "detail": "The clue is overly wordy and relies on a specific statistic from the article that is not common knowledge."
+          },
+          {
+            "answer": "SQUAD",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A04",
+            "stage": "quality_review",
+            "reasons": [
+              "ambiguous",
+              "not_enjoyable",
+              "dull_answer",
+              "vague_clue",
+              "low_quality_score"
+            ],
+            "detail": "The answer is a generic term and the clue is too descriptive rather than cryptic."
+          },
+          {
+            "answer": "CHEF",
+            "topic": "entertainment",
+            "hb_label": "B",
+            "article_id": "A12",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_person"
+            ],
+            "detail": "The clue is accurate but relies on a very minor character detail from a film."
+          }
+        ],
+        "surviving_pool_size": 10,
+        "surviving_hb_by_topic": {
+          "sports": {
+            "H": 2,
+            "B": 1
+          },
+          "entertainment": {
+            "H": 2,
+            "B": 2
+          },
+          "current_affairs": {
+            "H": 1,
+            "B": 2
+          }
+        },
+        "target_mix": {
+          "hb_by_topic": {
+            "sports": {
+              "H": 2,
+              "B": 1
+            },
+            "entertainment": {
+              "H": 2,
+              "B": 1
+            },
+            "current_affairs": {
+              "H": 1,
+              "B": 1
+            }
+          },
+          "topic_counts": {
+            "sports": 3,
+            "entertainment": 3,
+            "current_affairs": 2
+          },
+          "hb_totals": {
+            "H": 5,
+            "B": 3
+          }
+        },
+        "actual_mix": {
+          "hb_by_topic": {
+            "sports": {
+              "H": 2,
+              "B": 1
+            },
+            "entertainment": {
+              "H": 2,
+              "B": 1
+            },
+            "current_affairs": {
+              "H": 1,
+              "B": 1
+            }
+          },
+          "topic_counts": {
+            "sports": 3,
+            "entertainment": 3,
+            "current_affairs": 2
+          },
+          "hb_totals": {
+            "H": 5,
+            "B": 3
+          }
+        },
+        "topic_counts": {
+          "sports": 3,
+          "current_affairs": 2,
+          "entertainment": 3
+        },
+        "hb_counts": {
+          "H": 5,
+          "B": 3
+        },
+        "mix_penalty": 0.0,
+        "relaxed_mix": false,
+        "intersections": 7
+      }
+    },
+    {
+      "round": 2,
+      "puzzle_id": "train-2",
+      "news_date": "2026-12-23",
+      "playbook_version_used": 2,
+      "next_playbook_version": 3,
+      "target_mix": {
+        "hb_by_topic": {
+          "sports": {
+            "H": 1,
+            "B": 2
+          },
+          "entertainment": {
+            "H": 2,
+            "B": 1
+          },
+          "current_affairs": {
+            "H": 1,
+            "B": 1
+          }
+        },
+        "topic_counts": {
+          "sports": 3,
+          "entertainment": 3,
+          "current_affairs": 2
+        },
+        "hb_totals": {
+          "H": 4,
+          "B": 4
+        }
+      },
+      "actual_mix": {
+        "hb_by_topic": {
+          "sports": {
+            "H": 3,
+            "B": 0
+          },
+          "entertainment": {
+            "H": 2,
+            "B": 1
+          },
+          "current_affairs": {
+            "H": 0,
+            "B": 2
+          }
+        },
+        "topic_counts": {
+          "sports": 3,
+          "entertainment": 3,
+          "current_affairs": 2
+        },
+        "hb_totals": {
+          "H": 5,
+          "B": 3
+        }
+      },
+      "metrics": {
+        "score": 0.9333,
+        "total_distance": 1,
+        "in_band_count": 2,
+        "total_personas": 3,
+        "by_persona": {
+          "sports_fan": {
+            "words_solved": 4,
+            "gave_up": false,
+            "distance": 1,
+            "in_band": false,
+            "direction": "too_hard"
+          },
+          "entertainment_fan": {
+            "words_solved": 5,
+            "gave_up": false,
+            "distance": 0,
+            "in_band": true,
+            "direction": "on_target"
+          },
+          "current_affairs_fan": {
+            "words_solved": 5,
+            "gave_up": false,
+            "distance": 0,
+            "in_band": true,
+            "direction": "on_target"
+          }
+        },
+        "solve_rates_by_topic": {
+          "current_affairs": {
+            "solved": 4,
+            "attempts": 6,
+            "rate": 0.667
+          },
+          "entertainment": {
+            "solved": 7,
+            "attempts": 9,
+            "rate": 0.778
+          },
+          "sports": {
+            "solved": 3,
+            "attempts": 9,
+            "rate": 0.333
+          }
+        },
+        "solve_rates_by_hb": {
+          "B": {
+            "solved": 6,
+            "attempts": 9,
+            "rate": 0.667
+          },
+          "H": {
+            "solved": 8,
+            "attempts": 15,
+            "rate": 0.533
+          }
+        },
+        "solve_rates_by_topic_hb": {
+          "current_affairs:B": {
+            "solved": 4,
+            "attempts": 6,
+            "rate": 0.667
+          },
+          "entertainment:B": {
+            "solved": 2,
+            "attempts": 3,
+            "rate": 0.667
+          },
+          "entertainment:H": {
+            "solved": 5,
+            "attempts": 6,
+            "rate": 0.833
+          },
+          "sports:H": {
+            "solved": 3,
+            "attempts": 9,
+            "rate": 0.333
+          }
+        }
+      },
+      "rolled_back": false,
+      "rollback_note": "",
+      "diagnosis": "The sports_fan is struggling because the sports clues are too heavily weighted toward Headlines (H), which are harder to solve without full article access. Increasing the proportion of Background (B) clues for sports will allow the sports_fan to leverage their full article access to solve more items.",
+      "applied_changes": [
+        {
+          "field": "hb_by_topic",
+          "reason": "Shift sports clues toward background (B) to leverage the sports_fan's full article access and improve their solve rate.",
+          "hb_by_topic": {
+            "sports": {
+              "H": 1,
+              "B": 2
+            }
+          },
+          "signature": "f7e9503c51d2128eee926f398f5d73d4629d2dbefd3e7184f469b87276f2e299"
+        },
+        {
+          "field": "clue_directness",
+          "reason": "Shift to balanced directness to make clues slightly more accessible while maintaining the challenge.",
+          "clue_directness": "balanced",
+          "signature": "29db04cb2bad3a3faf458c292b047961faffbe45aece4b915739954cc49c359b"
+        },
+        {
+          "field": "add_lesson",
+          "text": "Balance headline-based clues with background-focused clues to ensure solvers with full article access can utilize their deeper knowledge to solve more complex items.",
+          "reason": "The current distribution relies too heavily on headlines, which limits the advantage of full article access for specific topic fans.",
+          "signature": "99697d81f415dc77c147c43383abb503a6f6007d44bacba16573e2abb3c38cf5"
+        }
+      ],
+      "rejected_changes": [],
+      "creator_stats": {
+        "attempts": 5,
+        "targeted_retries": 4,
+        "candidates_generated": 57,
+        "rejected_in_code": {
+          "invalid_answer_format": 2,
+          "answer_not_in_article": 17
+        },
+        "duplicate_answers_dropped": 5,
+        "quality_dropped": 5,
+        "same_story_dropped": 8,
+        "drop_reasons_by_hb": {
+          "H": {
+            "invalid_answer_format": 1,
+            "not_factual": 1,
+            "low_quality_score": 1
+          },
+          "B": {
+            "answer_not_in_article": 17,
+            "confusable_clue_word": 2,
+            "obscure_person": 2,
+            "invalid_answer_format": 1,
+            "same_story": 8,
+            "duplicate_answer": 5,
+            "not_enjoyable": 1,
+            "low_quality_score": 1
+          }
+        },
+        "dropped_candidates_sample": [
+          {
+            "answer": "TIMBERLAKE",
+            "topic": "entertainment",
+            "hb_label": "H",
+            "article_id": "A11",
+            "stage": "code_verify",
+            "reasons": [
+              "invalid_answer_format"
+            ]
+          },
+          {
+            "answer": "ANDRES",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A22",
+            "stage": "code_verify",
+            "reasons": [
+              "answer_not_in_article"
+            ]
+          },
+          {
+            "answer": "SANTOS",
+            "topic": "sports",
+            "hb_label": "H",
+            "article_id": "A05",
+            "stage": "quality_review",
+            "reasons": [
+              "not_factual",
+              "low_quality_score"
+            ],
+            "detail": "The clue claims the athlete broke the world record in 2026, which is not supported by the text."
+          },
+          {
+            "answer": "STERLING",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A09",
+            "stage": "quality_review",
+            "reasons": [
+              "confusable_clue_word"
+            ],
+            "detail": "The clue is accurate, but mentioning Sergio Agüero in the support text makes the clue slightly confusable for those familiar with the match."
+          },
+          {
+            "answer": "CHAMBERS",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A21",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_person"
+            ],
+            "detail": "The clue is accurate but relies on a person who is not a household name."
+          },
+          {
+            "answer": "AMBASSADOR",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A25",
+            "stage": "code_verify",
+            "reasons": [
+              "invalid_answer_format"
+            ]
+          },
+          {
+            "answer": "TENTS",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A22",
+            "stage": "dedupe",
+            "reasons": [
+              "same_story"
+            ]
+          },
+          {
+            "answer": "PELLET",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A22",
+            "stage": "code_verify",
+            "reasons": [
+              "answer_not_in_article"
+            ]
+          },
+          {
+            "answer": "MAGNETS",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A23",
+            "stage": "dedupe",
+            "reasons": [
+              "duplicate_answer"
+            ]
+          },
+          {
+            "answer": "BARIC",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A28",
+            "stage": "code_verify",
+            "reasons": [
+              "answer_not_in_article"
+            ]
+          },
+          {
+            "answer": "ACTOR",
+            "topic": "entertainment",
+            "hb_label": "B",
+            "article_id": "A26",
+            "stage": "code_verify",
+            "reasons": [
+              "answer_not_in_article"
+            ]
+          },
+          {
+            "answer": "STADIUM",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A27",
+            "stage": "code_verify",
+            "reasons": [
+              "answer_not_in_article"
+            ]
+          },
+          {
+            "answer": "TRAINER",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A27",
+            "stage": "code_verify",
+            "reasons": [
+              "answer_not_in_article"
+            ]
+          },
+          {
+            "answer": "REFEREE",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A27",
+            "stage": "code_verify",
+            "reasons": [
+              "answer_not_in_article"
+            ]
+          },
+          {
+            "answer": "DOGS",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A26",
+            "stage": "dedupe",
+            "reasons": [
+              "same_story"
+            ]
+          },
+          {
+            "answer": "PELLETS",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A22",
+            "stage": "dedupe",
+            "reasons": [
+              "duplicate_answer"
+            ]
+          },
+          {
+            "answer": "MAGNETS",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A23",
+            "stage": "dedupe",
+            "reasons": [
+              "duplicate_answer"
+            ]
+          },
+          {
+            "answer": "QUARTILE",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A24",
+            "stage": "dedupe",
+            "reasons": [
+              "duplicate_answer"
+            ]
+          },
+          {
+            "answer": "TRAINER",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A25",
+            "stage": "code_verify",
+            "reasons": [
+              "answer_not_in_article"
+            ]
+          },
+          {
+            "answer": "STADIUM",
+            "topic": "entertainment",
+            "hb_label": "B",
+            "article_id": "A26",
+            "stage": "code_verify",
+            "reasons": [
+              "answer_not_in_article"
+            ]
+          },
+          {
+            "answer": "ACTOR",
+            "topic": "entertainment",
+            "hb_label": "B",
+            "article_id": "A26",
+            "stage": "code_verify",
+            "reasons": [
+              "answer_not_in_article"
+            ]
+          },
+          {
+            "answer": "BARIC",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A28",
+            "stage": "code_verify",
+            "reasons": [
+              "answer_not_in_article"
+            ]
+          },
+          {
+            "answer": "COSMOS",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A29",
+            "stage": "code_verify",
+            "reasons": [
+              "answer_not_in_article"
+            ]
+          },
+          {
+            "answer": "TRAINER",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A29",
+            "stage": "code_verify",
+            "reasons": [
+              "answer_not_in_article"
+            ]
+          },
+          {
+            "answer": "CHAMBERS",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A21",
+            "stage": "quality_review",
+            "reasons": [
+              "not_enjoyable",
+              "obscure_person",
+              "low_quality_score"
+            ],
+            "detail": "The clue is essentially a summary of the article and relies on a person who is not a household name."
+          },
+          {
+            "answer": "SCARF",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A26",
+            "stage": "quality_review",
+            "reasons": [
+              "confusable_clue_word"
+            ],
+            "detail": "The clue is clear, but the mention of other items like 'hat' and 'trousers' creates potential confusion for the solver."
+          },
+          {
+            "answer": "PETITION",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A21",
+            "stage": "dedupe",
+            "reasons": [
+              "duplicate_answer"
+            ]
+          },
+          {
+            "answer": "TRAINER",
+            "topic": "entertainment",
+            "hb_label": "B",
+            "article_id": "A25",
+            "stage": "code_verify",
+            "reasons": [
+              "answer_not_in_article"
+            ]
+          },
+          {
+            "answer": "STADIUM",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A22",
+            "stage": "code_verify",
+            "reasons": [
+              "answer_not_in_article"
+            ]
+          },
+          {
+            "answer": "STERLING",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A25",
+            "stage": "code_verify",
+            "reasons": [
+              "answer_not_in_article"
+            ]
+          },
+          {
+            "answer": "REFEREE",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A21",
+            "stage": "code_verify",
+            "reasons": [
+              "answer_not_in_article"
+            ]
+          },
+          {
+            "answer": "DOGS",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A26",
+            "stage": "dedupe",
+            "reasons": [
+              "same_story"
+            ]
+          }
+        ],
+        "surviving_pool_size": 20,
+        "surviving_hb_by_topic": {
+          "sports": {
+            "H": 6,
+            "B": 2
+          },
+          "entertainment": {
+            "H": 2,
+            "B": 3
+          },
+          "current_affairs": {
+            "H": 0,
+            "B": 7
+          }
+        },
+        "target_mix": {
+          "hb_by_topic": {
+            "sports": {
+              "H": 1,
+              "B": 2
+            },
+            "entertainment": {
+              "H": 2,
+              "B": 1
+            },
+            "current_affairs": {
+              "H": 1,
+              "B": 1
+            }
+          },
+          "topic_counts": {
+            "sports": 3,
+            "entertainment": 3,
+            "current_affairs": 2
+          },
+          "hb_totals": {
+            "H": 4,
+            "B": 4
+          }
+        },
+        "actual_mix": {
+          "hb_by_topic": {
+            "sports": {
+              "H": 3,
+              "B": 0
+            },
+            "entertainment": {
+              "H": 2,
+              "B": 1
+            },
+            "current_affairs": {
+              "H": 0,
+              "B": 2
+            }
+          },
+          "topic_counts": {
+            "sports": 3,
+            "entertainment": 3,
+            "current_affairs": 2
+          },
+          "hb_totals": {
+            "H": 5,
+            "B": 3
+          }
+        },
+        "topic_counts": {
+          "current_affairs": 2,
+          "sports": 3,
+          "entertainment": 3
+        },
+        "hb_counts": {
+          "H": 5,
+          "B": 3
+        },
+        "mix_penalty": 24.0,
+        "relaxed_mix": true,
+        "intersections": 7
+      }
+    },
+    {
+      "round": 3,
+      "puzzle_id": "train-3",
+      "news_date": "2026-12-24",
+      "playbook_version_used": 3,
+      "next_playbook_version": 4,
+      "target_mix": {
+        "hb_by_topic": {
+          "sports": {
+            "H": 1,
+            "B": 2
+          },
+          "entertainment": {
+            "H": 2,
+            "B": 1
+          },
+          "current_affairs": {
+            "H": 1,
+            "B": 1
+          }
+        },
+        "topic_counts": {
+          "sports": 3,
+          "entertainment": 3,
+          "current_affairs": 2
+        },
+        "hb_totals": {
+          "H": 4,
+          "B": 4
+        }
+      },
+      "actual_mix": {
+        "hb_by_topic": {
+          "sports": {
+            "H": 3,
+            "B": 0
+          },
+          "entertainment": {
+            "H": 2,
+            "B": 1
+          },
+          "current_affairs": {
+            "H": 1,
+            "B": 1
+          }
+        },
+        "topic_counts": {
+          "sports": 3,
+          "entertainment": 3,
+          "current_affairs": 2
+        },
+        "hb_totals": {
+          "H": 6,
+          "B": 2
+        }
+      },
+      "metrics": {
+        "score": 0.7333,
+        "total_distance": 4,
+        "in_band_count": 0,
+        "total_personas": 3,
+        "by_persona": {
+          "sports_fan": {
+            "words_solved": 7,
+            "gave_up": false,
+            "distance": 1,
+            "in_band": false,
+            "direction": "too_easy"
+          },
+          "entertainment_fan": {
+            "words_solved": 8,
+            "gave_up": false,
+            "distance": 2,
+            "in_band": false,
+            "direction": "too_easy"
+          },
+          "current_affairs_fan": {
+            "words_solved": 7,
+            "gave_up": false,
+            "distance": 1,
+            "in_band": false,
+            "direction": "too_easy"
+          }
+        },
+        "solve_rates_by_topic": {
+          "current_affairs": {
+            "solved": 6,
+            "attempts": 6,
+            "rate": 1.0
+          },
+          "entertainment": {
+            "solved": 7,
+            "attempts": 9,
+            "rate": 0.778
+          },
+          "sports": {
+            "solved": 9,
+            "attempts": 9,
+            "rate": 1.0
+          }
+        },
+        "solve_rates_by_hb": {
+          "B": {
+            "solved": 4,
+            "attempts": 6,
+            "rate": 0.667
+          },
+          "H": {
+            "solved": 18,
+            "attempts": 18,
+            "rate": 1.0
+          }
+        },
+        "solve_rates_by_topic_hb": {
+          "current_affairs:B": {
+            "solved": 3,
+            "attempts": 3,
+            "rate": 1.0
+          },
+          "current_affairs:H": {
+            "solved": 3,
+            "attempts": 3,
+            "rate": 1.0
+          },
+          "entertainment:B": {
+            "solved": 1,
+            "attempts": 3,
+            "rate": 0.333
+          },
+          "entertainment:H": {
+            "solved": 6,
+            "attempts": 6,
+            "rate": 1.0
+          },
+          "sports:H": {
+            "solved": 9,
+            "attempts": 9,
+            "rate": 1.0
+          }
+        }
+      },
+      "rolled_back": true,
+      "rollback_note": "Score dropped from best 0.9333 to 0.7333 (margin 0.0800); reverted to best playbook v2 before proposing a different change.",
+      "diagnosis": "The puzzle was too easy across all personas, with too many headline-based (H) clues which are easier to solve. To increase difficulty, I need to shift the balance toward background-based (B) clues and increase the clue directness to 'balanced' to make the clues slightly more challenging.",
+      "applied_changes": [
+        {
+          "field": "add_lesson",
+          "text": "Incorporate more specific, non-obvious background details that require synthesis of multiple facts rather than simple recall of a single headline.",
+          "reason": "The current clues are too easily solved by headline recall; requiring synthesis of background information will increase the cognitive load and reduce the solve rate.",
+          "signature": "f0ea2b81348b173172535799bf9661274be2125966cb65c77ff5ceeca64cfab4"
+        }
+      ],
+      "rejected_changes": [
+        {
+          "field": "changes",
+          "reason": "All proposed changes were invalid/rejected: [{'field': 'hb_by_topic', 'reason': 'Change matches a previously rolled-back attempt.'}, {'field': 'clue_directness', 'reason': 'Change matches a previously rolled-back attempt.'}]"
+        }
+      ],
+      "creator_stats": {
+        "attempts": 5,
+        "targeted_retries": 4,
+        "candidates_generated": 67,
+        "rejected_in_code": {
+          "answer_not_in_article": 3,
+          "sentence_not_in_article": 1
+        },
+        "duplicate_answers_dropped": 4,
+        "quality_dropped": 44,
+        "same_story_dropped": 1,
+        "drop_reasons_by_hb": {
+          "H": {
+            "obscure_person": 1,
+            "duplicate_answer": 4
+          },
+          "B": {
+            "answer_not_in_article": 3,
+            "not_enjoyable": 21,
+            "obscure_person": 29,
+            "low_quality_score": 12,
+            "obscure_name": 4,
+            "ambiguous": 9,
+            "confusable_clue_word": 2,
+            "not_factual": 3,
+            "vague_clue": 6,
+            "sentence_not_in_article": 1,
+            "same_story": 1
+          }
+        },
+        "dropped_candidates_sample": [
+          {
+            "answer": "DOUMBE",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A10",
+            "stage": "code_verify",
+            "reasons": [
+              "answer_not_in_article"
+            ]
+          },
+          {
+            "answer": "MESZAROS",
+            "topic": "entertainment",
+            "hb_label": "B",
+            "article_id": "A13",
+            "stage": "code_verify",
+            "reasons": [
+              "answer_not_in_article"
+            ]
+          },
+          {
+            "answer": "DOGGETT",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A01",
+            "stage": "quality_review",
+            "reasons": [
+              "not_enjoyable",
+              "obscure_person"
+            ],
+            "detail": "The clue is descriptive but relies on a relatively minor athlete."
+          },
+          {
+            "answer": "BOLAND",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A01",
+            "stage": "quality_review",
+            "reasons": [
+              "not_enjoyable"
+            ],
+            "detail": "The clue is accurate but feels like a summary of a sentence rather than a traditional crossword clue."
+          },
+          {
+            "answer": "MITCHELL",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A02",
+            "stage": "quality_review",
+            "reasons": [
+              "not_enjoyable",
+              "obscure_person"
+            ],
+            "detail": "The clue is specific but the player is not a household name."
+          },
+          {
+            "answer": "PATEL",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A04",
+            "stage": "quality_review",
+            "reasons": [
+              "not_enjoyable",
+              "obscure_person"
+            ],
+            "detail": "The clue is accurate but refers to a niche administrative role."
+          },
+          {
+            "answer": "BHUTIA",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A04",
+            "stage": "quality_review",
+            "reasons": [
+              "not_enjoyable",
+              "obscure_person"
+            ],
+            "detail": "The clue is accurate but relies on knowledge of a specific former player."
+          },
+          {
+            "answer": "TRIBE",
+            "topic": "sports",
+            "hb_label": "H",
+            "article_id": "A05",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_person"
+            ],
+            "detail": "A clear and timely clue, though the person is not widely known."
+          },
+          {
+            "answer": "BARRY",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A06",
+            "stage": "quality_review",
+            "reasons": [
+              "not_enjoyable",
+              "obscure_person"
+            ],
+            "detail": "The clue is descriptive but relies on a very specific, minor incident involving a less famous player."
+          },
+          {
+            "answer": "ARBELOA",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A06",
+            "stage": "quality_review",
+            "reasons": [
+              "not_enjoyable"
+            ],
+            "detail": "The clue is accurate but the manager is not the primary focus of the headline."
+          },
+          {
+            "answer": "MINDY",
+            "topic": "entertainment",
+            "hb_label": "B",
+            "article_id": "A11",
+            "stage": "quality_review",
+            "reasons": [
+              "not_enjoyable"
+            ],
+            "detail": "A fun and descriptive clue, though it requires specific knowledge of the show's scenes."
+          },
+          {
+            "answer": "DIGGER",
+            "topic": "entertainment",
+            "hb_label": "B",
+            "article_id": "A12",
+            "stage": "quality_review",
+            "reasons": [
+              "not_enjoyable",
+              "low_quality_score"
+            ],
+            "detail": "The film title is obscure and the clue feels like a forced trivia question."
+          },
+          {
+            "answer": "OXFAM",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A25",
+            "stage": "quality_review",
+            "reasons": [
+              "not_enjoyable"
+            ],
+            "detail": "A clear clue, though the topic is quite specific to political news."
+          },
+          {
+            "answer": "JARROLDS",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A27",
+            "stage": "quality_review",
+            "reasons": [
+              "not_enjoyable",
+              "obscure_name"
+            ],
+            "detail": "The answer is a local business that may be obscure to those outside the region."
+          },
+          {
+            "answer": "GLASGOW",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A28",
+            "stage": "quality_review",
+            "reasons": [
+              "not_enjoyable"
+            ],
+            "detail": "A clear and factual clue about a major event."
+          },
+          {
+            "answer": "SORATA",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A23",
+            "stage": "quality_review",
+            "reasons": [
+              "not_enjoyable",
+              "obscure_name"
+            ],
+            "detail": "The answer is a very obscure town name."
+          },
+          {
+            "answer": "ALTRIA",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A24",
+            "stage": "quality_review",
+            "reasons": [
+              "not_enjoyable"
+            ],
+            "detail": "A clear and accurate business-related clue."
+          },
+          {
+            "answer": "SYDNEY",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A30",
+            "stage": "quality_review",
+            "reasons": [
+              "not_enjoyable"
+            ],
+            "detail": "A clear and factual clue about a major city."
+          },
+          {
+            "answer": "CLAYTON",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A01",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_person"
+            ],
+            "detail": "The clue is specific and accurate, though the person is relatively obscure to non-cricket fans."
+          },
+          {
+            "answer": "DOGGETT",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A01",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_person"
+            ],
+            "detail": "The clue provides a clear description of the player's recent activity and status."
+          },
+          {
+            "answer": "WALLACE",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A02",
+            "stage": "quality_review",
+            "reasons": [
+              "ambiguous",
+              "not_enjoyable",
+              "obscure_person",
+              "confusable_clue_word",
+              "low_quality_score"
+            ],
+            "detail": "The clue mentions two players who suffered the same injury, making the answer ambiguous."
+          },
+          {
+            "answer": "GARRY",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A03",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_person"
+            ],
+            "detail": "The clue is well-constructed and accurately identifies the assistant coach."
+          },
+          {
+            "answer": "BHUTIA",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A04",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_person"
+            ],
+            "detail": "The clue provides sufficient biographical detail to identify the former player."
+          },
+          {
+            "answer": "MCKINNEY",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A05",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_person"
+            ],
+            "detail": "The clue is precise and accurately reflects the supporting information."
+          },
+          {
+            "answer": "JACKSON",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A06",
+            "stage": "quality_review",
+            "reasons": [
+              "not_factual",
+              "low_quality_score"
+            ],
+            "detail": "The clue is factually incorrect as the support text does not state he plays for Aston Villa."
+          },
+          {
+            "answer": "ARBELOA",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A06",
+            "stage": "quality_review",
+            "reasons": [
+              "not_factual",
+              "low_quality_score"
+            ],
+            "detail": "The clue is factually incorrect as the support text does not identify Arbeloa as the Fulham manager."
+          },
+          {
+            "answer": "COOPER",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A25",
+            "stage": "quality_review",
+            "reasons": [
+              "not_factual",
+              "obscure_person",
+              "low_quality_score"
+            ],
+            "detail": "The clue is factually incorrect as the support text identifies the person as Cooper-Lesadd, not Cooper."
+          },
+          {
+            "answer": "HAYWARD",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A25",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_person"
+            ],
+            "detail": "The clue is accurate and provides a clear identifier for the journalist."
+          },
+          {
+            "answer": "CUSTARD",
+            "topic": "current_affairs",
+            "hb_label": "H",
+            "article_id": "A22",
+            "stage": "dedupe",
+            "reasons": [
+              "duplicate_answer"
+            ]
+          },
+          {
+            "answer": "DOGGETT",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A01",
+            "stage": "quality_review",
+            "reasons": [
+              "ambiguous",
+              "not_enjoyable",
+              "vague_clue",
+              "obscure_person",
+              "low_quality_score"
+            ],
+            "detail": "The clue describes a generic action that could apply to many fast bowlers, making it impossible to identify the specific player without external knowledge."
+          },
+          {
+            "answer": "BOLAND",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A01",
+            "stage": "quality_review",
+            "reasons": [
+              "ambiguous",
+              "not_enjoyable",
+              "vague_clue",
+              "obscure_person",
+              "low_quality_score"
+            ],
+            "detail": "The clue is too generic and does not provide enough specific information to distinguish the player from other cricketers."
+          },
+          {
+            "answer": "CARUSO",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A02",
+            "stage": "quality_review",
+            "reasons": [
+              "ambiguous",
+              "not_enjoyable",
+              "vague_clue",
+              "obscure_person",
+              "low_quality_score"
+            ],
+            "detail": "The clue is extremely vague and could apply to almost any professional athlete who has suffered an injury."
+          },
+          {
+            "answer": "HADLAND",
+            "topic": "entertainment",
+            "hb_label": "B",
+            "article_id": "A14",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_person"
+            ],
+            "detail": "The clue provides a very specific and memorable visual detail that makes the answer uniquely identifiable."
+          },
+          {
+            "answer": "SORATA",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A23",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_name"
+            ],
+            "detail": "The clue is well-constructed and provides clear geographical context to identify the specific town."
+          },
+          {
+            "answer": "THUNDER",
+            "topic": "sports",
+            "hb_label": "H",
+            "article_id": "A02",
+            "stage": "dedupe",
+            "reasons": [
+              "duplicate_answer"
+            ]
+          },
+          {
+            "answer": "MINDY",
+            "topic": "entertainment",
+            "hb_label": "B",
+            "article_id": "A11",
+            "stage": "code_verify",
+            "reasons": [
+              "sentence_not_in_article"
+            ]
+          },
+          {
+            "answer": "CUSTARD",
+            "topic": "current_affairs",
+            "hb_label": "H",
+            "article_id": "A22",
+            "stage": "dedupe",
+            "reasons": [
+              "duplicate_answer"
+            ]
+          },
+          {
+            "answer": "BRIGHTON",
+            "topic": "sports",
+            "hb_label": "H",
+            "article_id": "A07",
+            "stage": "dedupe",
+            "reasons": [
+              "duplicate_answer"
+            ]
+          },
+          {
+            "answer": "BOLAND",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A01",
+            "stage": "quality_review",
+            "reasons": [
+              "ambiguous",
+              "not_enjoyable",
+              "vague_clue",
+              "obscure_person",
+              "low_quality_score"
+            ],
+            "detail": "The clue is too generic and describes a common training activity that could apply to many fast bowlers."
+          },
+          {
+            "answer": "DOGGETT",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A01",
+            "stage": "quality_review",
+            "reasons": [
+              "ambiguous",
+              "not_enjoyable",
+              "vague_clue",
+              "obscure_person",
+              "low_quality_score"
+            ],
+            "detail": "The clue relies on a very specific detail about a training session that is not widely known, making it difficult to solve."
+          },
+          {
+            "answer": "HADLAND",
+            "topic": "entertainment",
+            "hb_label": "B",
+            "article_id": "A14",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_person"
+            ],
+            "detail": "The clue provides a specific and unique identifier regarding the sitcom connection and the specific activity."
+          },
+          {
+            "answer": "SORATA",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A23",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_name"
+            ],
+            "detail": "The clue is clear and factual, though the answer is a relatively obscure geographical location."
+          },
+          {
+            "answer": "MESZAROS",
+            "topic": "entertainment",
+            "hb_label": "B",
+            "article_id": "A13",
+            "stage": "code_verify",
+            "reasons": [
+              "answer_not_in_article"
+            ]
+          },
+          {
+            "answer": "DOGGETT",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A01",
+            "stage": "quality_review",
+            "reasons": [
+              "ambiguous",
+              "obscure_person"
+            ],
+            "detail": "The clue is descriptive but refers to a relatively obscure athlete, making it difficult to solve without specific knowledge."
+          },
+          {
+            "answer": "BOLAND",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A01",
+            "stage": "quality_review",
+            "reasons": [
+              "ambiguous",
+              "vague_clue",
+              "obscure_person",
+              "low_quality_score"
+            ],
+            "detail": "The clue is too generic as many athletes spend time in the gym, making it impossible to pinpoint the specific player."
+          },
+          {
+            "answer": "WALLACE",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A02",
+            "stage": "quality_review",
+            "reasons": [
+              "ambiguous",
+              "obscure_person",
+              "confusable_clue_word",
+              "low_quality_score"
+            ],
+            "detail": "The clue mentions two players who suffered injuries, making it ambiguous which one is the intended answer."
+          },
+          {
+            "answer": "GARRY",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A03",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_person"
+            ],
+            "detail": "The clue is specific and accurately points to the assistant coach mentioned in the text."
+          },
+          {
+            "answer": "PATEL",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A04",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_person"
+            ],
+            "detail": "The clue provides a clear and verifiable fact about the person's role."
+          },
+          {
+            "answer": "BHUTIA",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A04",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_person"
+            ],
+            "detail": "The clue is well-defined and directly linked to the supporting text."
+          },
+          {
+            "answer": "ARBELOA",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A06",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_person"
+            ],
+            "detail": "The clue is specific and provides a unique identifier for the manager."
+          },
+          {
+            "answer": "BARRY",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A06",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_person"
+            ],
+            "detail": "The clue is specific and accurately describes the situation involving the player."
+          },
+          {
+            "answer": "HADLAND",
+            "topic": "entertainment",
+            "hb_label": "B",
+            "article_id": "A14",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_person"
+            ],
+            "detail": "The clue is descriptive and clearly identifies the person mentioned in the text."
+          }
+        ],
+        "surviving_pool_size": 14,
+        "surviving_hb_by_topic": {
+          "sports": {
+            "H": 5,
+            "B": 0
+          },
+          "entertainment": {
+            "H": 4,
+            "B": 1
+          },
+          "current_affairs": {
+            "H": 3,
+            "B": 1
+          }
+        },
+        "target_mix": {
+          "hb_by_topic": {
+            "sports": {
+              "H": 1,
+              "B": 2
+            },
+            "entertainment": {
+              "H": 2,
+              "B": 1
+            },
+            "current_affairs": {
+              "H": 1,
+              "B": 1
+            }
+          },
+          "topic_counts": {
+            "sports": 3,
+            "entertainment": 3,
+            "current_affairs": 2
+          },
+          "hb_totals": {
+            "H": 4,
+            "B": 4
+          }
+        },
+        "actual_mix": {
+          "hb_by_topic": {
+            "sports": {
+              "H": 3,
+              "B": 0
+            },
+            "entertainment": {
+              "H": 2,
+              "B": 1
+            },
+            "current_affairs": {
+              "H": 1,
+              "B": 1
+            }
+          },
+          "topic_counts": {
+            "sports": 3,
+            "entertainment": 3,
+            "current_affairs": 2
+          },
+          "hb_totals": {
+            "H": 6,
+            "B": 2
+          }
+        },
+        "topic_counts": {
+          "sports": 3,
+          "current_affairs": 2,
+          "entertainment": 3
+        },
+        "hb_counts": {
+          "H": 6,
+          "B": 2
+        },
+        "mix_penalty": 16.0,
+        "relaxed_mix": true,
+        "intersections": 7
+      }
+    },
+    {
+      "round": 4,
+      "puzzle_id": "train-4",
+      "news_date": "2026-12-25",
+      "playbook_version_used": 4,
+      "next_playbook_version": 5,
+      "target_mix": {
+        "hb_by_topic": {
+          "sports": {
+            "H": 1,
+            "B": 2
+          },
+          "entertainment": {
+            "H": 2,
+            "B": 1
+          },
+          "current_affairs": {
+            "H": 1,
+            "B": 1
+          }
+        },
+        "topic_counts": {
+          "sports": 3,
+          "entertainment": 3,
+          "current_affairs": 2
+        },
+        "hb_totals": {
+          "H": 4,
+          "B": 4
+        }
+      },
+      "actual_mix": {
+        "hb_by_topic": {
+          "sports": {
+            "H": 1,
+            "B": 1
+          },
+          "entertainment": {
+            "H": 1,
+            "B": 3
+          },
+          "current_affairs": {
+            "H": 0,
+            "B": 2
+          }
+        },
+        "topic_counts": {
+          "sports": 2,
+          "entertainment": 4,
+          "current_affairs": 2
+        },
+        "hb_totals": {
+          "H": 2,
+          "B": 6
+        }
+      },
+      "metrics": {
+        "score": 0.9333,
+        "total_distance": 1,
+        "in_band_count": 2,
+        "total_personas": 3,
+        "by_persona": {
+          "sports_fan": {
+            "words_solved": 4,
+            "gave_up": false,
+            "distance": 1,
+            "in_band": false,
+            "direction": "too_hard"
+          },
+          "entertainment_fan": {
+            "words_solved": 5,
+            "gave_up": false,
+            "distance": 0,
+            "in_band": true,
+            "direction": "on_target"
+          },
+          "current_affairs_fan": {
+            "words_solved": 5,
+            "gave_up": false,
+            "distance": 0,
+            "in_band": true,
+            "direction": "on_target"
+          }
+        },
+        "solve_rates_by_topic": {
+          "current_affairs": {
+            "solved": 3,
+            "attempts": 6,
+            "rate": 0.5
+          },
+          "entertainment": {
+            "solved": 6,
+            "attempts": 12,
+            "rate": 0.5
+          },
+          "sports": {
+            "solved": 5,
+            "attempts": 6,
+            "rate": 0.833
+          }
+        },
+        "solve_rates_by_hb": {
+          "B": {
+            "solved": 8,
+            "attempts": 18,
+            "rate": 0.444
+          },
+          "H": {
+            "solved": 6,
+            "attempts": 6,
+            "rate": 1.0
+          }
+        },
+        "solve_rates_by_topic_hb": {
+          "current_affairs:B": {
+            "solved": 3,
+            "attempts": 6,
+            "rate": 0.5
+          },
+          "entertainment:B": {
+            "solved": 3,
+            "attempts": 9,
+            "rate": 0.333
+          },
+          "entertainment:H": {
+            "solved": 3,
+            "attempts": 3,
+            "rate": 1.0
+          },
+          "sports:B": {
+            "solved": 2,
+            "attempts": 3,
+            "rate": 0.667
+          },
+          "sports:H": {
+            "solved": 3,
+            "attempts": 3,
+            "rate": 1.0
+          }
+        }
+      },
+      "rolled_back": false,
+      "rollback_note": "",
+      "diagnosis": "The sports_fan is struggling (4/8) because the current mix is too heavy on background clues (B) and lacks enough headline-based (H) clues to anchor their knowledge. Increasing the headline-based ratio for sports while maintaining the current balance for others will help stabilize the solve rates.",
+      "applied_changes": [
+        {
+          "field": "hb_by_topic",
+          "reason": "Increasing the headline-based (H) ratio for sports to help the sports_fan reach the target solve range of 5-6.",
+          "hb_by_topic": {
+            "sports": {
+              "H": 2,
+              "B": 1
+            }
+          },
+          "signature": "18562e0369223d0832919e534970eb272c2ccc75658db8690a13ee46aa132aee"
+        },
+        {
+          "field": "add_lesson",
+          "text": "Ensure that background-focused clues provide at least one clear, objective anchor point that links directly to the subject's primary field of activity.",
+          "reason": "Solvers are missing background clues because they lack sufficient context to bridge the gap between the specific detail and the answer; an anchor point provides the necessary mental hook.",
+          "signature": "05cdbfd3235dd9c7a9fcd0877a9802bee9b6752730d9ee5a4ef1189d3b0cd80f"
+        }
+      ],
+      "rejected_changes": [
+        {
+          "field": "clue_directness",
+          "reason": "Change matches a previously rolled-back attempt."
+        }
+      ],
+      "creator_stats": {
+        "attempts": 5,
+        "targeted_retries": 4,
+        "candidates_generated": 64,
+        "rejected_in_code": {
+          "invalid_answer_format": 5,
+          "sentence_not_in_article": 7
+        },
+        "duplicate_answers_dropped": 8,
+        "quality_dropped": 16,
+        "same_story_dropped": 11,
+        "drop_reasons_by_hb": {
+          "H": {
+            "invalid_answer_format": 2,
+            "obscure_person": 2,
+            "duplicate_answer": 2
+          },
+          "B": {
+            "invalid_answer_format": 3,
+            "obscure_person": 11,
+            "low_quality_score": 3,
+            "same_story": 11,
+            "sentence_not_in_article": 7,
+            "duplicate_answer": 6,
+            "obscure_name": 2,
+            "not_factual": 1,
+            "ambiguous": 2,
+            "not_enjoyable": 2,
+            "vague_clue": 2,
+            "confusable_clue_word": 2
+          }
+        },
+        "dropped_candidates_sample": [
+          {
+            "answer": "SZOBOSZLAI",
+            "topic": "sports",
+            "hb_label": "H",
+            "article_id": "A03",
+            "stage": "code_verify",
+            "reasons": [
+              "invalid_answer_format"
+            ]
+          },
+          {
+            "answer": "KINGOFTHEFRONTIER",
+            "topic": "sports",
+            "hb_label": "H",
+            "article_id": "A07",
+            "stage": "code_verify",
+            "reasons": [
+              "invalid_answer_format"
+            ]
+          },
+          {
+            "answer": "MCLAUGHLIN",
+            "topic": "entertainment",
+            "hb_label": "B",
+            "article_id": "A20",
+            "stage": "code_verify",
+            "reasons": [
+              "invalid_answer_format"
+            ]
+          },
+          {
+            "answer": "ZUCKERBERG",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A21",
+            "stage": "code_verify",
+            "reasons": [
+              "invalid_answer_format"
+            ]
+          },
+          {
+            "answer": "PASCHKE",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A04",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_person"
+            ],
+            "detail": "The clue is descriptive but refers to a person who is not a household name."
+          },
+          {
+            "answer": "BARTRAM",
+            "topic": "sports",
+            "hb_label": "H",
+            "article_id": "A05",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_person"
+            ],
+            "detail": "A well-known historical sports anecdote that makes for a solid crossword clue."
+          },
+          {
+            "answer": "SANDERSON",
+            "topic": "sports",
+            "hb_label": "H",
+            "article_id": "A10",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_person"
+            ],
+            "detail": "Specific and well-defined within the context of the article."
+          },
+          {
+            "answer": "ROXANNE",
+            "topic": "entertainment",
+            "hb_label": "B",
+            "article_id": "A16",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_person"
+            ],
+            "detail": "The person is quite obscure for a general audience."
+          },
+          {
+            "answer": "HALES",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A23",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_person"
+            ],
+            "detail": "The person is not widely known outside of the specific charity context."
+          },
+          {
+            "answer": "PALMER",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A25",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_person"
+            ],
+            "detail": "The person is a professional expert rather than a public figure."
+          },
+          {
+            "answer": "CODLING",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A28",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_person"
+            ],
+            "detail": "The person is a niche financial analyst."
+          },
+          {
+            "answer": "KARANJIT",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A30",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_person",
+              "low_quality_score"
+            ],
+            "detail": "The person is a private individual mentioned in a news story, making it a poor crossword answer."
+          },
+          {
+            "answer": "JOLIE",
+            "topic": "entertainment",
+            "hb_label": "B",
+            "article_id": "A11",
+            "stage": "dedupe",
+            "reasons": [
+              "same_story"
+            ]
+          },
+          {
+            "answer": "RUTTE",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A26",
+            "stage": "code_verify",
+            "reasons": [
+              "sentence_not_in_article"
+            ]
+          },
+          {
+            "answer": "NIGHY",
+            "topic": "entertainment",
+            "hb_label": "B",
+            "article_id": "A12",
+            "stage": "dedupe",
+            "reasons": [
+              "duplicate_answer"
+            ]
+          },
+          {
+            "answer": "AGUTTER",
+            "topic": "entertainment",
+            "hb_label": "B",
+            "article_id": "A14",
+            "stage": "dedupe",
+            "reasons": [
+              "duplicate_answer"
+            ]
+          },
+          {
+            "answer": "BALDING",
+            "topic": "entertainment",
+            "hb_label": "H",
+            "article_id": "A13",
+            "stage": "dedupe",
+            "reasons": [
+              "duplicate_answer"
+            ]
+          },
+          {
+            "answer": "BLOQUEEN",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A22",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_name"
+            ],
+            "detail": "The clue is descriptive and accurately identifies the specific carnival group mentioned in the text."
+          },
+          {
+            "answer": "CODLING",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A28",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_person"
+            ],
+            "detail": "The clue is accurate but relies on a specific analyst who is not a household name, making it somewhat obscure."
+          },
+          {
+            "answer": "MOG",
+            "topic": "entertainment",
+            "hb_label": "B",
+            "article_id": "A15",
+            "stage": "dedupe",
+            "reasons": [
+              "duplicate_answer"
+            ]
+          },
+          {
+            "answer": "BALDING",
+            "topic": "entertainment",
+            "hb_label": "H",
+            "article_id": "A13",
+            "stage": "dedupe",
+            "reasons": [
+              "duplicate_answer"
+            ]
+          },
+          {
+            "answer": "RUTTE",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A26",
+            "stage": "code_verify",
+            "reasons": [
+              "sentence_not_in_article"
+            ]
+          },
+          {
+            "answer": "AGUTTER",
+            "topic": "entertainment",
+            "hb_label": "B",
+            "article_id": "A14",
+            "stage": "dedupe",
+            "reasons": [
+              "duplicate_answer"
+            ]
+          },
+          {
+            "answer": "PALMER",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A25",
+            "stage": "code_verify",
+            "reasons": [
+              "sentence_not_in_article"
+            ]
+          },
+          {
+            "answer": "MOG",
+            "topic": "entertainment",
+            "hb_label": "B",
+            "article_id": "A15",
+            "stage": "dedupe",
+            "reasons": [
+              "duplicate_answer"
+            ]
+          },
+          {
+            "answer": "RUTTE",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A26",
+            "stage": "code_verify",
+            "reasons": [
+              "sentence_not_in_article"
+            ]
+          },
+          {
+            "answer": "BRIGHTBILL",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A15",
+            "stage": "code_verify",
+            "reasons": [
+              "invalid_answer_format"
+            ]
+          },
+          {
+            "answer": "ROZ",
+            "topic": "entertainment",
+            "hb_label": "B",
+            "article_id": "A15",
+            "stage": "quality_review",
+            "reasons": [
+              "not_factual",
+              "ambiguous",
+              "not_enjoyable",
+              "vague_clue",
+              "low_quality_score"
+            ],
+            "detail": "The clue incorrectly identifies the character as a service unit that imprints on a goose, when the text says it is a robot on an island of animals."
+          },
+          {
+            "answer": "AMANDA",
+            "topic": "entertainment",
+            "hb_label": "B",
+            "article_id": "A15",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_person",
+              "confusable_clue_word"
+            ],
+            "detail": "The clue is accurate but relies on a minor character name that might be difficult for a general reader to recall."
+          },
+          {
+            "answer": "SYBIL",
+            "topic": "entertainment",
+            "hb_label": "B",
+            "article_id": "A14",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_person",
+              "confusable_clue_word"
+            ],
+            "detail": "The clue is well-written but refers to a minor character in a specific television episode."
+          },
+          {
+            "answer": "NALA",
+            "topic": "entertainment",
+            "hb_label": "B",
+            "article_id": "A15",
+            "stage": "dedupe",
+            "reasons": [
+              "same_story"
+            ]
+          },
+          {
+            "answer": "MOG",
+            "topic": "entertainment",
+            "hb_label": "B",
+            "article_id": "A15",
+            "stage": "dedupe",
+            "reasons": [
+              "duplicate_answer"
+            ]
+          },
+          {
+            "answer": "RENSHAW",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A11",
+            "stage": "code_verify",
+            "reasons": [
+              "sentence_not_in_article"
+            ]
+          },
+          {
+            "answer": "PALHINHA",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A11",
+            "stage": "code_verify",
+            "reasons": [
+              "sentence_not_in_article"
+            ]
+          },
+          {
+            "answer": "SALIBA",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A11",
+            "stage": "code_verify",
+            "reasons": [
+              "sentence_not_in_article"
+            ]
+          },
+          {
+            "answer": "BLOQUEEN",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A22",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_name"
+            ],
+            "detail": "The clue is descriptive and accurately identifies the unique subject matter."
+          },
+          {
+            "answer": "STUBB",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A26",
+            "stage": "quality_review",
+            "reasons": [
+              "obscure_person"
+            ],
+            "detail": "The clue is well-written but relies on knowledge of a specific foreign political leader."
+          },
+          {
+            "answer": "BRYDON",
+            "topic": "entertainment",
+            "hb_label": "B",
+            "article_id": "A15",
+            "stage": "quality_review",
+            "reasons": [
+              "ambiguous",
+              "not_enjoyable",
+              "vague_clue",
+              "obscure_person",
+              "low_quality_score"
+            ],
+            "detail": "The clue is too vague as many comedians provide voices for animated adaptations."
+          }
+        ],
+        "surviving_pool_size": 17,
+        "surviving_hb_by_topic": {
+          "sports": {
+            "H": 1,
+            "B": 3
+          },
+          "entertainment": {
+            "H": 1,
+            "B": 7
+          },
+          "current_affairs": {
+            "H": 0,
+            "B": 5
+          }
+        },
+        "target_mix": {
+          "hb_by_topic": {
+            "sports": {
+              "H": 1,
+              "B": 2
+            },
+            "entertainment": {
+              "H": 2,
+              "B": 1
+            },
+            "current_affairs": {
+              "H": 1,
+              "B": 1
+            }
+          },
+          "topic_counts": {
+            "sports": 3,
+            "entertainment": 3,
+            "current_affairs": 2
+          },
+          "hb_totals": {
+            "H": 4,
+            "B": 4
+          }
+        },
+        "actual_mix": {
+          "hb_by_topic": {
+            "sports": {
+              "H": 1,
+              "B": 1
+            },
+            "entertainment": {
+              "H": 1,
+              "B": 3
+            },
+            "current_affairs": {
+              "H": 0,
+              "B": 2
+            }
+          },
+          "topic_counts": {
+            "sports": 2,
+            "entertainment": 4,
+            "current_affairs": 2
+          },
+          "hb_totals": {
+            "H": 2,
+            "B": 6
+          }
+        },
+        "topic_counts": {
+          "sports": 2,
+          "current_affairs": 2,
+          "entertainment": 4
+        },
+        "hb_counts": {
+          "H": 2,
+          "B": 6
+        },
+        "mix_penalty": 44.0,
+        "relaxed_mix": true,
+        "intersections": 8
+      }
+    },
+    {
+      "round": 5,
+      "puzzle_id": "train-5",
+      "news_date": "2026-12-26",
+      "playbook_version_used": 5,
+      "next_playbook_version": 6,
+      "target_mix": {
+        "hb_by_topic": {
+          "sports": {
+            "H": 2,
+            "B": 1
+          },
+          "entertainment": {
+            "H": 2,
+            "B": 1
+          },
+          "current_affairs": {
+            "H": 1,
+            "B": 1
+          }
+        },
+        "topic_counts": {
+          "sports": 3,
+          "entertainment": 3,
+          "current_affairs": 2
+        },
+        "hb_totals": {
+          "H": 5,
+          "B": 3
+        }
+      },
+      "actual_mix": {
+        "hb_by_topic": {
+          "sports": {
+            "H": 2,
+            "B": 1
+          },
+          "entertainment": {
+            "H": 2,
+            "B": 1
+          },
+          "current_affairs": {
+            "H": 1,
+            "B": 1
+          }
+        },
+        "topic_counts": {
+          "sports": 3,
+          "entertainment": 3,
+          "current_affairs": 2
+        },
+        "hb_totals": {
+          "H": 5,
+          "B": 3
+        }
+      },
+      "metrics": {
+        "score": 0.6667,
+        "total_distance": 5,
+        "in_band_count": 1,
+        "total_personas": 3,
+        "by_persona": {
+          "sports_fan": {
+            "words_solved": 1,
+            "gave_up": true,
+            "distance": 4,
+            "in_band": false,
+            "direction": "too_hard"
+          },
+          "entertainment_fan": {
+            "words_solved": 4,
+            "gave_up": false,
+            "distance": 1,
+            "in_band": false,
+            "direction": "too_hard"
+          },
+          "current_affairs_fan": {
+            "words_solved": 6,
+            "gave_up": false,
+            "distance": 0,
+            "in_band": true,
+            "direction": "on_target"
+          }
+        },
+        "solve_rates_by_topic": {
+          "current_affairs": {
+            "solved": 3,
+            "attempts": 5,
+            "rate": 0.6
+          },
+          "entertainment": {
+            "solved": 3,
+            "attempts": 6,
+            "rate": 0.5
+          },
+          "sports": {
+            "solved": 5,
+            "attempts": 9,
+            "rate": 0.556
+          }
+        },
+        "solve_rates_by_hb": {
+          "B": {
+            "solved": 1,
+            "attempts": 8,
+            "rate": 0.125
+          },
+          "H": {
+            "solved": 10,
+            "attempts": 12,
+            "rate": 0.833
+          }
+        },
+        "solve_rates_by_topic_hb": {
+          "current_affairs:B": {
+            "solved": 1,
+            "attempts": 3,
+            "rate": 0.333
+          },
+          "current_affairs:H": {
+            "solved": 2,
+            "attempts": 2,
+            "rate": 1.0
+          },
+          "entertainment:B": {
+            "solved": 0,
+            "attempts": 2,
+            "rate": 0.0
+          },
+          "entertainment:H": {
+            "solved": 3,
+            "attempts": 4,
+            "rate": 0.75
+          },
+          "sports:B": {
+            "solved": 0,
+            "attempts": 3,
+            "rate": 0.0
+          },
+          "sports:H": {
+            "solved": 5,
+            "attempts": 6,
+            "rate": 0.833
+          }
+        }
+      },
+      "rolled_back": true,
+      "rollback_note": "Score dropped from best 0.9333 to 0.6667 (margin 0.0800); reverted to best playbook v4 before proposing a different change.",
+      "diagnosis": "The current difficulty is too high, particularly for background-based clues (B), which have a near-zero solve rate. Sports and entertainment fans are struggling because they rely on background details that are too obscure or require too much synthesis. I need to shift the balance toward headlines (H) to ensure they can solve at least 5 words, while keeping the current_affairs_fan on target.",
+      "applied_changes": [
+        {
+          "field": "add_lesson",
+          "text": "For background-focused clues, ensure the key detail is explicitly mentioned in the primary headline or lead paragraph of the source article to facilitate easier recall.",
+          "reason": "Background clues are currently too difficult because they require synthesis of details not immediately present in the main narrative, causing solvers to give up.",
+          "signature": "b7b53d651b0a50fd530cd9cafe99dcd2e9151bac5c24f71f16dc3acc1687aeb5"
+        }
+      ],
+      "rejected_changes": [
+        {
+          "field": "changes",
+          "reason": "All proposed changes were invalid/rejected: [{'field': 'hb_by_topic', 'reason': 'hb_by_topic total words must equal 8, got 9.'}, {'field': 'clue_directness', 'reason': 'Change matches a previously rolled-back attempt.'}]"
+        }
+      ],
+      "creator_stats": {
+        "attempts": 2,
+        "targeted_retries": 1,
+        "candidates_generated": 31,
+        "rejected_in_code": {
+          "invalid_answer_format": 3,
+          "answer_not_in_article": 1
+        },
+        "duplicate_answers_dropped": 0,
+        "quality_dropped": 3,
+        "same_story_dropped": 5,
+        "drop_reasons_by_hb": {
+          "H": {
+            "invalid_answer_format": 3,
+            "ambiguous": 1,
+            "dull_answer": 1,
+            "vague_clue": 1,
+            "low_quality_score": 1,
+            "same_story": 2
+          },
+          "B": {
+            "answer_not_in_article": 1,
+            "not_enjoyable": 1,
+            "confusable_clue_word": 1,
+            "same_story": 3
+          }
+        },
+        "dropped_candidates_sample": [
+          {
+            "answer": "HINSHELWOOD",
+            "topic": "sports",
+            "hb_label": "H",
+            "article_id": "A03",
+            "stage": "code_verify",
+            "reasons": [
+              "invalid_answer_format"
+            ]
+          },
+          {
+            "answer": "DONNARUMMA",
+            "topic": "sports",
+            "hb_label": "H",
+            "article_id": "A04",
+            "stage": "code_verify",
+            "reasons": [
+              "invalid_answer_format"
+            ]
+          },
+          {
+            "answer": "POCHETTINO",
+            "topic": "sports",
+            "hb_label": "H",
+            "article_id": "A09",
+            "stage": "code_verify",
+            "reasons": [
+              "invalid_answer_format"
+            ]
+          },
+          {
+            "answer": "STADIUM",
+            "topic": "sports",
+            "hb_label": "B",
+            "article_id": "A25",
+            "stage": "code_verify",
+            "reasons": [
+              "answer_not_in_article"
+            ]
+          },
+          {
+            "answer": "SALES",
+            "topic": "current_affairs",
+            "hb_label": "H",
+            "article_id": "A21",
+            "stage": "quality_review",
+            "reasons": [
+              "ambiguous",
+              "dull_answer",
+              "vague_clue",
+              "low_quality_score"
+            ],
+            "detail": "The answer is a generic business term and the clue is too broad to point uniquely to the word sales."
+          },
+          {
+            "answer": "STORES",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A21",
+            "stage": "quality_review",
+            "reasons": [
+              "not_enjoyable"
+            ],
+            "detail": "The clue is clear but relies on information easily inferred from the headline context."
+          },
+          {
+            "answer": "CAPRI",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A26",
+            "stage": "quality_review",
+            "reasons": [
+              "confusable_clue_word"
+            ],
+            "detail": "The clue is accurate, but mentioning 'Explorer' alongside 'Capri' creates a potential confusion for the solver."
+          },
+          {
+            "answer": "TODDLERS",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A24",
+            "stage": "dedupe",
+            "reasons": [
+              "same_story"
+            ]
+          },
+          {
+            "answer": "LORRIES",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A23",
+            "stage": "dedupe",
+            "reasons": [
+              "same_story"
+            ]
+          },
+          {
+            "answer": "FIESTA",
+            "topic": "current_affairs",
+            "hb_label": "B",
+            "article_id": "A26",
+            "stage": "dedupe",
+            "reasons": [
+              "same_story"
+            ]
+          },
+          {
+            "answer": "CRASH",
+            "topic": "current_affairs",
+            "hb_label": "H",
+            "article_id": "A22",
+            "stage": "dedupe",
+            "reasons": [
+              "same_story"
+            ]
+          },
+          {
+            "answer": "JUICE",
+            "topic": "current_affairs",
+            "hb_label": "H",
+            "article_id": "A25",
+            "stage": "dedupe",
+            "reasons": [
+              "same_story"
+            ]
+          }
+        ],
+        "surviving_pool_size": 19,
+        "surviving_hb_by_topic": {
+          "sports": {
+            "H": 3,
+            "B": 3
+          },
+          "entertainment": {
+            "H": 4,
+            "B": 2
+          },
+          "current_affairs": {
+            "H": 4,
+            "B": 3
+          }
+        },
+        "target_mix": {
+          "hb_by_topic": {
+            "sports": {
+              "H": 2,
+              "B": 1
+            },
+            "entertainment": {
+              "H": 2,
+              "B": 1
+            },
+            "current_affairs": {
+              "H": 1,
+              "B": 1
+            }
+          },
+          "topic_counts": {
+            "sports": 3,
+            "entertainment": 3,
+            "current_affairs": 2
+          },
+          "hb_totals": {
+            "H": 5,
+            "B": 3
+          }
+        },
+        "actual_mix": {
+          "hb_by_topic": {
+            "sports": {
+              "H": 2,
+              "B": 1
+            },
+            "entertainment": {
+              "H": 2,
+              "B": 1
+            },
+            "current_affairs": {
+              "H": 1,
+              "B": 1
+            }
+          },
+          "topic_counts": {
+            "sports": 3,
+            "entertainment": 3,
+            "current_affairs": 2
+          },
+          "hb_totals": {
+            "H": 5,
+            "B": 3
+          }
+        },
+        "topic_counts": {
+          "current_affairs": 2,
+          "entertainment": 3,
+          "sports": 3
+        },
+        "hb_counts": {
+          "H": 5,
+          "B": 3
+        },
+        "mix_penalty": 0.0,
+        "relaxed_mix": false,
+        "intersections": 8
+      }
+    }
+  ]
+}

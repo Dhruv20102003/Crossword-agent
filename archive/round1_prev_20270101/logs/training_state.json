@@ -1,0 +1,185 @@
+{
+  "completed_rounds": 1,
+  "current_playbook": {
+    "version": 2,
+    "hb_by_topic": {
+      "sports": {
+        "H": 2,
+        "B": 1
+      },
+      "entertainment": {
+        "H": 2,
+        "B": 1
+      },
+      "current_affairs": {
+        "H": 1,
+        "B": 1
+      }
+    },
+    "clue_directness": "direct",
+    "lessons": [
+      "Write concise, natural crossword clues grounded directly in the day's news.",
+      "Favor well-known names, places, and concepts over obscure jargon.",
+      "Include clear topic cues so an informed reader can reason toward the answer."
+    ],
+    "good_examples": [],
+    "bad_examples": []
+  },
+  "best_playbook": {
+    "version": 1,
+    "hb_by_topic": {
+      "sports": {
+        "H": 2,
+        "B": 1
+      },
+      "entertainment": {
+        "H": 2,
+        "B": 1
+      },
+      "current_affairs": {
+        "H": 1,
+        "B": 1
+      }
+    },
+    "clue_directness": "balanced",
+    "lessons": [
+      "Write concise, natural crossword clues grounded directly in the day's news.",
+      "Favor well-known names, places, and concepts over obscure jargon.",
+      "Include clear topic cues so an informed reader can reason toward the answer."
+    ],
+    "good_examples": [],
+    "bad_examples": []
+  },
+  "best_score": 0.4667,
+  "last_applied_signatures": [
+    "5ecc0b4e279972794bd2d04a0e43ddb3a530486575e85d9564c4b28aa669ae0d"
+  ],
+  "failed_signatures": [],
+  "rounds": [
+    {
+      "round": 1,
+      "puzzle_id": "train-1",
+      "news_date": "2026-12-22",
+      "playbook_version_used": 1,
+      "next_playbook_version": 2,
+      "metrics": {
+        "score": 0.4667,
+        "total_distance": 8,
+        "in_band_count": 0,
+        "total_personas": 3,
+        "by_persona": {
+          "sports_fan": {
+            "words_solved": 3,
+            "gave_up": true,
+            "distance": 2,
+            "in_band": false,
+            "direction": "too_hard"
+          },
+          "entertainment_fan": {
+            "words_solved": 2,
+            "gave_up": true,
+            "distance": 3,
+            "in_band": false,
+            "direction": "too_hard"
+          },
+          "current_affairs_fan": {
+            "words_solved": 2,
+            "gave_up": false,
+            "distance": 3,
+            "in_band": false,
+            "direction": "too_hard"
+          }
+        },
+        "solve_rates_by_topic": {
+          "current_affairs": {
+            "solved": 1,
+            "attempts": 3,
+            "rate": 0.333
+          },
+          "entertainment": {
+            "solved": 2,
+            "attempts": 11,
+            "rate": 0.182
+          },
+          "sports": {
+            "solved": 4,
+            "attempts": 8,
+            "rate": 0.5
+          }
+        },
+        "solve_rates_by_hb": {
+          "B": {
+            "solved": 5,
+            "attempts": 8,
+            "rate": 0.625
+          },
+          "H": {
+            "solved": 2,
+            "attempts": 14,
+            "rate": 0.143
+          }
+        },
+        "solve_rates_by_topic_hb": {
+          "current_affairs:B": {
+            "solved": 1,
+            "attempts": 3,
+            "rate": 0.333
+          },
+          "entertainment:H": {
+            "solved": 2,
+            "attempts": 11,
+            "rate": 0.182
+          },
+          "sports:B": {
+            "solved": 4,
+            "attempts": 5,
+            "rate": 0.8
+          },
+          "sports:H": {
+            "solved": 0,
+            "attempts": 3,
+            "rate": 0.0
+          }
+        }
+      },
+      "rolled_back": false,
+      "rollback_note": "",
+      "diagnosis": "All three personas failed to reach the target band (sports_fan: 3, entertainment_fan: 2, current_affairs_fan: 2), making the puzzle too hard overall. Headline-based clues had a dismal 14.3% solve rate compared to 62.5% for body-based clues, causing early give-ups. Direct clueing and shifting more words from headlines to body articles in domain topics will boost solve rates toward 5-6 solved per persona.",
+      "applied_changes": [
+        {
+          "field": "clue_directness",
+          "reason": "Switch clue directness from balanced to direct to make word definitions clearer and easier for readers to solve.",
+          "clue_directness": "direct",
+          "signature": "5ecc0b4e279972794bd2d04a0e43ddb3a530486575e85d9564c4b28aa669ae0d"
+        }
+      ],
+      "rejected_changes": [
+        {
+          "field": "hb_by_topic",
+          "reason": "hb_by_topic must have keys exactly ['sports', 'entertainment', 'current_affairs']."
+        }
+      ],
+      "creator_stats": {
+        "attempts": 2,
+        "candidates_generated": 60,
+        "rejected_in_code": {},
+        "duplicate_answers_dropped": 0,
+        "quality_dropped": 25,
+        "same_story_dropped": 10,
+        "surviving_pool_size": 25,
+        "topic_counts": {
+          "current_affairs": 1,
+          "entertainment": 4,
+          "sports": 3
+        },
+        "hb_counts": {
+          "H": 5,
+          "B": 3
+        },
+        "mix_penalty": 44.0,
+        "relaxed_mix": true,
+        "intersections": 8
+      }
+    }
+  ]
+}

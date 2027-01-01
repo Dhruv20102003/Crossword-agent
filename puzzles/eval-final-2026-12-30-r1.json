@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-final-2026-12-30-r1",
+  "news_date": "2026-12-30",
+  "grid": [
+    "###J####M",
+    "B##O####U",
+    "O##L####S",
+    "L##I#C##E",
+    "A#RENAULT",
+    "N#O##S##T",
+    "DOGS#I##I",
+    "##E##N###",
+    "##N#JONES"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "JOLIE",
+      "clue": "Actress portraying an opera legend in the film Maria.",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Hannah Fry reveals the knotty science behind The Traitors",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/tv-tonight-hannah-fry-reveals-the-knotty-science-behind-the-traitors",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "MUSETTI",
+      "clue": "Italian tennis player captured in a surreal reflection during a Davis Cup match.",
+      "topic": "sports",
+      "source": {
+        "title": "The best sports photos of 2026 and the stories behind them",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/the-best-sports-photos-of-2026-and-the-stories-behind-them",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "BOLAND",
+      "clue": "Australian bowler who has struggled to maintain his usual impact in recent Tests.",
+      "topic": "sports",
+      "source": {
+        "title": "There is a sense of Australian cricket falling apart after miserable year to forget",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/australia-new-zealand-cricket-analysis",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "CASINO",
+      "clue": "Venue in north-west England that became a legendary site for all-nighters.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Share your memories of northern soul and all-nighters at the Wigan Casino",
+        "url": "https://www.theguardian.com/music/2026/dec/30/share-your-memories-of-northern-soul-and-all-nighters-at-the-wigan-casino",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "RENAULT",
+      "clue": "French carmaker led by the current Kering CEO before he joined the fashion group.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+        "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "ROGEN",
+      "clue": "Actor who faced criticism from a novelist for his appearance in The Invite.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+        "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "DOGS",
+      "clue": "Animals rescued from a Yorkshire home in a case of extreme neglect.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Yorkshire family sentenced for keeping 84 dogs in ‘filth and squalor’",
+        "url": "https://www.theguardian.com/world/2026/dec/30/yorkshire-family-sentenced-for-keeping-84-dogs-in-filth-and-squalor",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "JONES",
+      "clue": "Owner whose management of the Cowboys is under intense scrutiny.",
+      "topic": "sports",
+      "source": {
+        "title": "Who is to blame for the Cowboys’ disastrous season? All roads lead to Jerry Jones",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/dallas-cowboys-disaster-season-blame-jerry-jones-dak-prescott",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "JONES"
+        },
+        {
+          "word": "2D",
+          "guess": "MUSETTI"
+        },
+        {
+          "word": "3D",
+          "guess": "HAZELW"
+        },
+        {
+          "word": "6A",
+          "guess": "WILD"
+        },
+        {
+          "word": "5A",
+          "guess": "RENAULT"
+        },
+        {
+          "word": "1D",
+          "guess": "JOLIE"
+        },
+        {
+          "word": "5D",
+          "guess": "ROGER"
+        },
+        {
+          "word": "4D",
+          "guess": "CASINO"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "CASINO"
+        },
+        {
+          "word": "1D",
+          "guess": "JOLIE"
+        },
+        {
+          "word": "5D",
+          "guess": "ROGEN"
+        },
+        {
+          "word": "5A",
+          "guess": "RENAULT"
+        },
+        {
+          "word": "6A",
+          "guess": "DOGS"
+        },
+        {
+          "word": "7A",
+          "guess": "JONES"
+        },
+        {
+          "word": "3D",
+          "guess": "BOLAND"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "RENAULT"
+        },
+        {
+          "word": "7A",
+          "guess": "JONES"
+        },
+        {
+          "word": "6A",
+          "guess": "DOGS"
+        },
+        {
+          "word": "1D",
+          "guess": "JOLIE"
+        },
+        {
+          "word": "4D",
+          "guess": "WIGANS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "STARCH"
+        },
+        {
+          "word": "5D",
+          "guess": "ROGEN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-first-2026-12-30-r2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "##GUCCI##",
+    "#R###A#B#",
+    "BAFTAS#R#",
+    "#S###I#I#",
+    "#H#JONES#",
+    "#F###O#B#",
+    "ROGEN##A#",
+    "#R#####N#",
+    "#D#COATES"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "GUCCI",
+      "clue": "Fashion house battling a PR disaster over customer comments",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+        "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "CASINO",
+      "clue": "Wigan venue famous for its northern soul all-nighters",
+      "topic": "entertainment",
+      "source": {
+        "title": "Share your memories of northern soul and all-nighters at the Wigan Casino",
+        "url": "https://www.theguardian.com/music/2026/dec/30/share-your-memories-of-northern-soul-and-all-nighters-at-the-wigan-casino",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "RASHFORD",
+      "clue": "Forward who scored the opener in Manchester United's win",
+      "topic": "sports",
+      "source": {
+        "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
+        "url": "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "BRISBANE",
+      "clue": "City where England toiled in the field for 117.3 overs last December",
+      "topic": "sports",
+      "source": {
+        "title": "England ready to take action for decider and avoid repeat of Centurion struggles",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/england-south-africa-cricket-series",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "BAFTAS",
+      "clue": "Ceremony where activist John Davidson’s outburst was broadcast",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘It’s ridiculous censorship!’ Meet the people banned by the BBC … for wearing feather and watermelon badges",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/its-ridiculous-censorship-meet-the-people-banned-by-the-bbc-for-wearing-feather-and-watermelon-badges",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "JONES",
+      "clue": "Owner and general manager blamed for the Cowboys' poor performance",
+      "topic": "sports",
+      "source": {
+        "title": "Who is to blame for the Cowboys’ disastrous season? All roads lead to Jerry Jones",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/dallas-cowboys-disaster-season-blame-jerry-jones-dak-prescott",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "ROGEN",
+      "clue": "Actor whose mother defended him against Joyce Carol Oates",
+      "topic": "entertainment",
+      "source": {
+        "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+        "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "COATES",
+      "clue": "Bet365 boss who earned £276m in pay and dividends",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
+        "url": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "RASHFORD"
+        },
+        {
+          "word": "6A",
+          "guess": "JONES"
+        },
+        {
+          "word": "4D",
+          "guess": "BRISBANE"
+        },
+        {
+          "word": "1A",
+          "guess": "GUCCI"
+        },
+        {
+          "word": "2D",
+          "guess": "CASINO"
+        },
+        {
+          "word": "7A",
+          "guess": "ROGEN"
+        },
+        {
+          "word": "8A",
+          "guess": "COATES"
+        },
+        {
+          "word": "5A",
+          "guess": "OSCARS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "ROGEN"
+        },
+        {
+          "word": "2D",
+          "guess": "CASINO"
+        },
+        {
+          "word": "1A",
+          "guess": "GUCCI"
+        },
+        {
+          "word": "5A",
+          "guess": "BAFTAS"
+        },
+        {
+          "word": "3D",
+          "guess": "RASHFORD"
+        },
+        {
+          "word": "6A",
+          "guess": "JONES"
+        },
+        {
+          "word": "8A",
+          "guess": "COATES"
+        },
+        {
+          "word": "4D",
+          "guess": "BRISBANE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GUCCI"
+        },
+        {
+          "word": "8A",
+          "guess": "COATES"
+        },
+        {
+          "word": "2D",
+          "guess": "CASINO"
+        },
+        {
+          "word": "5A",
+          "guess": "PROTEC"
+        },
+        {
+          "word": "3D",
+          "guess": "RASHFORD"
+        },
+        {
+          "word": "6A",
+          "guess": "JONES"
+        },
+        {
+          "word": "7A",
+          "guess": "ROGEN"
+        },
+        {
+          "word": "4D",
+          "guess": "BRISBANE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

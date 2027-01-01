@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-first-2026-12-28-r1",
+  "news_date": "2026-12-28",
+  "grid": [
+    "DOLPHINS#",
+    "###O#####",
+    "###D####C",
+    "#G#C####U",
+    "DOHA##PUB",
+    "#L#S##I#A",
+    "#A#T##A##",
+    "#Z####N##",
+    "SOCCEROOS"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "DOLPHINS",
+      "clue": "Intelligent marine mammals featured in a documentary about the Red Sea.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dolphins: My Close Encounters review – a beautiful love letter to the underwater world",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/dolphins-my-close-encounters-netflix-review",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "PODCAST",
+      "clue": "Digital audio series, such as the one hosted by Jordan Stephens.",
+      "topic": "entertainment",
+      "source": {
+        "title": "In bed with Michelle de Swarte and Jordan Stephens: best podcasts of the week",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/in-bed-with-michelle-de-swarte-and-jordan-stephens-best-podcasts-of-the-week",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "CUBA",
+      "clue": "Caribbean nation targeted by a US precision strike.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US launches ‘precision strike’ against Cuba, Trump says",
+        "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "GOLAZO",
+      "clue": "Spectacular long-range goal, often used in football commentary.",
+      "topic": "sports",
+      "source": {
+        "title": "Goals of the year 2026: mazy dribbles, World Cup wonders and a 75-yard golazo",
+        "url": "https://www.theguardian.com/football/2026/dec/28/goals-of-the-year-2026-mazy-dribbles-world-cup-wonders-and-a-75-yard-golazo",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "DOHA",
+      "clue": "The capital city of Qatar where a recent Fifa council meeting took place.",
+      "topic": "sports",
+      "source": {
+        "title": "Gianni Infantino pledges to detail costs of scrapped Fifa Forward Enterprise plans",
+        "url": "https://www.theguardian.com/football/2026/dec/28/gianni-infantino-pledges-detail-costs-scrapped-fifa-forward-enterprise-plans",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 7,
+      "answer": "PUB",
+      "clue": "Establishment in Edinburgh that previously only served beer owned by Heineken.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Draught plan: why Scotland’s ‘guest beer’ rule could export cheer to pubs in England and Wales",
+        "url": "https://www.theguardian.com/business/2026/dec/28/scotland-guest-beer-pub-rule-small-brewers",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "PIANO",
+      "clue": "Musical instrument featured in a festive Channel 4 show.",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Charlotte Church joins The Piano for a festive singalong",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/tv-tonight-charlotte-church-claudia-winkleman-the-piano",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "SOCCEROOS",
+      "clue": "Nickname for the Australian men's national football team.",
+      "topic": "sports",
+      "source": {
+        "title": "Socceroos lose their man as timing of Tony Popovic’s exit heralds uncertain times for Football Australia",
+        "url": "https://www.theguardian.com/football/blog/2026/dec/29/socceroos-tony-popovic-exit-football-australia-uncertainty",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "SOCCEROOS"
+        },
+        {
+          "word": "4D",
+          "guess": "GOLAZO"
+        },
+        {
+          "word": "5A",
+          "guess": "DOHA"
+        },
+        {
+          "word": "3D",
+          "guess": "CUBA"
+        },
+        {
+          "word": "6D",
+          "guess": "PIANO"
+        },
+        {
+          "word": "6A",
+          "guess": "PUB"
+        },
+        {
+          "word": "2D",
+          "guess": "PODCAST"
+        },
+        {
+          "word": "1A",
+          "guess": "DOLPHINS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "PODCAST"
+        },
+        {
+          "word": "1A",
+          "guess": "DOLPHINS"
+        },
+        {
+          "word": "5A",
+          "guess": "DOHA"
+        },
+        {
+          "word": "6D",
+          "guess": "PIANO"
+        },
+        {
+          "word": "7A",
+          "guess": "SOCCEROOS"
+        },
+        {
+          "word": "6A",
+          "guess": "PUB"
+        },
+        {
+          "word": "3D",
+          "guess": "CUBA"
+        },
+        {
+          "word": "4D",
+          "guess": "VOLLEY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "SOCCEROOS"
+        },
+        {
+          "word": "3D",
+          "guess": "CUBA"
+        },
+        {
+          "word": "5A",
+          "guess": "DOHA"
+        },
+        {
+          "word": "6A",
+          "guess": "PUB"
+        },
+        {
+          "word": "1A",
+          "guess": "DOLPHINS"
+        },
+        {
+          "word": "2D",
+          "guess": "PODCAST"
+        },
+        {
+          "word": "4D",
+          "guess": "GOLAZO"
+        },
+        {
+          "word": "6D",
+          "guess": "PIANO"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

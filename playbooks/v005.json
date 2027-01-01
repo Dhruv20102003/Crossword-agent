@@ -1,0 +1,34 @@
+{
+  "version": 5,
+  "hb_by_topic": {
+    "sports": {
+      "H": 2,
+      "B": 1
+    },
+    "entertainment": {
+      "H": 2,
+      "B": 1
+    },
+    "current_affairs": {
+      "H": 1,
+      "B": 1
+    }
+  },
+  "clue_directness": "indirect",
+  "lessons": [
+    "Write concise, natural crossword clues grounded directly in the day's news.",
+    "Favor well-known names, places, and concepts over obscure jargon.",
+    "Include clear topic cues so an informed reader can reason toward the answer.",
+    "For background-focused clues, prioritize specific, verifiable details over general descriptions to increase the cognitive load for the solver.",
+    "Incorporate more specific, non-obvious background details that require synthesis of multiple facts rather than simple recall of a single headline.",
+    "Ensure that background-focused clues provide at least one clear, objective anchor point that links directly to the subject's primary field of activity."
+  ],
+  "good_examples": [
+    "[entertainment/H] BALDING: New host of the long-running radio programme Desert Island Discs.",
+    "[entertainment/B] MOG: Fictional tabby cat who faces a potential absence from a feline exhibition after a bathroom mishap.",
+    "[sports/B] DARNOLD: Quarterback whose recent resurgence has helped the Seahawks' offense improve significantly."
+  ],
+  "bad_examples": [
+    "[entertainment/B] RIPPON: Strictly contestant whose 1976 dance with Morecambe and Wise is referenced in the Christmas special."
+  ]
+}

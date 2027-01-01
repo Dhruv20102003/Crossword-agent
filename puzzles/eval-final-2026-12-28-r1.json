@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-final-2026-12-28-r1",
+  "news_date": "2026-12-28",
+  "grid": [
+    "#PILOT##S",
+    "##N###C#A",
+    "##F###R#B",
+    "C#A#L#O#I",
+    "HENDERSON",
+    "U#T#S#B#A",
+    "R#I#T#Y##",
+    "C#N#A####",
+    "H#O#TRUMP"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "PILOT",
+      "clue": "Edinburgh-based brewery whose IPA was excluded from The Bonnington pub before the guest beer rule.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Draught plan: why Scotland’s ‘guest beer’ rule could export cheer to pubs in England and Wales",
+        "url": "https://www.theguardian.com/business/2026/dec/28/scotland-guest-beer-pub-rule-small-brewers",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "INFANTINO",
+      "clue": "Fifa president facing scrutiny over legal fees and commercial rights deals involving the scrapped FFE project.",
+      "topic": "sports",
+      "source": {
+        "title": "Gianni Infantino pledges to detail costs of scrapped Fifa Forward Enterprise plans",
+        "url": "https://www.theguardian.com/football/2026/dec/28/gianni-infantino-pledges-detail-costs-scrapped-fifa-forward-enterprise-plans",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "SABINA",
+      "clue": "Lyricist quoted by the Spanish coach regarding the importance of happiness.",
+      "topic": "sports",
+      "source": {
+        "title": "Spain’s Luis de la Fuente: ‘I don’t believe in luck – that’s a word the mediocre use’",
+        "url": "https://www.theguardian.com/football/2026/dec/28/spain-head-coach-luis-de-la-fuente-football-interview",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "CROSBY",
+      "clue": "Legendary crooner who set a new US chart record for the longest gap between number one albums.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bing Crosby has US No 1 album for first time in 69 years, breaking chart record",
+        "url": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "CHURCH",
+      "clue": "Welsh singer who joined the festive piano show at King’s Cross to perform a classic standard.",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Charlotte Church joins The Piano for a festive singalong",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/tv-tonight-charlotte-church-claudia-winkleman-the-piano",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "LESTAT",
+      "clue": "Glam-rock vampire character in a hit TV adaptation who famously boasts about his immortal condition.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I carry with me an immortal erection!’ The best TV you never watched in 2026",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/the-best-tv-you-never-watched-in-2026",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "HENDERSON",
+      "clue": "Goalkeeper who denied Kai Havertz in a recent Premier League match.",
+      "topic": "sports",
+      "source": {
+        "title": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence",
+        "url": "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "TRUMP",
+      "clue": "US president who ordered a precision strike on a Cuban naval shipyard to target drone facilities.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US launches ‘precision strike’ against Cuba, Trump says",
+        "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "HENDERSON"
+        },
+        {
+          "word": "1A",
+          "guess": "CALED"
+        },
+        {
+          "word": "2D",
+          "guess": "ALEXANDER"
+        },
+        {
+          "word": "3D",
+          "guess": "SABINA"
+        },
+        {
+          "word": "4D",
+          "guess": "CROSBY"
+        },
+        {
+          "word": "8A",
+          "guess": "BIDEN"
+        },
+        {
+          "word": "5D",
+          "guess": "CHURCH"
+        },
+        {
+          "word": "6D",
+          "guess": "SPIKEB"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "CHURCH"
+        },
+        {
+          "word": "6D",
+          "guess": "LESTAT"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "1A",
+          "guess": "CALED"
+        },
+        {
+          "word": "4D",
+          "guess": "BENETT"
+        },
+        {
+          "word": "3D",
+          "guess": "COHENZ"
+        },
+        {
+          "word": "2D",
+          "guess": "GIANNIBOS"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "PILOT"
+        },
+        {
+          "word": "2D",
+          "guess": "INFANTINO"
+        },
+        {
+          "word": "7A",
+          "guess": "DAVIDRAYA"
+        },
+        {
+          "word": "8A",
+          "guess": "BIDEN"
+        },
+        {
+          "word": "3D",
+          "guess": "MACAYA"
+        },
+        {
+          "word": "5D",
+          "guess": "JONESS"
+        },
+        {
+          "word": "4D",
+          "guess": "CROSBY"
+        },
+        {
+          "word": "6D",
+          "guess": "SPIKEB"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

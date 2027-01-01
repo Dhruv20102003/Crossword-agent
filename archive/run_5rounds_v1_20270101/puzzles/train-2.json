@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-2",
+  "news_date": "2026-12-23",
+  "grid": [
+    "W####H###",
+    "EASTWOOD#",
+    "R####U##C",
+    "W##S#L##A",
+    "U#TENTS#R",
+    "L##R##A#M",
+    "F##B##K#E",
+    "#CHISNALL",
+    "###A#####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "WERWULF",
+      "clue": "Mythical creature featured in Robert Eggers' latest folk-horror film.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Werwulf review – Robert Eggers’ muddy, bloody folk-horror rampages through medieval England",
+        "url": "https://www.theguardian.com/film/2026/dec/23/werwulf-movie-review-robert-eggers-aaron-taylor-johnson-lily-rose-depp-willem-dafoe",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "HOULT",
+      "clue": "Goalkeeper who was a key figure in West Bromwich Albion's famous survival season.",
+      "topic": "sports",
+      "source": {
+        "title": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
+        "url": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "EASTWOOD",
+      "clue": "Legendary Hollywood actor and director who passed away at 96.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Overnight stardom can be harmful to your mental health’: Clint Eastwood – a life in quotes",
+        "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-life-in-quotes",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "CARMEL",
+      "clue": "California town where a legendary actor once served as mayor.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Most people thought Clint Eastwood was a Republican. The truth was complicated",
+        "url": "https://www.theguardian.com/global/2026/dec/23/clint-eastwood-politics",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "SERBIA",
+      "clue": "Balkan nation where a student movement recently secured a landslide victory.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
+        "url": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "TENTS",
+      "clue": "Temporary shelters crowding Gaza beaches, according to a recent humanitarian visit.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
+        "url": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "SAKA",
+      "clue": "Arsenal forward currently sidelined with a thigh injury.",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
+        "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "CHISNALL",
+      "clue": "Darts player who defeated Damon Heta before the Christmas break.",
+      "topic": "sports",
+      "source": {
+        "title": "Michael van Gerwen marches on but more seeds are sent home before Christmas",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/pdc-world-championships-van-gerwen-barry-nijman-searle-woodhouse-heta",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "HOULT"
+        },
+        {
+          "word": "7D",
+          "guess": "SAKA"
+        },
+        {
+          "word": "8A",
+          "guess": "CHISNALL"
+        },
+        {
+          "word": "6A",
+          "guess": "TENTS"
+        },
+        {
+          "word": "3A",
+          "guess": "EASTWOOD"
+        },
+        {
+          "word": "1D",
+          "guess": "WERWULF"
+        },
+        {
+          "word": "4D",
+          "guess": "FOLSOM"
+        },
+        {
+          "word": "5D",
+          "guess": "SERBIA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "CARMEL"
+        },
+        {
+          "word": "3A",
+          "guess": "EASTWOOD"
+        },
+        {
+          "word": "1D",
+          "guess": "WERWULF"
+        },
+        {
+          "word": "2D",
+          "guess": "HOULT"
+        },
+        {
+          "word": "6A",
+          "guess": "TENTS"
+        },
+        {
+          "word": "5D",
+          "guess": "SERBIA"
+        },
+        {
+          "word": "8A",
+          "guess": "GERKENAN"
+        },
+        {
+          "word": "7D",
+          "guess": "SAKA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "SERBIA"
+        },
+        {
+          "word": "6A",
+          "guess": "TENTS"
+        },
+        {
+          "word": "1D",
+          "guess": "WEREWLF"
+        },
+        {
+          "word": "3A",
+          "guess": "EASTWOOD"
+        },
+        {
+          "word": "2D",
+          "guess": "HOULT"
+        },
+        {
+          "word": "7D",
+          "guess": "SAKA"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "SMITHERS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

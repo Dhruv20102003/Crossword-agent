@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-3",
+  "news_date": "2026-12-24",
+  "grid": [
+    "##S#####E",
+    "KNEE####M",
+    "I#Y###K#I",
+    "N#F###O#L",
+    "G#R#RALLY",
+    "##I###K##",
+    "#RENSHAW#",
+    "##D###T##",
+    "###OXFAM#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "SEYFRIED",
+      "clue": "Actress who portrayed Elizabeth Holmes in The Dropout",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I’ve never simultaneously hated so many characters but enjoyed a movie so much’: your best films of 2026",
+        "url": "https://www.theguardian.com/film/2026/dec/24/ive-never-simultaneously-hated-so-many-characters-but-enjoyed-a-movie-so-much-your-best-films-of-2026",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "EMILY",
+      "clue": "Marketing executive and title character of a hit Netflix series set in Paris.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Emily in Paris final season review – watching this is an absolute chore",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/emily-in-paris-review-netflix",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "KNEE",
+      "clue": "The joint that failed Ajay Mitchell during his injury-plagued season.",
+      "topic": "sports",
+      "source": {
+        "title": "How an injury plague laid low the Oklahoma City Thunder’s would-be NBA dynasty",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/oklahoma-city-thunder-injury-crisis-nba-shai-gilgeous-alexander",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "KING",
+      "clue": "Shah Rukh Khan action film released during the festive season.",
+      "topic": "entertainment",
+      "source": {
+        "title": "King review – Shah Rukh Khan as funny-charming as ever in glorious festive-season dadsploitation",
+        "url": "https://www.theguardian.com/film/2026/dec/24/king-review-shah-rukh-khan-glorious-dadsploitation-suhana-khan",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "KOLKATA",
+      "clue": "The Indian city that hosted the football match against Brazil.",
+      "topic": "sports",
+      "source": {
+        "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
+        "url": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "RALLY",
+      "clue": "Holiday-season trend in stock market trading volumes and prices",
+      "topic": "current_affairs",
+      "source": {
+        "title": "What is a Santa rally and why does it happen?",
+        "url": "https://www.theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "RENSHAW",
+      "clue": "Australian opener ruled out of the Boxing Day Test due to a hamstring injury.",
+      "topic": "sports",
+      "source": {
+        "title": "Matt Renshaw ruled out of Boxing Day Test as Cummins and Hazlewood near return",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/cummins-hazlewood-return-australia-boxing-day-test-cricket",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "OXFAM",
+      "clue": "Charity placed on a blocklist by Reform UK",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
+        "url": "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "RENSHAW"
+        },
+        {
+          "word": "3A",
+          "guess": "KNEE"
+        },
+        {
+          "word": "1D",
+          "guess": "TATIANAS"
+        },
+        {
+          "word": "3D",
+          "guess": "KING"
+        },
+        {
+          "word": "5A",
+          "guess": "SURGE"
+        },
+        {
+          "word": "2D",
+          "guess": "EMILY"
+        },
+        {
+          "word": "7A",
+          "guess": "OXFAM"
+        },
+        {
+          "word": "4D",
+          "guess": "KOLKATA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "EMILY"
+        },
+        {
+          "word": "1D",
+          "guess": "AMANDASE"
+        },
+        {
+          "word": "3D",
+          "guess": "KING"
+        },
+        {
+          "word": "3A",
+          "guess": "KNEE"
+        },
+        {
+          "word": "5A",
+          "guess": "SANTA"
+        },
+        {
+          "word": "6A",
+          "guess": "RENSHAW"
+        },
+        {
+          "word": "4D",
+          "guess": "CHENNAI"
+        },
+        {
+          "word": "7A",
+          "guess": "CHILE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "RALLY"
+        },
+        {
+          "word": "7A",
+          "guess": "OXFAM"
+        },
+        {
+          "word": "6A",
+          "guess": "RENSHAW"
+        },
+        {
+          "word": "2D",
+          "guess": "LILYC"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": "KNEE"
+        },
+        {
+          "word": "1D",
+          "guess": "AMANDASE"
+        },
+        {
+          "word": "4D",
+          "guess": "KOLKATA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

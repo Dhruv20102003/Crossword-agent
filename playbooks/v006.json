@@ -1,0 +1,35 @@
+{
+  "version": 6,
+  "hb_by_topic": {
+    "sports": {
+      "H": 1,
+      "B": 2
+    },
+    "entertainment": {
+      "H": 2,
+      "B": 1
+    },
+    "current_affairs": {
+      "H": 1,
+      "B": 1
+    }
+  },
+  "clue_directness": "indirect",
+  "lessons": [
+    "Write concise, natural crossword clues grounded directly in the day's news.",
+    "Favor well-known names, places, and concepts over obscure jargon.",
+    "Include clear topic cues so an informed reader can reason toward the answer.",
+    "For background-focused clues, prioritize specific, verifiable details over general descriptions to increase the cognitive load for the solver.",
+    "Incorporate more specific, non-obvious background details that require synthesis of multiple facts rather than simple recall of a single headline.",
+    "For background-focused clues, ensure the key detail is explicitly mentioned in the primary headline or lead paragraph of the source article to facilitate easier recall."
+  ],
+  "good_examples": [
+    "[sports/H] SADIKI: Sunderland player whose 70th-minute strike condemned Everton to a damaging defeat.",
+    "[current_affairs/H] CHINA: Nation attempting to reverse a record-low birthrate by investing in state-regulated childcare.",
+    "[entertainment/H] HAWKE: Actor who stars as Lee Raybon in the detective series The Lowdown."
+  ],
+  "bad_examples": [
+    "[sports/B] TSHIUNZA: Sale forward who received a red card during a heated match against Gloucester.",
+    "[entertainment/B] RODRIGO: Pop star whose song about love was highlighted by a reader as a 2026 favourite."
+  ]
+}

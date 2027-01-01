@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-3",
+  "news_date": "2026-12-24",
+  "grid": [
+    "########T",
+    "C#####H#O",
+    "U##P##A#M",
+    "S##ALTRIA",
+    "T##R##T#S",
+    "A##I#K##S",
+    "RENSHAW#O",
+    "D####N##N",
+    "#DIGGER##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "TOMASSON",
+      "clue": "Interim head coach appointed by Norwich until the end of the season.",
+      "topic": "sports",
+      "source": {
+        "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
+        "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "CUSTARD",
+      "clue": "Item found in abundance at Woolworths stores following a cyber-attack on distribution systems.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of cyber-attack drama",
+        "url": "https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "HART",
+      "clue": "Comedian who hosts a festive games night in her mansion.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Celebrity Parlour Games review – Miranda Hart is back … with half an hour of absolute nonsense",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/celebrity-parlour-games-review-miranda-hart-bbc",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "PARIS",
+      "clue": "City setting for a hit Netflix series starring Lily Collins.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Emily in Paris final season review – watching this is an absolute chore",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/emily-in-paris-review-netflix",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "ALTRIA",
+      "clue": "US tobacco group that submitted a joint offer to acquire Imperial Brands.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
+        "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "answer": "KANE",
+      "clue": "Bayern Munich striker who was voted the best player on the planet in 2026.",
+      "topic": "sports",
+      "source": {
+        "title": "Harry Kane and the gamble that paid off to make him the best in the world",
+        "url": "https://www.theguardian.com/football/2026/dec/24/harry-kane-gamble-best-world-bayern-munich-england",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "RENSHAW",
+      "clue": "Australian opener ruled out of the Boxing Day Test due to a hamstring injury.",
+      "topic": "sports",
+      "source": {
+        "title": "Matt Renshaw ruled out of Boxing Day Test as Cummins and Hazlewood near return",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/cummins-hazlewood-return-australia-boxing-day-test-cricket",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "DIGGER",
+      "clue": "Film starring Tom Cruise as the titular character, which Katharine Lowrie watched three times.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I’ve never simultaneously hated so many characters but enjoyed a movie so much’: your best films of 2026",
+        "url": "https://www.theguardian.com/film/2026/dec/24/ive-never-simultaneously-hated-so-many-characters-but-enjoyed-a-movie-so-much-your-best-films-of-2026",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "KANE"
+        },
+        {
+          "word": "7A",
+          "guess": "RENSHAW"
+        },
+        {
+          "word": "5A",
+          "guess": "ALTRIA"
+        },
+        {
+          "word": "1D",
+          "guess": "TOMASSON"
+        },
+        {
+          "word": "2D",
+          "guess": "CUSTARD"
+        },
+        {
+          "word": "8A",
+          "guess": "TOPGUN"
+        },
+        {
+          "word": "4D",
+          "guess": "PARIS"
+        },
+        {
+          "word": "3D",
+          "guess": "HART"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "HART"
+        },
+        {
+          "word": "8A",
+          "guess": "DIGGER"
+        },
+        {
+          "word": "4D",
+          "guess": "PARIS"
+        },
+        {
+          "word": "7A",
+          "guess": "RENSHAW"
+        },
+        {
+          "word": "6D",
+          "guess": "KANE"
+        },
+        {
+          "word": "5A",
+          "guess": "ALTRIA"
+        },
+        {
+          "word": "1D",
+          "guess": "TOMASSON"
+        },
+        {
+          "word": "2D",
+          "guess": "CUSTARD"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "CUSTARD"
+        },
+        {
+          "word": "5A",
+          "guess": "ALTRIA"
+        },
+        {
+          "word": "1D",
+          "guess": "TOMASSON"
+        },
+        {
+          "word": "4D",
+          "guess": "PARIS"
+        },
+        {
+          "word": "3D",
+          "guess": "HART"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "RENSHAW"
+        },
+        {
+          "word": "6D",
+          "guess": "KANE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

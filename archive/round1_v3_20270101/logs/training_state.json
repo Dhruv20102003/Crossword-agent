@@ -1,0 +1,203 @@
+{
+  "completed_rounds": 1,
+  "current_playbook": {
+    "version": 2,
+    "hb_by_topic": {
+      "sports": {
+        "H": 1,
+        "B": 1
+      },
+      "entertainment": {
+        "H": 1,
+        "B": 2
+      },
+      "current_affairs": {
+        "H": 1,
+        "B": 2
+      }
+    },
+    "clue_directness": "indirect",
+    "lessons": [
+      "Write concise, natural crossword clues grounded directly in the day's news.",
+      "Favor well-known names, places, and concepts over obscure jargon.",
+      "Include clear topic cues so an informed reader can reason toward the answer."
+    ],
+    "good_examples": [],
+    "bad_examples": []
+  },
+  "best_playbook": {
+    "version": 1,
+    "hb_by_topic": {
+      "sports": {
+        "H": 2,
+        "B": 1
+      },
+      "entertainment": {
+        "H": 2,
+        "B": 1
+      },
+      "current_affairs": {
+        "H": 1,
+        "B": 1
+      }
+    },
+    "clue_directness": "balanced",
+    "lessons": [
+      "Write concise, natural crossword clues grounded directly in the day's news.",
+      "Favor well-known names, places, and concepts over obscure jargon.",
+      "Include clear topic cues so an informed reader can reason toward the answer."
+    ],
+    "good_examples": [],
+    "bad_examples": []
+  },
+  "best_score": 0.8,
+  "last_applied_signatures": [
+    "9821467d1596279e5adef011d0c88c20400cddabe16faec02ab51d0a069e6e31",
+    "4a208f40a2aa6ef0b9b9567f4f4935ffd273dfffc28cf9a38f873d71da08e8d0"
+  ],
+  "failed_signatures": [],
+  "rounds": [
+    {
+      "round": 1,
+      "puzzle_id": "train-1",
+      "news_date": "2026-12-22",
+      "playbook_version_used": 1,
+      "next_playbook_version": 2,
+      "metrics": {
+        "score": 0.8,
+        "total_distance": 3,
+        "in_band_count": 0,
+        "total_personas": 3,
+        "by_persona": {
+          "sports_fan": {
+            "words_solved": 7,
+            "gave_up": false,
+            "distance": 1,
+            "in_band": false,
+            "direction": "too_easy"
+          },
+          "entertainment_fan": {
+            "words_solved": 7,
+            "gave_up": false,
+            "distance": 1,
+            "in_band": false,
+            "direction": "too_easy"
+          },
+          "current_affairs_fan": {
+            "words_solved": 7,
+            "gave_up": false,
+            "distance": 1,
+            "in_band": false,
+            "direction": "too_easy"
+          }
+        },
+        "solve_rates_by_topic": {
+          "current_affairs": {
+            "solved": 6,
+            "attempts": 6,
+            "rate": 1.0
+          },
+          "entertainment": {
+            "solved": 6,
+            "attempts": 9,
+            "rate": 0.667
+          },
+          "sports": {
+            "solved": 9,
+            "attempts": 9,
+            "rate": 1.0
+          }
+        },
+        "solve_rates_by_hb": {
+          "B": {
+            "solved": 1,
+            "attempts": 3,
+            "rate": 0.333
+          },
+          "H": {
+            "solved": 20,
+            "attempts": 21,
+            "rate": 0.952
+          }
+        },
+        "solve_rates_by_topic_hb": {
+          "current_affairs:H": {
+            "solved": 6,
+            "attempts": 6,
+            "rate": 1.0
+          },
+          "entertainment:B": {
+            "solved": 1,
+            "attempts": 3,
+            "rate": 0.333
+          },
+          "entertainment:H": {
+            "solved": 5,
+            "attempts": 6,
+            "rate": 0.833
+          },
+          "sports:H": {
+            "solved": 9,
+            "attempts": 9,
+            "rate": 1.0
+          }
+        }
+      },
+      "rolled_back": false,
+      "rollback_note": "",
+      "diagnosis": "The puzzle is currently too easy for all personas, with most solving 7/8 words. The high solve rate is driven by an over-reliance on headline-level clues (H=21/21) which are too accessible. I will increase the proportion of body-level (B) clues to make the puzzle more challenging.",
+      "applied_changes": [
+        {
+          "field": "hb_by_topic",
+          "reason": "Increasing the number of body-level clues across all topics to increase difficulty and reduce the solve rate to the target 5-6 range.",
+          "hb_by_topic": {
+            "current_affairs": {
+              "H": 1,
+              "B": 2
+            },
+            "entertainment": {
+              "H": 1,
+              "B": 2
+            },
+            "sports": {
+              "H": 1,
+              "B": 1
+            }
+          },
+          "signature": "9821467d1596279e5adef011d0c88c20400cddabe16faec02ab51d0a069e6e31"
+        },
+        {
+          "field": "clue_directness",
+          "reason": "Shifting to indirect clues to increase the cognitive load required to solve the crossword.",
+          "clue_directness": "indirect",
+          "signature": "4a208f40a2aa6ef0b9b9567f4f4935ffd273dfffc28cf9a38f873d71da08e8d0"
+        }
+      ],
+      "rejected_changes": [],
+      "creator_stats": {
+        "attempts": 3,
+        "targeted_retries": 2,
+        "candidates_generated": 62,
+        "rejected_in_code": {
+          "invalid_answer_format": 3
+        },
+        "duplicate_answers_dropped": 6,
+        "quality_dropped": 39,
+        "same_story_dropped": 2,
+        "surviving_pool_size": 12,
+        "topic_counts": {
+          "current_affairs": 2,
+          "entertainment": 3,
+          "sports": 3
+        },
+        "hb_counts": {
+          "H": 7,
+          "B": 1
+        },
+        "mix_penalty": 16.0,
+        "relaxed_mix": true,
+        "intersections": 8
+      }
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-first-2026-12-30-r1",
+  "news_date": "2026-12-30",
+  "grid": [
+    "####GUCCI",
+    "###R#K#O#",
+    "#F#A#R#V#",
+    "BRISBANE#",
+    "#Y#H#I#N#",
+    "###F#N#T#",
+    "##ROGEN##",
+    "###R#####",
+    "#ANDERSON"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "GUCCI",
+      "clue": "Luxury fashion brand whose CEO recently caused a public relations disaster",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+        "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "UKRAINE",
+      "clue": "Country where AI agents were used in a scam to lure men to the frontline",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AI agents could be tasked with running disinformation drives, experts warn",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "COVENT",
+      "clue": "London district where a Traitors live experience is located in an office space",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Secret Genius of The Traitors review – so pointless even Hannah Fry asks ‘how has this ended up being my job?’",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/the-secret-genius-of-the-traitors-review-so-pointless-even-hannah-fry-asks-how-has-this-ended-up-being-my-job",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "RASHFORD",
+      "clue": "Manchester United forward who scored in consecutive matches",
+      "topic": "sports",
+      "source": {
+        "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
+        "url": "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "FRY",
+      "clue": "Mathematician who analysed the science behind a reality show",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Hannah Fry reveals the knotty science behind The Traitors",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/tv-tonight-hannah-fry-reveals-the-knotty-science-behind-the-traitors",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "BRISBANE",
+      "clue": "Australian city where England toiled in the field for over 117 overs last December",
+      "topic": "sports",
+      "source": {
+        "title": "England ready to take action for decider and avoid repeat of Centurion struggles",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/england-south-africa-cricket-series",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "ROGEN",
+      "clue": "Actor whose mother defended him against a novelist's critique",
+      "topic": "entertainment",
+      "source": {
+        "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+        "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "ANDERSON",
+      "clue": "Darts player aiming to become the oldest ever world champion",
+      "topic": "sports",
+      "source": {
+        "title": "Gary Anderson’s vintage display sets up blockbuster clash with Ross Smith",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "RASHFORD"
+        },
+        {
+          "word": "7A",
+          "guess": "ROGEN"
+        },
+        {
+          "word": "8A",
+          "guess": "ANDERSON"
+        },
+        {
+          "word": "6A",
+          "guess": "BRISBANE"
+        },
+        {
+          "word": "5D",
+          "guess": "FRY"
+        },
+        {
+          "word": "1A",
+          "guess": "GUCCI"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "ROGEN"
+        },
+        {
+          "word": "1A",
+          "guess": "GUCCI"
+        },
+        {
+          "word": "3D",
+          "guess": "COVENT"
+        },
+        {
+          "word": "6A",
+          "guess": "ADELAIDE"
+        },
+        {
+          "word": "8A",
+          "guess": "ANDERSON"
+        },
+        {
+          "word": "5D",
+          "guess": "FRY"
+        },
+        {
+          "word": "2D",
+          "guess": "UKRAINE"
+        },
+        {
+          "word": "4D",
+          "guess": "RASHFORD"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "UKRAINE"
+        },
+        {
+          "word": "1A",
+          "guess": "GUCCI"
+        },
+        {
+          "word": "7A",
+          "guess": "ROGEN"
+        },
+        {
+          "word": "3D",
+          "guess": "CAMDEN"
+        },
+        {
+          "word": "4D",
+          "guess": "RASHFORD"
+        },
+        {
+          "word": "6A",
+          "guess": "ADELAIDE"
+        },
+        {
+          "word": "5D",
+          "guess": "FRY"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

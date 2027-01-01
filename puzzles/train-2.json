@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-2",
+  "news_date": "2026-12-23",
+  "grid": [
+    "#QUARTILE",
+    "R###A###A",
+    "A###H###S",
+    "WERWULF#T",
+    "H###L###W",
+    "I####S##O",
+    "D###LAZIO",
+    "E####K##D",
+    "##SENATE#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "QUARTILE",
+      "clue": "Statistical segment used to compare the wages of the lowest-paid workers in California and West Virginia.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
+        "url": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "RAHUL",
+      "clue": "Indian cricketer who averaged 76 in Test matches during the 2026 calendar year.",
+      "topic": "sports",
+      "source": {
+        "title": "The men’s Test cricket team of the year: from KL Rahul to Mohammad Abbas",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/mens-test-cricket-team-of-the-year-2026",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "EASTWOOD",
+      "clue": "Legendary Hollywood actor and director who passed away at the age of 96.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Overnight stardom can be harmful to your mental health’: Clint Eastwood – a life in quotes",
+        "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-life-in-quotes",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "RAWHIDE",
+      "clue": "Western TV series that served as a 'great training ground' for a young Clint Eastwood.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
+        "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "WERWULF",
+      "clue": "Robert Eggers' folk-horror film featuring a man suffering from lycanthropy in medieval England.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Werwulf review – Robert Eggers’ muddy, bloody folk-horror rampages through medieval England",
+        "url": "https://www.theguardian.com/film/2026/dec/23/werwulf-movie-review-robert-eggers-aaron-taylor-johnson-lily-rose-depp-willem-dafoe",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "answer": "SAKA",
+      "clue": "Arsenal forward currently sidelined with a thigh injury sustained against Bayern Munich.",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
+        "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "LAZIO",
+      "clue": "Italian football club that finished 2026 as the only undefeated team in Europe's top five leagues.",
+      "topic": "sports",
+      "source": {
+        "title": "‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory",
+        "url": "https://www.theguardian.com/football/2026/dec/23/lazio-revival-gennaro-gattuso-supercoppa-italiana-inter",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "SENATE",
+      "clue": "Elected chamber proposed by Andy Burnham to replace the current House of Lords.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "More than 80 peers attended fewer than 10% of Lords sittings this year and eight none at all",
+        "url": "https://www.theguardian.com/politics/2026/dec/23/house-of-lords-peers-sittings-attendance-burnham-elected-senate",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "LAZIO"
+        },
+        {
+          "word": "2D",
+          "guess": "RAHUL"
+        },
+        {
+          "word": "1A",
+          "guess": "MEDIANTA"
+        },
+        {
+          "word": "5A",
+          "guess": "WERWULF"
+        },
+        {
+          "word": "6D",
+          "guess": "SASA"
+        },
+        {
+          "word": "8A",
+          "guess": "SENATE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "MAVERIK"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "RAWHIDE"
+        },
+        {
+          "word": "3D",
+          "guess": "EASTWOOD"
+        },
+        {
+          "word": "5A",
+          "guess": "WERWULF"
+        },
+        {
+          "word": "7A",
+          "guess": "NAPOL"
+        },
+        {
+          "word": "1A",
+          "guess": "QUINTILE"
+        },
+        {
+          "word": "6D",
+          "guess": "SAKA"
+        },
+        {
+          "word": "8A",
+          "guess": "SENATE"
+        },
+        {
+          "word": "2D",
+          "guess": "NITIN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "QUARTILE"
+        },
+        {
+          "word": "8A",
+          "guess": "SENATE"
+        },
+        {
+          "word": "7A",
+          "guess": "INTER"
+        },
+        {
+          "word": "3D",
+          "guess": "EASTWOOD"
+        },
+        {
+          "word": "6D",
+          "guess": "ENKA"
+        },
+        {
+          "word": "2D",
+          "guess": "RISHI"
+        },
+        {
+          "word": "5A",
+          "guess": "WERWULF"
+        },
+        {
+          "word": "4D",
+          "guess": "RAWHIDE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

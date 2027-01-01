@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-first-2026-12-29-r2",
+  "news_date": "2026-12-29",
+  "grid": [
+    "MITCHELL#",
+    "##U######",
+    "P#R###A#B",
+    "U#N###V#R",
+    "PUTIN#A#E",
+    "P#A###T#W",
+    "Y#BINFACE",
+    "##L###R#R",
+    "TREMOR##S"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "MITCHELL",
+      "clue": "Hawthorn coach who paid tribute to Jarman Impey",
+      "topic": "sports",
+      "source": {
+        "title": "Hawthorn AFL player Jarman Impey dies in boating accident on Murray River",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "TURNTABLE",
+      "clue": "Device used to play a favorite album bought in Margate",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Hasn’t been off my turntable’: readers’ best albums of the year",
+        "url": "https://www.theguardian.com/music/2026/dec/29/readers-best-albums-of-the-year-music-2026",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "PUPPY",
+      "clue": "Young canine resident recently unveiled by the Vatican",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Vatican publishes photos of new papal puppy Max",
+        "url": "https://www.theguardian.com/world/2026/dec/29/vatican-photos-papal-puppy-max-pope-leo",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "AVATAR",
+      "clue": "Digital representation created to speak for a tech mogul",
+      "topic": "entertainment",
+      "source": {
+        "title": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
+        "url": "https://www.theguardian.com/film/2026/dec/29/30-films-to-look-forward-to-in-2027",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "BREWERS",
+      "clue": "Milwaukee baseball team that won the 2026 World Series",
+      "topic": "sports",
+      "source": {
+        "title": "US sports in 2026 showcased on-field magic … and a creeping fear of the outside world",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/us-sports-2026",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "PUTIN",
+      "clue": "Russian president who apologized for a missile incursion",
+      "topic": "current_affairs",
+      "source": {
+        "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+        "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "BINFACE",
+      "clue": "Political candidate who ran for MP in Clacton",
+      "topic": "entertainment",
+      "source": {
+        "title": "Low-budget vagina! Richard E Grant’s gaffe! It’s the most jaw-dropping TV moments of 2026",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/best-shocking-tv-moments-2026",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "TREMOR",
+      "clue": "Physical symptom mentioned in a touching drama about a teacher's diagnosis",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Rhys Ifans and Laura Linney star in a deeply touching Parkinson’s story",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/tv-tonight-rhys-ifans-and-laura-linney-star-in-a-deeply-touching-parkinsons-story",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MITCHELL"
+        },
+        {
+          "word": "5D",
+          "guess": "BREWERS"
+        },
+        {
+          "word": "3D",
+          "guess": "PUPPY"
+        },
+        {
+          "word": "2D",
+          "guess": "TURNTABLE"
+        },
+        {
+          "word": "6A",
+          "guess": "PUTIN"
+        },
+        {
+          "word": "7A",
+          "guess": "FARRAGE"
+        },
+        {
+          "word": "8A",
+          "guess": "TREMOR"
+        },
+        {
+          "word": "4D",
+          "guess": "AVATAR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "TREMOR"
+        },
+        {
+          "word": "2D",
+          "guess": "TURNTABLE"
+        },
+        {
+          "word": "1A",
+          "guess": "MITCHELL"
+        },
+        {
+          "word": "4D",
+          "guess": "AVATAR"
+        },
+        {
+          "word": "3D",
+          "guess": "PUPPY"
+        },
+        {
+          "word": "5D",
+          "guess": "BREWERS"
+        },
+        {
+          "word": "7A",
+          "guess": "BINFACE"
+        },
+        {
+          "word": "6A",
+          "guess": "PUTIN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "PUPPY"
+        },
+        {
+          "word": "6A",
+          "guess": "PUTIN"
+        },
+        {
+          "word": "8A",
+          "guess": "TREMOR"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "AVATAR"
+        },
+        {
+          "word": "5D",
+          "guess": "BREWERS"
+        },
+        {
+          "word": "1A",
+          "guess": "MITCHELL"
+        },
+        {
+          "word": "2D",
+          "guess": "TURNTABLE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

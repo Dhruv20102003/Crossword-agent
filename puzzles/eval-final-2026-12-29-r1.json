@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-final-2026-12-29-r1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "##G#####G",
+    "#MIDSOMER",
+    "##B#####A",
+    "##B##S##N",
+    "CASTRO##T",
+    "U####R###",
+    "R##M#K###",
+    "RYBAKINA#",
+    "Y##X#N###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "GIBBS",
+      "clue": "Detroit Lions running back who scored two touchdowns in a win against the New York Giants.",
+      "topic": "sports",
+      "source": {
+        "title": "JJ McCarthy set for tests on injured thumb after exiting Giants’ loss to Lions",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/detroit-lions-new-york-giants-jahmyr-gibbs-monday-night-football",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "GRANT",
+      "clue": "Actor who accidentally revealed his traitor status on a reality television show.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Low-budget vagina! Richard E Grant’s gaffe! It’s the most jaw-dropping TV moments of 2026",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/best-shocking-tv-moments-2026",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "MIDSOMER",
+      "clue": "Long-running British detective series featuring DCI Barnaby.",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Rhys Ifans and Laura Linney star in a deeply touching Parkinson’s story",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/tv-tonight-rhys-ifans-and-laura-linney-star-in-a-deeply-touching-parkinsons-story",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "SORKIN",
+      "clue": "Writer of the cable news drama that explored the romanticized nature of journalism.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Aaron Sorkin’s The Newsroom was deeply romantic about journalism – and would be ‘impossible to do now’",
+        "url": "https://www.theguardian.com/culture/2026/dec/30/aaron-sorkin-the-newsroom-hbo-journalism-series-review",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "CASTRO",
+      "clue": "Revolutionary leader whose brother Raúl succeeded him as president of Cuba.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "What next for Cuba’s government and could Trump’s attack backfire? What you need to know",
+        "url": "https://www.theguardian.com/world/2026/dec/29/what-next-cuba-government-usa-trump-miguel-diaz-canel",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "CURRY",
+      "clue": "Golden State basketball star who remains a key figure as the Warriors acquire Anthony Davis.",
+      "topic": "sports",
+      "source": {
+        "title": "Can Anthony Davis give Steph Curry and the Warriors one last shot at an NBA title?",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/anthony-davis-trade-golden-state-warriors-steph-curry-draymond-green-nba-analysis",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 7,
+      "col": 4,
+      "answer": "MAX",
+      "clue": "White chow chow puppy recently introduced as a resident of the Vatican.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Vatican publishes photos of new papal puppy Max",
+        "url": "https://www.theguardian.com/world/2026/dec/29/vatican-photos-papal-puppy-max-pope-leo",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "RYBAKINA",
+      "clue": "Tennis player who claimed a pair of grand slams in 2026 by winning in Australia and the US.",
+      "topic": "sports",
+      "source": {
+        "title": "US sports in 2026 showcased on-field magic … and a creeping fear of the outside world",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/us-sports-2026",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "CURRY"
+        },
+        {
+          "word": "1D",
+          "guess": "GIBBS"
+        },
+        {
+          "word": "3A",
+          "guess": "MIDSOMER"
+        },
+        {
+          "word": "7A",
+          "guess": "RYBAKINA"
+        },
+        {
+          "word": "5A",
+          "guess": "CASTRO"
+        },
+        {
+          "word": "6D",
+          "guess": "MAX"
+        },
+        {
+          "word": "2D",
+          "guess": "GRANT"
+        },
+        {
+          "word": "4D",
+          "guess": "SORKIN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "MIDSOMER"
+        },
+        {
+          "word": "4D",
+          "guess": "SORKIN"
+        },
+        {
+          "word": "7A",
+          "guess": "SABALENK"
+        },
+        {
+          "word": "5A",
+          "guess": "CASTRO"
+        },
+        {
+          "word": "1D",
+          "guess": "GIANN"
+        },
+        {
+          "word": "5D",
+          "guess": "CURRY"
+        },
+        {
+          "word": "2D",
+          "guess": "GRANT"
+        },
+        {
+          "word": "6D",
+          "guess": "MAX"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "CASTRO"
+        },
+        {
+          "word": "1D",
+          "guess": "GIBBS"
+        },
+        {
+          "word": "3A",
+          "guess": "MIDSOMER"
+        },
+        {
+          "word": "5D",
+          "guess": "CURRY"
+        },
+        {
+          "word": "7A",
+          "guess": "DJOKOVIC"
+        },
+        {
+          "word": "4D",
+          "guess": "SORKIN"
+        },
+        {
+          "word": "6D",
+          "guess": "MAX"
+        },
+        {
+          "word": "2D",
+          "guess": "GRANT"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

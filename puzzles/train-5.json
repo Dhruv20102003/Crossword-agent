@@ -1,0 +1,232 @@
+{
+  "puzzle_id": "train-5",
+  "news_date": "2026-12-26",
+  "grid": [
+    "##DIESEL#",
+    "##A###G##",
+    "##V#S#A##",
+    "CHINA#N##",
+    "##E#D###H",
+    "#TSHIUNZA",
+    "####K###W",
+    "RODRIGO#K",
+    "########E"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "DIESEL",
+      "clue": "Refined petroleum product whose rising cost contributed to significant inflation throughout 2026.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+        "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "DAVIES",
+      "clue": "Icehouse musician who discussed his songwriting process and his love for Pink Floyd.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Iva Davies from Icehouse: ‘It was extraordinary after 30-odd years to meet Robert from Poland!’",
+        "url": "https://www.theguardian.com/culture/2026/dec/27/iva-davies-from-icehouse-meets-fan-robert-from-poland",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "EGAN",
+      "clue": "Hull player who scored a controversial equaliser against Liverpool while an opponent was off the pitch.",
+      "topic": "sports",
+      "source": {
+        "title": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
+        "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "SADIKI",
+      "clue": "Sunderland player whose 70th-minute strike condemned Everton to a damaging defeat.",
+      "topic": "sports",
+      "source": {
+        "title": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win",
+        "url": "https://www.theguardian.com/football/2026/dec/26/everton-sunderland-premier-league-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "CHINA",
+      "clue": "Nation attempting to reverse a record-low birthrate by investing in state-regulated childcare.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "China hopes boosting childcare will address looming demographic crisis",
+        "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "HAWKE",
+      "clue": "Actor who stars as Lee Raybon in the detective series The Lowdown.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Lowdown review – can someone please shower Ethan Hawke with all the awards?",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-lowdown-review-can-someone-please-shower-ethan-hawke-with-all-the-awards",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "TSHIUNZA",
+      "clue": "Sale forward who received a red card during a heated match against Gloucester.",
+      "topic": "sports",
+      "source": {
+        "title": "Gloucester roar into Prem top four after red mist descends on Sale",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/sale-gloucester-prem-rugby-union-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "RODRIGO",
+      "clue": "Pop star whose song about love was highlighted by a reader as a 2026 favourite.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Guide #275: Don’t listen to us – these are your favourite films, music and TV of 2026",
+        "url": "https://www.theguardian.com/culture/2026/dec/22/dont-listen-to-us-these-are-your-favourite-films-music-and-tv-of-2026",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "SADIKI"
+        },
+        {
+          "word": "6A",
+          "guess": "LLEWELLY"
+        },
+        {
+          "word": "1A",
+          "guess": "PETROL"
+        },
+        {
+          "word": "2D",
+          "guess": "ORAN"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 1
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "OUTKAST"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "HAWKE"
+        },
+        {
+          "word": "4A",
+          "guess": "CHINA"
+        },
+        {
+          "word": "1A",
+          "guess": "PETROL"
+        },
+        {
+          "word": "2D",
+          "guess": "EGAN"
+        },
+        {
+          "word": "3D",
+          "guess": "SADIKI"
+        },
+        {
+          "word": "6A",
+          "guess": "VANDAMME"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "CHINA"
+        },
+        {
+          "word": "1A",
+          "guess": "DIESEL"
+        },
+        {
+          "word": "1D",
+          "guess": "DAVIES"
+        },
+        {
+          "word": "2D",
+          "guess": "EGAN"
+        },
+        {
+          "word": "3D",
+          "guess": "SADIKI"
+        },
+        {
+          "word": "6A",
+          "guess": "SARACENS"
+        },
+        {
+          "word": "5D",
+          "guess": "HAWKE"
+        },
+        {
+          "word": "7A",
+          "guess": "DUALIPA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

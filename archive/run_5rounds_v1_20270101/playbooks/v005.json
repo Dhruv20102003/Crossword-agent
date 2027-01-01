@@ -1,0 +1,25 @@
+{
+  "version": 5,
+  "hb_by_topic": {
+    "sports": {
+      "H": 1,
+      "B": 1
+    },
+    "entertainment": {
+      "H": 4,
+      "B": 0
+    },
+    "current_affairs": {
+      "H": 2,
+      "B": 0
+    }
+  },
+  "clue_directness": "direct",
+  "lessons": [
+    "Write concise, natural crossword clues grounded directly in the day's news.",
+    "Favor well-known names, places, and concepts over obscure jargon.",
+    "Include clear topic cues so an informed reader can reason toward the answer."
+  ],
+  "good_examples": [],
+  "bad_examples": []
+}

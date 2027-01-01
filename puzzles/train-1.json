@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-1",
+  "news_date": "2026-12-22",
+  "grid": [
+    "##DUDLEY#",
+    "#######I#",
+    "S#CHELSEA",
+    "T##M###L#",
+    "E##R#M#D#",
+    "W#ACTOR##",
+    "A####L###",
+    "REFEREE##",
+    "T########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "DUDLEY",
+      "clue": "Borough that granted freedom to Jude Bellingham",
+      "topic": "sports",
+      "source": {
+        "title": "Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony",
+        "url": "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "YIELD",
+      "clue": "Financial metric for UK 10-year gilts that fell to little more than 5% by last week.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK borrows less than expected in November as debt interest rates fall",
+        "url": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "STEWART",
+      "clue": "Actor who read all 154 of Shakespeare's sonnets during the pandemic",
+      "topic": "entertainment",
+      "source": {
+        "title": "Letter: Sir Patrick Stewart obituary",
+        "url": "https://www.theguardian.com/culture/2026/dec/22/letter-sir-patrick-stewart-obituary",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "CHELSEA",
+      "clue": "Club that re-signed Sam Kerr from Gotham FC",
+      "topic": "sports",
+      "source": {
+        "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
+        "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "HMRC",
+      "clue": "Tax office reprimanded for failing to secure data",
+      "topic": "current_affairs",
+      "source": {
+        "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+        "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "MOLE",
+      "clue": "Teenage diarist played by Oliver Savell on BBC One",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Oliver Savell is fantastic as teenage diarist Adrian Mole",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/tv-tonight-oliver-savell-is-fantastic-as-teenage-diarist-adrian-mole",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "ACTOR",
+      "clue": "Profession of the protagonist in the show Bait, who is desperate to land the role of James Bond.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I taught Patrick Stewart the word bloodclaat!’ Riz Ahmed on his wickedly funny hit show",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/riz-ahmed-interview-bait-patrick-stewart",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "REFEREE",
+      "clue": "Official whose profile management and body language around big decisions are analyzed in FA performance camps.",
+      "topic": "sports",
+      "source": {
+        "title": "The intense FA camps turning young ‘hobby referees’ into future professionals",
+        "url": "https://www.theguardian.com/football/2026/dec/22/football-association-referees-camp-premier-league",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "CHELSEA"
+        },
+        {
+          "word": "8A",
+          "guess": "REFUMEE"
+        },
+        {
+          "word": "1A",
+          "guess": "DUDLEY"
+        },
+        {
+          "word": "7A",
+          "guess": "ACTOR"
+        },
+        {
+          "word": "5D",
+          "guess": "HMRC"
+        },
+        {
+          "word": "6D",
+          "guess": "MOLE"
+        },
+        {
+          "word": "2D",
+          "guess": "YIELD"
+        },
+        {
+          "word": "3D",
+          "guess": "JACKMAN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "ACTOR"
+        },
+        {
+          "word": "3D",
+          "guess": "STEWART"
+        },
+        {
+          "word": "6D",
+          "guess": "MOLE"
+        },
+        {
+          "word": "1A",
+          "guess": "DUDLEY"
+        },
+        {
+          "word": "4A",
+          "guess": "CHELSEA"
+        },
+        {
+          "word": "8A",
+          "guess": "REFEREE"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "YIELD"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "HMRC"
+        },
+        {
+          "word": "2D",
+          "guess": "YIELD"
+        },
+        {
+          "word": "1A",
+          "guess": "DUDLEY"
+        },
+        {
+          "word": "6D",
+          "guess": "MOLE"
+        },
+        {
+          "word": "4A",
+          "guess": "CHELSEA"
+        },
+        {
+          "word": "7A",
+          "guess": "ACTOR"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "REFEREE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

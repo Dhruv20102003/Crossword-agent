@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-first-2026-12-29-r1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#B##B###B",
+    "#A##RULLI",
+    "PRICE###L",
+    "#K##W#P#L",
+    "#L##E#R#Y",
+    "NEWSROOM#",
+    "#Y##S#T##",
+    "######O##",
+    "##PUTIN##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "BARKLEY",
+      "clue": "Former NBA star who nicknamed Anthony Davis Street Clothes",
+      "topic": "sports",
+      "source": {
+        "title": "Can Anthony Davis give Steph Curry and the Warriors one last shot at an NBA title?",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/anthony-davis-trade-golden-state-warriors-steph-curry-draymond-green-nba-analysis",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "BREWERS",
+      "clue": "Milwaukee baseball team that won the 2026 World Series",
+      "topic": "sports",
+      "source": {
+        "title": "US sports in 2026 showcased on-field magic … and a creeping fear of the outside world",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/us-sports-2026",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "BILLY",
+      "clue": "Scottish comedian who starred as a shipyard worker in a 1976 Play for Today drama.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Peter McDougall obituary",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/peter-mcdougall-obituary",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "RULLI",
+      "clue": "Argentinian goalkeeper who replaced Donnarumma at Manchester City",
+      "topic": "sports",
+      "source": {
+        "title": "Donnarumma’s yips leave reluctant Maresca with no choice but to act",
+        "url": "https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "PRICE",
+      "clue": "Soprano who was the first Black singer to lead an opera on US TV",
+      "topic": "entertainment",
+      "source": {
+        "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
+        "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "PROTON",
+      "clue": "Name of the purebred white Arabian horse kept at the papal vacation residence.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Vatican publishes photos of new papal puppy Max",
+        "url": "https://www.theguardian.com/world/2026/dec/29/vatican-photos-papal-puppy-max-pope-leo",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "NEWSROOM",
+      "clue": "Aaron Sorkin drama set in a cable news channel",
+      "topic": "entertainment",
+      "source": {
+        "title": "Aaron Sorkin’s The Newsroom was deeply romantic about journalism – and would be ‘impossible to do now’",
+        "url": "https://www.theguardian.com/culture/2026/dec/30/aaron-sorkin-the-newsroom-hbo-journalism-series-review",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "PUTIN",
+      "clue": "Russian leader who apologized for a missile incursion",
+      "topic": "current_affairs",
+      "source": {
+        "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+        "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BARKLEY"
+        },
+        {
+          "word": "4A",
+          "guess": "RULLI"
+        },
+        {
+          "word": "2D",
+          "guess": "BREWERS"
+        },
+        {
+          "word": "3D",
+          "guess": "MCDOW"
+        },
+        {
+          "word": "5A",
+          "guess": "PRICE"
+        },
+        {
+          "word": "8A",
+          "guess": "PUTIN"
+        },
+        {
+          "word": "7A",
+          "guess": "NEWSROOM"
+        },
+        {
+          "word": "6D",
+          "guess": "ORAZIO"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "NEWSROOM"
+        },
+        {
+          "word": "5A",
+          "guess": "PRICE"
+        },
+        {
+          "word": "3D",
+          "guess": "MCGEE"
+        },
+        {
+          "word": "8A",
+          "guess": "PUTIN"
+        },
+        {
+          "word": "1D",
+          "guess": "BARKLEY"
+        },
+        {
+          "word": "2D",
+          "guess": "BREWERS"
+        },
+        {
+          "word": "4A",
+          "guess": "RODRI"
+        },
+        {
+          "word": "6D",
+          "guess": "BAJAZO"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "NEWSROOM"
+        },
+        {
+          "word": "6D",
+          "guess": "PROTON"
+        },
+        {
+          "word": "8A",
+          "guess": "PUTIN"
+        },
+        {
+          "word": "3D",
+          "guess": "CONNO"
+        },
+        {
+          "word": "4A",
+          "guess": "CABAY"
+        },
+        {
+          "word": "5A",
+          "guess": "PRICE"
+        },
+        {
+          "word": "1D",
+          "guess": "BARKLEY"
+        },
+        {
+          "word": "2D",
+          "guess": "BREWERS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

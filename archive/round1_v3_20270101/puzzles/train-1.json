@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-1",
+  "news_date": "2026-12-22",
+  "grid": [
+    "###HMRC##",
+    "##J###O##",
+    "##U#C#R##",
+    "D#M#H#E#J",
+    "U#A#E#N#A",
+    "DONALDSON",
+    "L#J#S#W#S",
+    "E#I#E#E#E",
+    "Y##BAIT#N"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "HMRC",
+      "clue": "Tax agency reprimanded for failing to inform millions of people about a data breach.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+        "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "CORENSWET",
+      "clue": "Actor who plays the lead in the sports drama Mr Irrelevant",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mr Irrelevant review – David Corenswet sports drama has heft and heart",
+        "url": "https://www.theguardian.com/film/2026/dec/22/mr-irrelevant-movie-review-david-corenswet",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "JUMANJI",
+      "clue": "Film franchise featuring Dwayne Johnson as Smolder Bravestone",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jumanji: Open World review – final time around the block for Dwayne Johnson’s rumble in the jungle",
+        "url": "https://www.theguardian.com/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "CHELSEA",
+      "clue": "Women's Super League club that re-signed Sam Kerr",
+      "topic": "sports",
+      "source": {
+        "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
+        "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "DUDLEY",
+      "clue": "West Midlands borough that granted freedom to Jude Bellingham",
+      "topic": "sports",
+      "source": {
+        "title": "Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony",
+        "url": "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "JANSEN",
+      "clue": "South African cricketer compared to basketball star Victor Wembanyama",
+      "topic": "sports",
+      "source": {
+        "title": "‘People ask me, do I play basketball?’ South Africa’s Marco Jansen on his towering presence and tough upbringing",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/south-africa-marco-jansen-cricket-england-test-series",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "DONALDSON",
+      "clue": "Former MP jailed for 15 years for historic child sexual abuse",
+      "topic": "current_affairs",
+      "source": {
+        "title": "No evidence UUP was aware of Jeffrey Donaldson’s child sexual abuse, internal investigation finds",
+        "url": "https://www.theguardian.com/society/2026/dec/22/uup-jeffrey-donaldson-child-sexual-abuse-internal-investigation",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "BAIT",
+      "clue": "Riz Ahmed's hit show about an actor's desperate attempt to land the role of James Bond",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I taught Patrick Stewart the word bloodclaat!’ Riz Ahmed on his wickedly funny hit show",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/riz-ahmed-interview-bait-patrick-stewart",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "HMRC"
+        },
+        {
+          "word": "2D",
+          "guess": "CORENSWET"
+        },
+        {
+          "word": "5D",
+          "guess": "DUDLEY"
+        },
+        {
+          "word": "3D",
+          "guess": "JUMANJI"
+        },
+        {
+          "word": "4D",
+          "guess": "CHELSEA"
+        },
+        {
+          "word": "6D",
+          "guess": "JANSEN"
+        },
+        {
+          "word": "8A",
+          "guess": "NAIT"
+        },
+        {
+          "word": "7A",
+          "guess": "DONALDSON"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "BAIT"
+        },
+        {
+          "word": "2D",
+          "guess": "CORENSNEW"
+        },
+        {
+          "word": "3D",
+          "guess": "JUMANJI"
+        },
+        {
+          "word": "1A",
+          "guess": "HMRC"
+        },
+        {
+          "word": "7A",
+          "guess": "DONALDSON"
+        },
+        {
+          "word": "4D",
+          "guess": "CHELSEA"
+        },
+        {
+          "word": "5D",
+          "guess": "DUDLEY"
+        },
+        {
+          "word": "6D",
+          "guess": "JANSEN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "HMRC"
+        },
+        {
+          "word": "7A",
+          "guess": "DONALDSON"
+        },
+        {
+          "word": "8A",
+          "guess": "SHAG"
+        },
+        {
+          "word": "6D",
+          "guess": "JANSEN"
+        },
+        {
+          "word": "5D",
+          "guess": "DUDLEY"
+        },
+        {
+          "word": "3D",
+          "guess": "JUMANJI"
+        },
+        {
+          "word": "4D",
+          "guess": "CHELSEA"
+        },
+        {
+          "word": "2D",
+          "guess": "CORENSWET"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

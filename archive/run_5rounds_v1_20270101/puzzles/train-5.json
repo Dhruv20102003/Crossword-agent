@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "train-5",
+  "news_date": "2026-12-26",
+  "grid": [
+    "SPARTA##S",
+    "L#####F#T",
+    "A#TULSA#A",
+    "P#####N#K",
+    "S##C##T#E",
+    "T##RIVALS",
+    "I##A##S##",
+    "CEASEFIRE",
+    "K##H##A##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "SPARTA",
+      "clue": "Ancient city-state whose way of life Fulham's manager claimed to embody",
+      "topic": "sports",
+      "source": {
+        "title": "Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin",
+        "url": "https://www.theguardian.com/football/2026/dec/26/fulham-brighton-premier-league-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "SLAPSTICK",
+      "clue": "Word used to describe the clumsy start to South Africa's innings",
+      "topic": "sports",
+      "source": {
+        "title": "England seize upper hand against South Africa in second Test despite Bavuma defiance",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/england-seize-upper-hand-against-south-africa-in-second-test-despite-bavuma-defiance",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "STAKES",
+      "clue": "Metal boundary markers that caused an injury to the England cricket captain",
+      "topic": "sports",
+      "source": {
+        "title": "Ground staff remove boundary stakes after injury to England captain Joe Root",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/ground-staff-remove-boundary-stakes-injury-england-captain-joe-root-south-africa-cricket-second-test",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "FANTASIA",
+      "clue": "Animated film that introduced Iva Davies to Edvard Grieg",
+      "topic": "entertainment",
+      "source": {
+        "title": "Iva Davies from Icehouse: ‘It was extraordinary after 30-odd years to meet Robert from Poland!’",
+        "url": "https://www.theguardian.com/culture/2026/dec/27/iva-davies-from-icehouse-meets-fan-robert-from-poland",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "TULSA",
+      "clue": "City that serves as the central location for the show The Lowdown",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Lowdown review – can someone please shower Ethan Hawke with all the awards?",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-lowdown-review-can-someone-please-shower-ethan-hawke-with-all-the-awards",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "CRASH",
+      "clue": "Economic threat involving the potential deflation of a tech bubble",
+      "topic": "current_affairs",
+      "source": {
+        "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+        "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "RIVALS",
+      "clue": "Show that features a fictionalised version of the mid-80s festive period",
+      "topic": "entertainment",
+      "source": {
+        "title": "Boxing Day TV: David Suchet stars in the fun Ludwig Christmas special",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/boxing-day-tv-david-suchet-stars-in-the-fun-ludwig-christmas-special",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "CEASEFIRE",
+      "clue": "48-hour period of peace in Ukraine that Moscow ignored",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+        "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "STAKES"
+        },
+        {
+          "word": "1A",
+          "guess": "SPARTA"
+        },
+        {
+          "word": "1D",
+          "guess": "SLAPSTICK"
+        },
+        {
+          "word": "5D",
+          "guess": "INFLA"
+        },
+        {
+          "word": "6A",
+          "guess": "LUDWIG"
+        },
+        {
+          "word": "4A",
+          "guess": "PERTH"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "RIVALS"
+        },
+        {
+          "word": "3D",
+          "guess": "FANTASIA"
+        },
+        {
+          "word": "4A",
+          "guess": "TULSA"
+        },
+        {
+          "word": "5D",
+          "guess": "INFLA"
+        },
+        {
+          "word": "1A",
+          "guess": "SPARTA"
+        },
+        {
+          "word": "1D",
+          "guess": "STUMBLING"
+        },
+        {
+          "word": "2D",
+          "guess": "PIVOTS"
+        },
+        {
+          "word": "7A",
+          "guess": "NEOLITICS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "INFLA"
+        },
+        {
+          "word": "4A",
+          "guess": "MIAMI"
+        },
+        {
+          "word": "7A",
+          "guess": "CEASEFIRE"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": "SPARTA"
+        },
+        {
+          "word": "6A",
+          "guess": "LUDWIG"
+        },
+        {
+          "word": "3D",
+          "guess": "PEERGINT"
+        },
+        {
+          "word": "1D",
+          "guess": "STUMBLING"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 2
+    }
+  ]
+}

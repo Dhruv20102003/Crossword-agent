@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-final-2026-12-29-r2",
+  "news_date": "2026-12-29",
+  "grid": [
+    "BREWERS##",
+    "######O#B",
+    "P#####R#R",
+    "R#I#M#K#A",
+    "INFLATION",
+    "C#A#X#N#C",
+    "E#N#####H",
+    "##STUBB##",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "BREWERS",
+      "clue": "Wisconsin-based baseball team that achieved their first World Series title in 2026.",
+      "topic": "sports",
+      "source": {
+        "title": "US sports in 2026 showcased on-field magic … and a creeping fear of the outside world",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/us-sports-2026",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "SORKIN",
+      "clue": "Writer of the cable news drama The Newsroom.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Aaron Sorkin’s The Newsroom was deeply romantic about journalism – and would be ‘impossible to do now’",
+        "url": "https://www.theguardian.com/culture/2026/dec/30/aaron-sorkin-the-newsroom-hbo-journalism-series-review",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "BRANCH",
+      "clue": "Lions defender whose collision with an opposing quarterback resulted in a concussion.",
+      "topic": "sports",
+      "source": {
+        "title": "JJ McCarthy set for tests on injured thumb after exiting Giants’ loss to Lions",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/detroit-lions-new-york-giants-jahmyr-gibbs-monday-night-football",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "PRICE",
+      "clue": "Soprano who became the first Black singer to perform a leading opera role on US television.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
+        "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "IFANS",
+      "clue": "Welsh actor starring in a touching drama about a Parkinson’s diagnosis.",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Rhys Ifans and Laura Linney star in a deeply touching Parkinson’s story",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/tv-tonight-rhys-ifans-and-laura-linney-star-in-a-deeply-touching-parkinsons-story",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "MAX",
+      "clue": "White chow chow puppy recently acquired by the papal household.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Vatican publishes photos of new papal puppy Max",
+        "url": "https://www.theguardian.com/world/2026/dec/29/vatican-photos-papal-puppy-max-pope-leo",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "INFLATION",
+      "clue": "Economic metric that reached a three-year high in the US during May 2026.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
+        "url": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "STUBB",
+      "clue": "Finnish leader who received a phone call from the Russian president regarding a missile incursion.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+        "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BREWERS"
+        },
+        {
+          "word": "3D",
+          "guess": "BRANCH"
+        },
+        {
+          "word": "8A",
+          "guess": "STUBB"
+        },
+        {
+          "word": "6D",
+          "guess": "MAX"
+        },
+        {
+          "word": "2D",
+          "guess": "SORKIN"
+        },
+        {
+          "word": "7A",
+          "guess": "INFLATION"
+        },
+        {
+          "word": "5D",
+          "guess": "IFANS"
+        },
+        {
+          "word": "4D",
+          "guess": "PRICE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "IFANS"
+        },
+        {
+          "word": "1A",
+          "guess": "BREWERS"
+        },
+        {
+          "word": "2D",
+          "guess": "SORKIN"
+        },
+        {
+          "word": "4D",
+          "guess": "PRICE"
+        },
+        {
+          "word": "6D",
+          "guess": "MAX"
+        },
+        {
+          "word": "8A",
+          "guess": "STUBB"
+        },
+        {
+          "word": "7A",
+          "guess": "INFLATION"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "INFLATION"
+        },
+        {
+          "word": "8A",
+          "guess": "STUBB"
+        },
+        {
+          "word": "6D",
+          "guess": "MAX"
+        },
+        {
+          "word": "5D",
+          "guess": "IFANS"
+        },
+        {
+          "word": "2D",
+          "guess": "SORKIN"
+        },
+        {
+          "word": "1A",
+          "guess": "BREWERS"
+        },
+        {
+          "word": "3D",
+          "guess": "BARNES"
+        },
+        {
+          "word": "4D",
+          "guess": "PRICE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

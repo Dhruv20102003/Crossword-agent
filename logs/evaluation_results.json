@@ -1,0 +1,1176 @@
+{
+  "dates": [
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+  ],
+  "repeats": 2,
+  "first_playbook_version": 1,
+  "final_playbook_version": 4,
+  "summary": {
+    "first": {
+      "num_puzzles": 6,
+      "avg_score": 0.7889,
+      "avg_total_distance": 3.167,
+      "in_band_plays": 5,
+      "total_persona_plays": 18,
+      "in_band_share": 0.2778
+    },
+    "final": {
+      "num_puzzles": 6,
+      "avg_score": 0.8111,
+      "avg_total_distance": 2.833,
+      "in_band_plays": 5,
+      "total_persona_plays": 18,
+      "in_band_share": 0.2778
+    }
+  },
+  "delta": {
+    "avg_score": 0.0222,
+    "in_band_share": 0.0
+  },
+  "outcome": "improved",
+  "runs": {
+    "first": [
+      {
+        "puzzle_id": "eval-first-2026-12-28-r1",
+        "news_date": "2026-12-28",
+        "repeat": 1,
+        "playbook_version": 1,
+        "metrics": {
+          "score": 0.6667,
+          "total_distance": 5,
+          "in_band_count": 0,
+          "total_personas": 3,
+          "by_persona": {
+            "sports_fan": {
+              "words_solved": 8,
+              "gave_up": false,
+              "distance": 2,
+              "in_band": false,
+              "direction": "too_easy"
+            },
+            "entertainment_fan": {
+              "words_solved": 7,
+              "gave_up": false,
+              "distance": 1,
+              "in_band": false,
+              "direction": "too_easy"
+            },
+            "current_affairs_fan": {
+              "words_solved": 8,
+              "gave_up": false,
+              "distance": 2,
+              "in_band": false,
+              "direction": "too_easy"
+            }
+          },
+          "solve_rates_by_topic": {
+            "current_affairs": {
+              "solved": 6,
+              "attempts": 6,
+              "rate": 1.0
+            },
+            "entertainment": {
+              "solved": 9,
+              "attempts": 9,
+              "rate": 1.0
+            },
+            "sports": {
+              "solved": 8,
+              "attempts": 9,
+              "rate": 0.889
+            }
+          },
+          "solve_rates_by_hb": {
+            "B": {
+              "solved": 9,
+              "attempts": 9,
+              "rate": 1.0
+            },
+            "H": {
+              "solved": 14,
+              "attempts": 15,
+              "rate": 0.933
+            }
+          },
+          "solve_rates_by_topic_hb": {
+            "current_affairs:B": {
+              "solved": 3,
+              "attempts": 3,
+              "rate": 1.0
+            },
+            "current_affairs:H": {
+              "solved": 3,
+              "attempts": 3,
+              "rate": 1.0
+            },
+            "entertainment:B": {
+              "solved": 3,
+              "attempts": 3,
+              "rate": 1.0
+            },
+            "entertainment:H": {
+              "solved": 6,
+              "attempts": 6,
+              "rate": 1.0
+            },
+            "sports:B": {
+              "solved": 3,
+              "attempts": 3,
+              "rate": 1.0
+            },
+            "sports:H": {
+              "solved": 5,
+              "attempts": 6,
+              "rate": 0.833
+            }
+          }
+        }
+      },
+      {
+        "puzzle_id": "eval-first-2026-12-28-r2",
+        "news_date": "2026-12-28",
+        "repeat": 2,
+        "playbook_version": 1,
+        "metrics": {
+          "score": 0.6667,
+          "total_distance": 5,
+          "in_band_count": 0,
+          "total_personas": 3,
+          "by_persona": {
+            "sports_fan": {
+              "words_solved": 8,
+              "gave_up": false,
+              "distance": 2,
+              "in_band": false,
+              "direction": "too_easy"
+            },
+            "entertainment_fan": {
+              "words_solved": 8,
+              "gave_up": false,
+              "distance": 2,
+              "in_band": false,
+              "direction": "too_easy"
+            },
+            "current_affairs_fan": {
+              "words_solved": 7,
+              "gave_up": false,
+              "distance": 1,
+              "in_band": false,
+              "direction": "too_easy"
+            }
+          },
+          "solve_rates_by_topic": {
+            "current_affairs": {
+              "solved": 6,
+              "attempts": 6,
+              "rate": 1.0
+            },
+            "entertainment": {
+              "solved": 8,
+              "attempts": 9,
+              "rate": 0.889
+            },
+            "sports": {
+              "solved": 9,
+              "attempts": 9,
+              "rate": 1.0
+            }
+          },
+          "solve_rates_by_hb": {
+            "B": {
+              "solved": 8,
+              "attempts": 9,
+              "rate": 0.889
+            },
+            "H": {
+              "solved": 15,
+              "attempts": 15,
+              "rate": 1.0
+            }
+          },
+          "solve_rates_by_topic_hb": {
+            "current_affairs:B": {
+              "solved": 3,
+              "attempts": 3,
+              "rate": 1.0
+            },
+            "current_affairs:H": {
+              "solved": 3,
+              "attempts": 3,
+              "rate": 1.0
+            },
+            "entertainment:B": {
+              "solved": 2,
+              "attempts": 3,
+              "rate": 0.667
+            },
+            "entertainment:H": {
+              "solved": 6,
+              "attempts": 6,
+              "rate": 1.0
+            },
+            "sports:B": {
+              "solved": 3,
+              "attempts": 3,
+              "rate": 1.0
+            },
+            "sports:H": {
+              "solved": 6,
+              "attempts": 6,
+              "rate": 1.0
+            }
+          }
+        }
+      },
+      {
+        "puzzle_id": "eval-first-2026-12-29-r1",
+        "news_date": "2026-12-29",
+        "repeat": 1,
+        "playbook_version": 1,
+        "metrics": {
+          "score": 1.0,
+          "total_distance": 0,
+          "in_band_count": 3,
+          "total_personas": 3,
+          "by_persona": {
+            "sports_fan": {
+              "words_solved": 6,
+              "gave_up": false,
+              "distance": 0,
+              "in_band": true,
+              "direction": "on_target"
+            },
+            "entertainment_fan": {
+              "words_solved": 5,
+              "gave_up": false,
+              "distance": 0,
+              "in_band": true,
+              "direction": "on_target"
+            },
+            "current_affairs_fan": {
+              "words_solved": 6,
+              "gave_up": false,
+              "distance": 0,
+              "in_band": true,
+              "direction": "on_target"
+            }
+          },
+          "solve_rates_by_topic": {
+            "current_affairs": {
+              "solved": 4,
+              "attempts": 6,
+              "rate": 0.667
+            },
+            "entertainment": {
+              "solved": 6,
+              "attempts": 9,
+              "rate": 0.667
+            },
+            "sports": {
+              "solved": 7,
+              "attempts": 9,
+              "rate": 0.778
+            }
+          },
+          "solve_rates_by_hb": {
+            "B": {
+              "solved": 8,
+              "attempts": 15,
+              "rate": 0.533
+            },
+            "H": {
+              "solved": 9,
+              "attempts": 9,
+              "rate": 1.0
+            }
+          },
+          "solve_rates_by_topic_hb": {
+            "current_affairs:B": {
+              "solved": 1,
+              "attempts": 3,
+              "rate": 0.333
+            },
+            "current_affairs:H": {
+              "solved": 3,
+              "attempts": 3,
+              "rate": 1.0
+            },
+            "entertainment:B": {
+              "solved": 0,
+              "attempts": 3,
+              "rate": 0.0
+            },
+            "entertainment:H": {
+              "solved": 6,
+              "attempts": 6,
+              "rate": 1.0
+            },
+            "sports:B": {
+              "solved": 7,
+              "attempts": 9,
+              "rate": 0.778
+            }
+          }
+        }
+      },
+      {
+        "puzzle_id": "eval-first-2026-12-29-r2",
+        "news_date": "2026-12-29",
+        "repeat": 2,
+        "playbook_version": 1,
+        "metrics": {
+          "score": 0.7333,
+          "total_distance": 4,
+          "in_band_count": 0,
+          "total_personas": 3,
+          "by_persona": {
+            "sports_fan": {
+              "words_solved": 7,
+              "gave_up": false,
+              "distance": 1,
+              "in_band": false,
+              "direction": "too_easy"
+            },
+            "entertainment_fan": {
+              "words_solved": 8,
+              "gave_up": false,
+              "distance": 2,
+              "in_band": false,
+              "direction": "too_easy"
+            },
+            "current_affairs_fan": {
+              "words_solved": 7,
+              "gave_up": false,
+              "distance": 1,
+              "in_band": false,
+              "direction": "too_easy"
+            }
+          },
+          "solve_rates_by_topic": {
+            "current_affairs": {
+              "solved": 6,
+              "attempts": 6,
+              "rate": 1.0
+            },
+            "entertainment": {
+              "solved": 10,
+              "attempts": 12,
+              "rate": 0.833
+            },
+            "sports": {
+              "solved": 6,
+              "attempts": 6,
+              "rate": 1.0
+            }
+          },
+          "solve_rates_by_hb": {
+            "B": {
+              "solved": 13,
+              "attempts": 15,
+              "rate": 0.867
+            },
+            "H": {
+              "solved": 9,
+              "attempts": 9,
+              "rate": 1.0
+            }
+          },
+          "solve_rates_by_topic_hb": {
+            "current_affairs:H": {
+              "solved": 6,
+              "attempts": 6,
+              "rate": 1.0
+            },
+            "entertainment:B": {
+              "solved": 7,
+              "attempts": 9,
+              "rate": 0.778
+            },
+            "entertainment:H": {
+              "solved": 3,
+              "attempts": 3,
+              "rate": 1.0
+            },
+            "sports:B": {
+              "solved": 6,
+              "attempts": 6,
+              "rate": 1.0
+            }
+          }
+        }
+      },
+      {
+        "puzzle_id": "eval-first-2026-12-30-r1",
+        "news_date": "2026-12-30",
+        "repeat": 1,
+        "playbook_version": 1,
+        "metrics": {
+          "score": 0.9333,
+          "total_distance": 1,
+          "in_band_count": 2,
+          "total_personas": 3,
+          "by_persona": {
+            "sports_fan": {
+              "words_solved": 6,
+              "gave_up": false,
+              "distance": 0,
+              "in_band": true,
+              "direction": "on_target"
+            },
+            "entertainment_fan": {
+              "words_solved": 7,
+              "gave_up": false,
+              "distance": 1,
+              "in_band": false,
+              "direction": "too_easy"
+            },
+            "current_affairs_fan": {
+              "words_solved": 5,
+              "gave_up": false,
+              "distance": 0,
+              "in_band": true,
+              "direction": "on_target"
+            }
+          },
+          "solve_rates_by_topic": {
+            "current_affairs": {
+              "solved": 5,
+              "attempts": 6,
+              "rate": 0.833
+            },
+            "entertainment": {
+              "solved": 7,
+              "attempts": 9,
+              "rate": 0.778
+            },
+            "sports": {
+              "solved": 6,
+              "attempts": 9,
+              "rate": 0.667
+            }
+          },
+          "solve_rates_by_hb": {
+            "B": {
+              "solved": 4,
+              "attempts": 9,
+              "rate": 0.444
+            },
+            "H": {
+              "solved": 14,
+              "attempts": 15,
+              "rate": 0.933
+            }
+          },
+          "solve_rates_by_topic_hb": {
+            "current_affairs:B": {
+              "solved": 2,
+              "attempts": 3,
+              "rate": 0.667
+            },
+            "current_affairs:H": {
+              "solved": 3,
+              "attempts": 3,
+              "rate": 1.0
+            },
+            "entertainment:B": {
+              "solved": 1,
+              "attempts": 3,
+              "rate": 0.333
+            },
+            "entertainment:H": {
+              "solved": 6,
+              "attempts": 6,
+              "rate": 1.0
+            },
+            "sports:B": {
+              "solved": 1,
+              "attempts": 3,
+              "rate": 0.333
+            },
+            "sports:H": {
+              "solved": 5,
+              "attempts": 6,
+              "rate": 0.833
+            }
+          }
+        }
+      },
+      {
+        "puzzle_id": "eval-first-2026-12-30-r2",
+        "news_date": "2026-12-30",
+        "repeat": 2,
+        "playbook_version": 1,
+        "metrics": {
+          "score": 0.7333,
+          "total_distance": 4,
+          "in_band_count": 0,
+          "total_personas": 3,
+          "by_persona": {
+            "sports_fan": {
+              "words_solved": 7,
+              "gave_up": false,
+              "distance": 1,
+              "in_band": false,
+              "direction": "too_easy"
+            },
+            "entertainment_fan": {
+              "words_solved": 8,
+              "gave_up": false,
+              "distance": 2,
+              "in_band": false,
+              "direction": "too_easy"
+            },
+            "current_affairs_fan": {
+              "words_solved": 7,
+              "gave_up": false,
+              "distance": 1,
+              "in_band": false,
+              "direction": "too_easy"
+            }
+          },
+          "solve_rates_by_topic": {
+            "current_affairs": {
+              "solved": 6,
+              "attempts": 6,
+              "rate": 1.0
+            },
+            "entertainment": {
+              "solved": 7,
+              "attempts": 9,
+              "rate": 0.778
+            },
+            "sports": {
+              "solved": 9,
+              "attempts": 9,
+              "rate": 1.0
+            }
+          },
+          "solve_rates_by_hb": {
+            "B": {
+              "solved": 7,
+              "attempts": 9,
+              "rate": 0.778
+            },
+            "H": {
+              "solved": 15,
+              "attempts": 15,
+              "rate": 1.0
+            }
+          },
+          "solve_rates_by_topic_hb": {
+            "current_affairs:B": {
+              "solved": 3,
+              "attempts": 3,
+              "rate": 1.0
+            },
+            "current_affairs:H": {
+              "solved": 3,
+              "attempts": 3,
+              "rate": 1.0
+            },
+            "entertainment:B": {
+              "solved": 1,
+              "attempts": 3,
+              "rate": 0.333
+            },
+            "entertainment:H": {
+              "solved": 6,
+              "attempts": 6,
+              "rate": 1.0
+            },
+            "sports:B": {
+              "solved": 3,
+              "attempts": 3,
+              "rate": 1.0
+            },
+            "sports:H": {
+              "solved": 6,
+              "attempts": 6,
+              "rate": 1.0
+            }
+          }
+        }
+      }
+    ],
+    "final": [
+      {
+        "puzzle_id": "eval-final-2026-12-28-r1",
+        "news_date": "2026-12-28",
+        "repeat": 1,
+        "playbook_version": 4,
+        "metrics": {
+          "score": 0.6667,
+          "total_distance": 5,
+          "in_band_count": 0,
+          "total_personas": 3,
+          "by_persona": {
+            "sports_fan": {
+              "words_solved": 4,
+              "gave_up": false,
+              "distance": 1,
+              "in_band": false,
+              "direction": "too_hard"
+            },
+            "entertainment_fan": {
+              "words_solved": 3,
+              "gave_up": true,
+              "distance": 2,
+              "in_band": false,
+              "direction": "too_hard"
+            },
+            "current_affairs_fan": {
+              "words_solved": 3,
+              "gave_up": false,
+              "distance": 2,
+              "in_band": false,
+              "direction": "too_hard"
+            }
+          },
+          "solve_rates_by_topic": {
+            "current_affairs": {
+              "solved": 2,
+              "attempts": 6,
+              "rate": 0.333
+            },
+            "entertainment": {
+              "solved": 5,
+              "attempts": 9,
+              "rate": 0.556
+            },
+            "sports": {
+              "solved": 3,
+              "attempts": 9,
+              "rate": 0.333
+            }
+          },
+          "solve_rates_by_hb": {
+            "B": {
+              "solved": 4,
+              "attempts": 12,
+              "rate": 0.333
+            },
+            "H": {
+              "solved": 6,
+              "attempts": 12,
+              "rate": 0.5
+            }
+          },
+          "solve_rates_by_topic_hb": {
+            "current_affairs:B": {
+              "solved": 1,
+              "attempts": 3,
+              "rate": 0.333
+            },
+            "current_affairs:H": {
+              "solved": 1,
+              "attempts": 3,
+              "rate": 0.333
+            },
+            "entertainment:B": {
+              "solved": 1,
+              "attempts": 3,
+              "rate": 0.333
+            },
+            "entertainment:H": {
+              "solved": 4,
+              "attempts": 6,
+              "rate": 0.667
+            },
+            "sports:B": {
+              "solved": 2,
+              "attempts": 6,
+              "rate": 0.333
+            },
+            "sports:H": {
+              "solved": 1,
+              "attempts": 3,
+              "rate": 0.333
+            }
+          }
+        }
+      },
+      {
+        "puzzle_id": "eval-final-2026-12-28-r2",
+        "news_date": "2026-12-28",
+        "repeat": 2,
+        "playbook_version": 4,
+        "metrics": {
+          "score": 0.8667,
+          "total_distance": 2,
+          "in_band_count": 1,
+          "total_personas": 3,
+          "by_persona": {
+            "sports_fan": {
+              "words_solved": 7,
+              "gave_up": false,
+              "distance": 1,
+              "in_band": false,
+              "direction": "too_easy"
+            },
+            "entertainment_fan": {
+              "words_solved": 6,
+              "gave_up": false,
+              "distance": 0,
+              "in_band": true,
+              "direction": "on_target"
+            },
+            "current_affairs_fan": {
+              "words_solved": 7,
+              "gave_up": false,
+              "distance": 1,
+              "in_band": false,
+              "direction": "too_easy"
+            }
+          },
+          "solve_rates_by_topic": {
+            "current_affairs": {
+              "solved": 4,
+              "attempts": 6,
+              "rate": 0.667
+            },
+            "entertainment": {
+              "solved": 9,
+              "attempts": 9,
+              "rate": 1.0
+            },
+            "sports": {
+              "solved": 7,
+              "attempts": 9,
+              "rate": 0.778
+            }
+          },
+          "solve_rates_by_hb": {
+            "B": {
+              "solved": 8,
+              "attempts": 12,
+              "rate": 0.667
+            },
+            "H": {
+              "solved": 12,
+              "attempts": 12,
+              "rate": 1.0
+            }
+          },
+          "solve_rates_by_topic_hb": {
+            "current_affairs:B": {
+              "solved": 1,
+              "attempts": 3,
+              "rate": 0.333
+            },
+            "current_affairs:H": {
+              "solved": 3,
+              "attempts": 3,
+              "rate": 1.0
+            },
+            "entertainment:B": {
+              "solved": 3,
+              "attempts": 3,
+              "rate": 1.0
+            },
+            "entertainment:H": {
+              "solved": 6,
+              "attempts": 6,
+              "rate": 1.0
+            },
+            "sports:B": {
+              "solved": 4,
+              "attempts": 6,
+              "rate": 0.667
+            },
+            "sports:H": {
+              "solved": 3,
+              "attempts": 3,
+              "rate": 1.0
+            }
+          }
+        }
+      },
+      {
+        "puzzle_id": "eval-final-2026-12-29-r1",
+        "news_date": "2026-12-29",
+        "repeat": 1,
+        "playbook_version": 4,
+        "metrics": {
+          "score": 0.8,
+          "total_distance": 3,
+          "in_band_count": 1,
+          "total_personas": 3,
+          "by_persona": {
+            "sports_fan": {
+              "words_solved": 8,
+              "gave_up": false,
+              "distance": 2,
+              "in_band": false,
+              "direction": "too_easy"
+            },
+            "entertainment_fan": {
+              "words_solved": 6,
+              "gave_up": false,
+              "distance": 0,
+              "in_band": true,
+              "direction": "on_target"
+            },
+            "current_affairs_fan": {
+              "words_solved": 7,
+              "gave_up": false,
+              "distance": 1,
+              "in_band": false,
+              "direction": "too_easy"
+            }
+          },
+          "solve_rates_by_topic": {
+            "current_affairs": {
+              "solved": 6,
+              "attempts": 6,
+              "rate": 1.0
+            },
+            "entertainment": {
+              "solved": 9,
+              "attempts": 9,
+              "rate": 1.0
+            },
+            "sports": {
+              "solved": 6,
+              "attempts": 9,
+              "rate": 0.667
+            }
+          },
+          "solve_rates_by_hb": {
+            "B": {
+              "solved": 9,
+              "attempts": 12,
+              "rate": 0.75
+            },
+            "H": {
+              "solved": 12,
+              "attempts": 12,
+              "rate": 1.0
+            }
+          },
+          "solve_rates_by_topic_hb": {
+            "current_affairs:B": {
+              "solved": 3,
+              "attempts": 3,
+              "rate": 1.0
+            },
+            "current_affairs:H": {
+              "solved": 3,
+              "attempts": 3,
+              "rate": 1.0
+            },
+            "entertainment:B": {
+              "solved": 3,
+              "attempts": 3,
+              "rate": 1.0
+            },
+            "entertainment:H": {
+              "solved": 6,
+              "attempts": 6,
+              "rate": 1.0
+            },
+            "sports:B": {
+              "solved": 3,
+              "attempts": 6,
+              "rate": 0.5
+            },
+            "sports:H": {
+              "solved": 3,
+              "attempts": 3,
+              "rate": 1.0
+            }
+          }
+        }
+      },
+      {
+        "puzzle_id": "eval-final-2026-12-29-r2",
+        "news_date": "2026-12-29",
+        "repeat": 2,
+        "playbook_version": 4,
+        "metrics": {
+          "score": 0.7333,
+          "total_distance": 4,
+          "in_band_count": 0,
+          "total_personas": 3,
+          "by_persona": {
+            "sports_fan": {
+              "words_solved": 8,
+              "gave_up": false,
+              "distance": 2,
+              "in_band": false,
+              "direction": "too_easy"
+            },
+            "entertainment_fan": {
+              "words_solved": 7,
+              "gave_up": false,
+              "distance": 1,
+              "in_band": false,
+              "direction": "too_easy"
+            },
+            "current_affairs_fan": {
+              "words_solved": 7,
+              "gave_up": false,
+              "distance": 1,
+              "in_band": false,
+              "direction": "too_easy"
+            }
+          },
+          "solve_rates_by_topic": {
+            "current_affairs": {
+              "solved": 9,
+              "attempts": 9,
+              "rate": 1.0
+            },
+            "entertainment": {
+              "solved": 9,
+              "attempts": 9,
+              "rate": 1.0
+            },
+            "sports": {
+              "solved": 4,
+              "attempts": 6,
+              "rate": 0.667
+            }
+          },
+          "solve_rates_by_hb": {
+            "B": {
+              "solved": 7,
+              "attempts": 9,
+              "rate": 0.778
+            },
+            "H": {
+              "solved": 15,
+              "attempts": 15,
+              "rate": 1.0
+            }
+          },
+          "solve_rates_by_topic_hb": {
+            "current_affairs:B": {
+              "solved": 3,
+              "attempts": 3,
+              "rate": 1.0
+            },
+            "current_affairs:H": {
+              "solved": 6,
+              "attempts": 6,
+              "rate": 1.0
+            },
+            "entertainment:H": {
+              "solved": 9,
+              "attempts": 9,
+              "rate": 1.0
+            },
+            "sports:B": {
+              "solved": 4,
+              "attempts": 6,
+              "rate": 0.667
+            }
+          }
+        }
+      },
+      {
+        "puzzle_id": "eval-final-2026-12-30-r1",
+        "news_date": "2026-12-30",
+        "repeat": 1,
+        "playbook_version": 4,
+        "metrics": {
+          "score": 0.9333,
+          "total_distance": 1,
+          "in_band_count": 2,
+          "total_personas": 3,
+          "by_persona": {
+            "sports_fan": {
+              "words_solved": 5,
+              "gave_up": false,
+              "distance": 0,
+              "in_band": true,
+              "direction": "on_target"
+            },
+            "entertainment_fan": {
+              "words_solved": 7,
+              "gave_up": false,
+              "distance": 1,
+              "in_band": false,
+              "direction": "too_easy"
+            },
+            "current_affairs_fan": {
+              "words_solved": 5,
+              "gave_up": false,
+              "distance": 0,
+              "in_band": true,
+              "direction": "on_target"
+            }
+          },
+          "solve_rates_by_topic": {
+            "current_affairs": {
+              "solved": 5,
+              "attempts": 6,
+              "rate": 0.833
+            },
+            "entertainment": {
+              "solved": 7,
+              "attempts": 9,
+              "rate": 0.778
+            },
+            "sports": {
+              "solved": 5,
+              "attempts": 9,
+              "rate": 0.556
+            }
+          },
+          "solve_rates_by_hb": {
+            "B": {
+              "solved": 8,
+              "attempts": 12,
+              "rate": 0.667
+            },
+            "H": {
+              "solved": 9,
+              "attempts": 12,
+              "rate": 0.75
+            }
+          },
+          "solve_rates_by_topic_hb": {
+            "current_affairs:B": {
+              "solved": 3,
+              "attempts": 3,
+              "rate": 1.0
+            },
+            "current_affairs:H": {
+              "solved": 2,
+              "attempts": 3,
+              "rate": 0.667
+            },
+            "entertainment:B": {
+              "solved": 3,
+              "attempts": 3,
+              "rate": 1.0
+            },
+            "entertainment:H": {
+              "solved": 4,
+              "attempts": 6,
+              "rate": 0.667
+            },
+            "sports:B": {
+              "solved": 2,
+              "attempts": 6,
+              "rate": 0.333
+            },
+            "sports:H": {
+              "solved": 3,
+              "attempts": 3,
+              "rate": 1.0
+            }
+          }
+        }
+      },
+      {
+        "puzzle_id": "eval-final-2026-12-30-r2",
+        "news_date": "2026-12-30",
+        "repeat": 2,
+        "playbook_version": 4,
+        "metrics": {
+          "score": 0.8667,
+          "total_distance": 2,
+          "in_band_count": 1,
+          "total_personas": 3,
+          "by_persona": {
+            "sports_fan": {
+              "words_solved": 4,
+              "gave_up": true,
+              "distance": 1,
+              "in_band": false,
+              "direction": "too_hard"
+            },
+            "entertainment_fan": {
+              "words_solved": 7,
+              "gave_up": false,
+              "distance": 1,
+              "in_band": false,
+              "direction": "too_easy"
+            },
+            "current_affairs_fan": {
+              "words_solved": 5,
+              "gave_up": false,
+              "distance": 0,
+              "in_band": true,
+              "direction": "on_target"
+            }
+          },
+          "solve_rates_by_topic": {
+            "current_affairs": {
+              "solved": 3,
+              "attempts": 5,
+              "rate": 0.6
+            },
+            "entertainment": {
+              "solved": 5,
+              "attempts": 9,
+              "rate": 0.556
+            },
+            "sports": {
+              "solved": 8,
+              "attempts": 9,
+              "rate": 0.889
+            }
+          },
+          "solve_rates_by_hb": {
+            "B": {
+              "solved": 7,
+              "attempts": 12,
+              "rate": 0.583
+            },
+            "H": {
+              "solved": 9,
+              "attempts": 11,
+              "rate": 0.818
+            }
+          },
+          "solve_rates_by_topic_hb": {
+            "current_affairs:B": {
+              "solved": 1,
+              "attempts": 3,
+              "rate": 0.333
+            },
+            "current_affairs:H": {
+              "solved": 2,
+              "attempts": 2,
+              "rate": 1.0
+            },
+            "entertainment:B": {
+              "solved": 1,
+              "attempts": 3,
+              "rate": 0.333
+            },
+            "entertainment:H": {
+              "solved": 4,
+              "attempts": 6,
+              "rate": 0.667
+            },
+            "sports:B": {
+              "solved": 5,
+              "attempts": 6,
+              "rate": 0.833
+            },
+            "sports:H": {
+              "solved": 3,
+              "attempts": 3,
+              "rate": 1.0
+            }
+          }
+        }
+      }
+    ]
+  },
+  "llm_stats": {
+    "total_requests": 402,
+    "cache_hits": 0,
+    "live_calls": 436,
+    "retries": 35,
+    "calls_by_model": {
+      "gemini-3.1-flash-lite": 97,
+      "gemini-3.5-flash-lite": 339
+    }
+  }
+}

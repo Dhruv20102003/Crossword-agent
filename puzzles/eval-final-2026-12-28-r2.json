@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-final-2026-12-28-r2",
+  "news_date": "2026-12-28",
+  "grid": [
+    "C########",
+    "RAYA####L",
+    "O####KANE",
+    "S#T#C###S",
+    "BURNHAM#T",
+    "Y#U#U###A",
+    "##M#RABAT",
+    "##P#C####",
+    "####H####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "CROSBY",
+      "clue": "Singer whose festive compilation album reached No 1 in the US 69 years after his last chart-topper.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bing Crosby has US No 1 album for first time in 69 years, breaking chart record",
+        "url": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "RAYA",
+      "clue": "Arsenal goalkeeper who expressed frustration after conceding a late equaliser at Crystal Palace.",
+      "topic": "sports",
+      "source": {
+        "title": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence",
+        "url": "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "LESTAT",
+      "clue": "Glam-rock vampire character in a TV adaptation of an Anne Rice novel.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I carry with me an immortal erection!’ The best TV you never watched in 2026",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/the-best-tv-you-never-watched-in-2026",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 6,
+      "answer": "KANE",
+      "clue": "Bayern Munich striker who provided a beautiful pass for a special Champions League goal.",
+      "topic": "sports",
+      "source": {
+        "title": "Goals of the year 2026: mazy dribbles, World Cup wonders and a 75-yard golazo",
+        "url": "https://www.theguardian.com/football/2026/dec/28/goals-of-the-year-2026-mazy-dribbles-world-cup-wonders-and-a-75-yard-golazo",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "TRUMP",
+      "clue": "US leader who ordered a military strike on a Caribbean island nation.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US launches ‘precision strike’ against Cuba, Trump says",
+        "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "CHURCH",
+      "clue": "Singer who performed a festive duet on the show The Piano.",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Charlotte Church joins The Piano for a festive singalong",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/tv-tonight-charlotte-church-claudia-winkleman-the-piano",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "BURNHAM",
+      "clue": "Prime Minister who faces pressure from Labour ranks to condemn the recent military strike on Cuba.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
+        "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "RABAT",
+      "clue": "Moroccan city where the next Fifa council meeting is scheduled to take place.",
+      "topic": "sports",
+      "source": {
+        "title": "Gianni Infantino pledges to detail costs of scrapped Fifa Forward Enterprise plans",
+        "url": "https://www.theguardian.com/football/2026/dec/28/gianni-infantino-pledges-detail-costs-scrapped-fifa-forward-enterprise-plans",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "RAYA"
+        },
+        {
+          "word": "4A",
+          "guess": "KANE"
+        },
+        {
+          "word": "8A",
+          "guess": "RABAT"
+        },
+        {
+          "word": "7A",
+          "guess": "STARMER"
+        },
+        {
+          "word": "1D",
+          "guess": "CROSBY"
+        },
+        {
+          "word": "3D",
+          "guess": "LESTAT"
+        },
+        {
+          "word": "5D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "6D",
+          "guess": "CHURCH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CROSBY"
+        },
+        {
+          "word": "3D",
+          "guess": "LESTAT"
+        },
+        {
+          "word": "6D",
+          "guess": "CHURCH"
+        },
+        {
+          "word": "2A",
+          "guess": "RAYA"
+        },
+        {
+          "word": "4A",
+          "guess": "OLIF"
+        },
+        {
+          "word": "7A",
+          "guess": "BEIRUTH"
+        },
+        {
+          "word": "8A",
+          "guess": "RABAT"
+        },
+        {
+          "word": "5D",
+          "guess": "TRUMP"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "8A",
+          "guess": "RABAT"
+        },
+        {
+          "word": "2A",
+          "guess": "RAYA"
+        },
+        {
+          "word": "5D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "1D",
+          "guess": "CROSBY"
+        },
+        {
+          "word": "3D",
+          "guess": "LESTAT"
+        },
+        {
+          "word": "4A",
+          "guess": "SANE"
+        },
+        {
+          "word": "6D",
+          "guess": "CHURCH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

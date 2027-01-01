@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Caches and raw article/prompt logs (including archived runs)
+cache/
+**/logs/prompts/
+*.tmp
